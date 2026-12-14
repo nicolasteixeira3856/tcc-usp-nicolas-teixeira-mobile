@@ -1,0 +1,22 @@
+{
+  "value": "Unrounded numeric primary measurement in unit; retained rows are included_in_final=true.",
+  "raw_value": "Build elapsed_ns; cold start TotalTime in ms; PSS in KiB; navigation integer microseconds.",
+  "conversions": {
+    "build": "elapsed_ns / 1000000000",
+    "cold-start": "TotalTime ms unchanged",
+    "memory": "TOTAL PSS KiB * 1024 / 1000000",
+    "navigation": "latency us / 1000",
+    "APK": "bytes / 1000000"
+  },
+  "raw_bytes": "PSS integer bytes only; APK bytes are in apk_observations.",
+  "difference_multi_minus_single": "Positive values mean greater measured cost for multiple packages.",
+  "primary_difference": "Equal-weight mean paired difference per complete operational session; 95% pointwise Student t CI.",
+  "dispersions": "Sample SD (n-1); inclusive linear quartiles. Descriptive repetition counts do not become independent CI units.",
+  "source_period": "original or continuation, retained unchanged from combined manifest.",
+  "datasets": {
+    "observations": 432,
+    "pairs_including_warmup": 216,
+    "sessions": 40,
+    "apk_observations_including_warmup": 48
+  }
+}

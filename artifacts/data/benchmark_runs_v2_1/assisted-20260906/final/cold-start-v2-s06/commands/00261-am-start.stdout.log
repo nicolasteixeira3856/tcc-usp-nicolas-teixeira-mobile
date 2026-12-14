@@ -1,0 +1,7 @@
+Starting: Intent { cmp=br.usp.tcc.multipackage/.MainActivity (has extras) }
+Status: ok
+LaunchState: COLD
+Activity: br.usp.tcc.multipackage/.MainActivity
+TotalTime: 133
+WaitTime: 135
+Complete

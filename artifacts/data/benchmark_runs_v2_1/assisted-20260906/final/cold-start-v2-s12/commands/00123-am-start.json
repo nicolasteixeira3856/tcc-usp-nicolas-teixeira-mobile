@@ -1,0 +1,29 @@
+{
+  "command": [
+    "C:\\Users\\usuario\\AppData\\Local\\Android\\sdk\\platform-tools\\adb.exe",
+    "-s",
+    "XXXXXXXXXXX",
+    "shell",
+    "am",
+    "start",
+    "-W",
+    "-n",
+    "br.usp.tcc.singlepackage/.MainActivity",
+    "--es",
+    "tcc_run_id",
+    "f44f3d69907e46ef950c014748c76de0"
+  ],
+  "cwd": "C:\\Users\\usuario\\Desktop\\tcc-usp",
+  "started_at_utc": "2026-09-07T00:52:07.128639+00:00",
+  "timeout_seconds": 30,
+  "stdout": "00123-am-start.stdout.log",
+  "stderr": "00123-am-start.stderr.log",
+  "timed_out": false,
+  "campaign_monitor_poll_seconds": 0.25,
+  "host_pid": 33680,
+  "exit_code": 0,
+  "elapsed_ns": 205962700,
+  "finished_at_utc": "2026-09-07T00:52:07.334611+00:00",
+  "stdout_sha256": "d6eab1417797d0bff0dba01f2d940106d763bd69f0ecf6bfcd5f5fdb3f56aaa6",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

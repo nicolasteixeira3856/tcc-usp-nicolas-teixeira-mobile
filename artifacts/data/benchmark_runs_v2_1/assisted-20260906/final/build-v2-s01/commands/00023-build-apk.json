@@ -1,0 +1,28 @@
+{
+  "command": [
+    "fvm",
+    "flutter",
+    "build",
+    "apk",
+    "--release",
+    "--no-pub",
+    "--target-platform=android-arm,android-arm64,android-x64",
+    "--dart-define=TCC_BENCHMARK_DATA=true",
+    "--dart-define=TCC_BENCHMARK_INSTRUMENTATION=true",
+    "--dart-define=TCC_NAVIGATION_BENCHMARK=true",
+    "--dart-define=TCC_SNAPSHOT_SHA256=82bb62b7667c991998074a23d4ea0f28975c3bc85b00199d6312d8b17f3852e6"
+  ],
+  "cwd": "C:\\Users\\usuario\\Desktop\\tcc-usp\\tcc_single_package_app",
+  "started_at_utc": "2026-09-06T23:28:14.415485+00:00",
+  "timeout_seconds": 900,
+  "stdout": "00023-build-apk.stdout.log",
+  "stderr": "00023-build-apk.stderr.log",
+  "timed_out": false,
+  "campaign_monitor_poll_seconds": 0.25,
+  "host_pid": 28900,
+  "exit_code": 0,
+  "elapsed_ns": 36040166400,
+  "finished_at_utc": "2026-09-06T23:28:50.455663+00:00",
+  "stdout_sha256": "169a4452c6ba769a855230cc23435642f1f1e914f14e1536aa0fab6277b30417",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

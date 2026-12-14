@@ -1,0 +1,28 @@
+{
+  "command": [
+    "C:\\Users\\usuario\\AppData\\Local\\Android\\sdk\\platform-tools\\adb.exe",
+    "-s",
+    "XXXXXXXXXXX",
+    "logcat",
+    "-d",
+    "-v",
+    "raw",
+    "--pid",
+    "16721",
+    "-s",
+    "flutter:I"
+  ],
+  "cwd": "C:\\Users\\usuario\\Desktop\\tcc-usp",
+  "started_at_utc": "2026-09-07T01:32:59.897917+00:00",
+  "timeout_seconds": 30,
+  "stdout": "00141-instrument-events.stdout.log",
+  "stderr": "00141-instrument-events.stderr.log",
+  "timed_out": false,
+  "campaign_monitor_poll_seconds": 0.25,
+  "host_pid": 27708,
+  "exit_code": 0,
+  "elapsed_ns": 117574000,
+  "finished_at_utc": "2026-09-07T01:33:00.015500+00:00",
+  "stdout_sha256": "b2aac1fa33b77efc3a1464afa1e62cc3a3f7d0e64c882f35a156f5ae63b4ffad",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

@@ -1,0 +1,605 @@
+{
+  "schema_version": 1,
+  "plan": "0017",
+  "status": "passed",
+  "started_at_utc": "2026-09-08T00:46:42.992657+00:00",
+  "finished_at_utc": "2026-09-08T00:46:54.296851+00:00",
+  "new_builds": 0,
+  "physical_commands": 0,
+  "python_version": "3.14.5",
+  "command": [
+    "artifacts/scripts/analyze_apk_0017.py",
+    "--output",
+    "artifacts/data/refactor/0017/apk-01"
+  ],
+  "combined_manifest_sha256": "c6f1e27e3ef8bfec9d7e659738cbb661c191453cc1c6e67c320e1d40a64e20f7",
+  "diagnostic_report_sha256": "218f63b329361b69eae7bdd6d0575d5ea533ee288b1de3fc137c0f620e1c0da6",
+  "inventory_count": 52,
+  "build_attempts": 48,
+  "excluded_build_warmups": 16,
+  "retained_build_observations": 32,
+  "retained_build_pairs": 16,
+  "build_sessions": 8,
+  "principal_runtime_pair": {
+    "single_package": {
+      "path": "C:/Users/usuario/Desktop/tcc-usp/artifacts/data/refactor/0011/frozen_apks/single_package.apk",
+      "bytes": 49363818,
+      "mb_decimal": 49.363818,
+      "sha256": "631cbfa40cff6b80bc62bebd778b7d69fd5831d21f417c34505f2dc5186acf3d",
+      "role": "frozen_runtime",
+      "layout": "universal_three_abis",
+      "observed_abis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86_64"
+      ]
+    },
+    "multi_package": {
+      "path": "C:/Users/usuario/Desktop/tcc-usp/artifacts/data/refactor/0011/frozen_apks/multi_package.apk",
+      "bytes": 49448754,
+      "mb_decimal": 49.448754,
+      "sha256": "20650949cee46c8485c906ebab1e27bf16dc36a9770768d618c5d5ce1cd1bb57",
+      "role": "frozen_runtime",
+      "layout": "universal_three_abis",
+      "observed_abis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86_64"
+      ]
+    },
+    "delta_bytes": 84936,
+    "delta_mb": 0.084936,
+    "relative_percent": 0.17206124534370498,
+    "confidence_interval": null,
+    "inference": "Direct deterministic size comparison; no t test."
+  },
+  "runtime_composition": [
+    {
+      "category": "flutter_engine",
+      "category_pt": "Motor Flutter",
+      "single_compressed_bytes": 32888708,
+      "multi_compressed_bytes": 32888708,
+      "delta_compressed_bytes": 0,
+      "single_uncompressed_bytes": 32888708,
+      "multi_uncompressed_bytes": 32888708,
+      "delta_uncompressed_bytes": 0,
+      "single_compressed_mb": 32.888708,
+      "multi_compressed_mb": 32.888708,
+      "delta_compressed_mb": 0.0
+    },
+    {
+      "category": "dart_aot",
+      "category_pt": "Código Dart AOT",
+      "single_compressed_bytes": 16009580,
+      "multi_compressed_bytes": 16091500,
+      "delta_compressed_bytes": 81920,
+      "single_uncompressed_bytes": 16009580,
+      "multi_uncompressed_bytes": 16091500,
+      "delta_uncompressed_bytes": 81920,
+      "single_compressed_mb": 16.00958,
+      "multi_compressed_mb": 16.0915,
+      "delta_compressed_mb": 0.08192
+    },
+    {
+      "category": "other_native_library",
+      "category_pt": "Outras bibliotecas nativas",
+      "single_compressed_bytes": 0,
+      "multi_compressed_bytes": 0,
+      "delta_compressed_bytes": 0,
+      "single_uncompressed_bytes": 0,
+      "multi_uncompressed_bytes": 0,
+      "delta_uncompressed_bytes": 0,
+      "single_compressed_mb": 0.0,
+      "multi_compressed_mb": 0.0,
+      "delta_compressed_mb": 0.0
+    },
+    {
+      "category": "flutter_assets",
+      "category_pt": "Assets Flutter",
+      "single_compressed_bytes": 122340,
+      "multi_compressed_bytes": 125356,
+      "delta_compressed_bytes": 3016,
+      "single_uncompressed_bytes": 155788,
+      "multi_uncompressed_bytes": 159274,
+      "delta_uncompressed_bytes": 3486,
+      "single_compressed_mb": 0.12234,
+      "multi_compressed_mb": 0.125356,
+      "delta_compressed_mb": 0.003016
+    },
+    {
+      "category": "other_assets",
+      "category_pt": "Outros assets",
+      "single_compressed_bytes": 243,
+      "multi_compressed_bytes": 243,
+      "delta_compressed_bytes": 0,
+      "single_uncompressed_bytes": 243,
+      "multi_uncompressed_bytes": 243,
+      "delta_uncompressed_bytes": 0,
+      "single_compressed_mb": 0.000243,
+      "multi_compressed_mb": 0.000243,
+      "delta_compressed_mb": 0.0
+    },
+    {
+      "category": "android_dex",
+      "category_pt": "Código Android DEX",
+      "single_compressed_bytes": 235441,
+      "multi_compressed_bytes": 235438,
+      "delta_compressed_bytes": -3,
+      "single_uncompressed_bytes": 522400,
+      "multi_uncompressed_bytes": 522400,
+      "delta_uncompressed_bytes": 0,
+      "single_compressed_mb": 0.235441,
+      "multi_compressed_mb": 0.235438,
+      "delta_compressed_mb": -3e-06
+    },
+    {
+      "category": "android_resources",
+      "category_pt": "Recursos Android",
+      "single_compressed_bytes": 4419,
+      "multi_compressed_bytes": 4419,
+      "delta_compressed_bytes": 0,
+      "single_uncompressed_bytes": 4868,
+      "multi_uncompressed_bytes": 4868,
+      "delta_uncompressed_bytes": 0,
+      "single_compressed_mb": 0.004419,
+      "multi_compressed_mb": 0.004419,
+      "delta_compressed_mb": 0.0
+    },
+    {
+      "category": "manifest_and_resource_table",
+      "category_pt": "Manifesto e tabela de recursos",
+      "single_compressed_bytes": 9090,
+      "multi_compressed_bytes": 9088,
+      "delta_compressed_bytes": -2,
+      "single_uncompressed_bytes": 13800,
+      "multi_uncompressed_bytes": 13792,
+      "delta_uncompressed_bytes": -8,
+      "single_compressed_mb": 0.00909,
+      "multi_compressed_mb": 0.009088,
+      "delta_compressed_mb": -2e-06
+    },
+    {
+      "category": "kotlin_metadata",
+      "category_pt": "Metadados Kotlin",
+      "single_compressed_bytes": 12350,
+      "multi_compressed_bytes": 12350,
+      "delta_compressed_bytes": 0,
+      "single_uncompressed_bytes": 53396,
+      "multi_uncompressed_bytes": 53396,
+      "delta_uncompressed_bytes": 0,
+      "single_compressed_mb": 0.01235,
+      "multi_compressed_mb": 0.01235,
+      "delta_compressed_mb": 0.0
+    },
+    {
+      "category": "meta_inf",
+      "category_pt": "Metadados META-INF",
+      "single_compressed_bytes": 390,
+      "multi_compressed_bytes": 390,
+      "delta_compressed_bytes": 0,
+      "single_uncompressed_bytes": 341,
+      "multi_uncompressed_bytes": 341,
+      "delta_uncompressed_bytes": 0,
+      "single_compressed_mb": 0.00039,
+      "multi_compressed_mb": 0.00039,
+      "delta_compressed_mb": 0.0
+    },
+    {
+      "category": "other",
+      "category_pt": "Outros arquivos",
+      "single_compressed_bytes": 1064,
+      "multi_compressed_bytes": 1064,
+      "delta_compressed_bytes": 0,
+      "single_uncompressed_bytes": 2364,
+      "multi_uncompressed_bytes": 2364,
+      "delta_uncompressed_bytes": 0,
+      "single_compressed_mb": 0.001064,
+      "multi_compressed_mb": 0.001064,
+      "delta_compressed_mb": 0.0
+    },
+    {
+      "category": "local_header_bytes",
+      "category_pt": "Cabeçalhos locais ZIP",
+      "single_compressed_bytes": 66379,
+      "multi_compressed_bytes": 66384,
+      "delta_compressed_bytes": 5,
+      "single_uncompressed_bytes": null,
+      "multi_uncompressed_bytes": null,
+      "delta_uncompressed_bytes": null,
+      "single_compressed_mb": 0.066379,
+      "multi_compressed_mb": 0.066384,
+      "delta_compressed_mb": 5e-06
+    },
+    {
+      "category": "unclassified_local_gap_bytes",
+      "category_pt": "Intervalos locais ZIP",
+      "single_compressed_bytes": 0,
+      "multi_compressed_bytes": 0,
+      "delta_compressed_bytes": 0,
+      "single_uncompressed_bytes": null,
+      "multi_uncompressed_bytes": null,
+      "delta_uncompressed_bytes": null,
+      "single_compressed_mb": 0.0,
+      "multi_compressed_mb": 0.0,
+      "delta_compressed_mb": 0.0
+    },
+    {
+      "category": "apk_signing_block_bytes",
+      "category_pt": "Bloco de assinatura APK",
+      "single_compressed_bytes": 8192,
+      "multi_compressed_bytes": 8192,
+      "delta_compressed_bytes": 0,
+      "single_uncompressed_bytes": null,
+      "multi_uncompressed_bytes": null,
+      "delta_uncompressed_bytes": null,
+      "single_compressed_mb": 0.008192,
+      "multi_compressed_mb": 0.008192,
+      "delta_compressed_mb": 0.0
+    },
+    {
+      "category": "central_directory_bytes",
+      "category_pt": "Diretório central ZIP",
+      "single_compressed_bytes": 5600,
+      "multi_compressed_bytes": 5600,
+      "delta_compressed_bytes": 0,
+      "single_uncompressed_bytes": null,
+      "multi_uncompressed_bytes": null,
+      "delta_uncompressed_bytes": null,
+      "single_compressed_mb": 0.0056,
+      "multi_compressed_mb": 0.0056,
+      "delta_compressed_mb": 0.0
+    },
+    {
+      "category": "end_record_and_comment_bytes",
+      "category_pt": "Registro final ZIP",
+      "single_compressed_bytes": 22,
+      "multi_compressed_bytes": 22,
+      "delta_compressed_bytes": 0,
+      "single_uncompressed_bytes": null,
+      "multi_uncompressed_bytes": null,
+      "delta_uncompressed_bytes": null,
+      "single_compressed_mb": 2.2e-05,
+      "multi_compressed_mb": 2.2e-05,
+      "delta_compressed_mb": 0.0
+    }
+  ],
+  "diagnostic_arm64_composition": [
+    {
+      "category": "flutter_engine",
+      "category_pt": "Motor Flutter",
+      "single_compressed_bytes": 11579920,
+      "multi_compressed_bytes": 11579920,
+      "delta_compressed_bytes": 0,
+      "single_uncompressed_bytes": 11579920,
+      "multi_uncompressed_bytes": 11579920,
+      "delta_uncompressed_bytes": 0,
+      "single_compressed_mb": 11.57992,
+      "multi_compressed_mb": 11.57992,
+      "delta_compressed_mb": 0.0
+    },
+    {
+      "category": "dart_aot",
+      "category_pt": "Código Dart AOT",
+      "single_compressed_bytes": 5112720,
+      "multi_compressed_bytes": 5112720,
+      "delta_compressed_bytes": 0,
+      "single_uncompressed_bytes": 5112720,
+      "multi_uncompressed_bytes": 5112720,
+      "delta_uncompressed_bytes": 0,
+      "single_compressed_mb": 5.11272,
+      "multi_compressed_mb": 5.11272,
+      "delta_compressed_mb": 0.0
+    },
+    {
+      "category": "other_native_library",
+      "category_pt": "Outras bibliotecas nativas",
+      "single_compressed_bytes": 0,
+      "multi_compressed_bytes": 0,
+      "delta_compressed_bytes": 0,
+      "single_uncompressed_bytes": 0,
+      "multi_uncompressed_bytes": 0,
+      "delta_uncompressed_bytes": 0,
+      "single_compressed_mb": 0.0,
+      "multi_compressed_mb": 0.0,
+      "delta_compressed_mb": 0.0
+    },
+    {
+      "category": "flutter_assets",
+      "category_pt": "Assets Flutter",
+      "single_compressed_bytes": 122340,
+      "multi_compressed_bytes": 125356,
+      "delta_compressed_bytes": 3016,
+      "single_uncompressed_bytes": 155788,
+      "multi_uncompressed_bytes": 159274,
+      "delta_uncompressed_bytes": 3486,
+      "single_compressed_mb": 0.12234,
+      "multi_compressed_mb": 0.125356,
+      "delta_compressed_mb": 0.003016
+    },
+    {
+      "category": "other_assets",
+      "category_pt": "Outros assets",
+      "single_compressed_bytes": 243,
+      "multi_compressed_bytes": 243,
+      "delta_compressed_bytes": 0,
+      "single_uncompressed_bytes": 243,
+      "multi_uncompressed_bytes": 243,
+      "delta_uncompressed_bytes": 0,
+      "single_compressed_mb": 0.000243,
+      "multi_compressed_mb": 0.000243,
+      "delta_compressed_mb": 0.0
+    },
+    {
+      "category": "android_dex",
+      "category_pt": "Código Android DEX",
+      "single_compressed_bytes": 235441,
+      "multi_compressed_bytes": 235438,
+      "delta_compressed_bytes": -3,
+      "single_uncompressed_bytes": 522400,
+      "multi_uncompressed_bytes": 522400,
+      "delta_uncompressed_bytes": 0,
+      "single_compressed_mb": 0.235441,
+      "multi_compressed_mb": 0.235438,
+      "delta_compressed_mb": -3e-06
+    },
+    {
+      "category": "android_resources",
+      "category_pt": "Recursos Android",
+      "single_compressed_bytes": 4419,
+      "multi_compressed_bytes": 4419,
+      "delta_compressed_bytes": 0,
+      "single_uncompressed_bytes": 4868,
+      "multi_uncompressed_bytes": 4868,
+      "delta_uncompressed_bytes": 0,
+      "single_compressed_mb": 0.004419,
+      "multi_compressed_mb": 0.004419,
+      "delta_compressed_mb": 0.0
+    },
+    {
+      "category": "manifest_and_resource_table",
+      "category_pt": "Manifesto e tabela de recursos",
+      "single_compressed_bytes": 9090,
+      "multi_compressed_bytes": 9088,
+      "delta_compressed_bytes": -2,
+      "single_uncompressed_bytes": 13800,
+      "multi_uncompressed_bytes": 13792,
+      "delta_uncompressed_bytes": -8,
+      "single_compressed_mb": 0.00909,
+      "multi_compressed_mb": 0.009088,
+      "delta_compressed_mb": -2e-06
+    },
+    {
+      "category": "kotlin_metadata",
+      "category_pt": "Metadados Kotlin",
+      "single_compressed_bytes": 12350,
+      "multi_compressed_bytes": 12350,
+      "delta_compressed_bytes": 0,
+      "single_uncompressed_bytes": 53396,
+      "multi_uncompressed_bytes": 53396,
+      "delta_uncompressed_bytes": 0,
+      "single_compressed_mb": 0.01235,
+      "multi_compressed_mb": 0.01235,
+      "delta_compressed_mb": 0.0
+    },
+    {
+      "category": "meta_inf",
+      "category_pt": "Metadados META-INF",
+      "single_compressed_bytes": 390,
+      "multi_compressed_bytes": 390,
+      "delta_compressed_bytes": 0,
+      "single_uncompressed_bytes": 341,
+      "multi_uncompressed_bytes": 341,
+      "delta_uncompressed_bytes": 0,
+      "single_compressed_mb": 0.00039,
+      "multi_compressed_mb": 0.00039,
+      "delta_compressed_mb": 0.0
+    },
+    {
+      "category": "other",
+      "category_pt": "Outros arquivos",
+      "single_compressed_bytes": 1064,
+      "multi_compressed_bytes": 1064,
+      "delta_compressed_bytes": 0,
+      "single_uncompressed_bytes": 2364,
+      "multi_uncompressed_bytes": 2364,
+      "delta_uncompressed_bytes": 0,
+      "single_compressed_mb": 0.001064,
+      "multi_compressed_mb": 0.001064,
+      "delta_compressed_mb": 0.0
+    },
+    {
+      "category": "local_header_bytes",
+      "category_pt": "Cabeçalhos locais ZIP",
+      "single_compressed_bytes": 29347,
+      "multi_compressed_bytes": 29352,
+      "delta_compressed_bytes": 5,
+      "single_uncompressed_bytes": null,
+      "multi_uncompressed_bytes": null,
+      "delta_uncompressed_bytes": null,
+      "single_compressed_mb": 0.029347,
+      "multi_compressed_mb": 0.029352,
+      "delta_compressed_mb": 5e-06
+    },
+    {
+      "category": "unclassified_local_gap_bytes",
+      "category_pt": "Intervalos locais ZIP",
+      "single_compressed_bytes": 0,
+      "multi_compressed_bytes": 0,
+      "delta_compressed_bytes": 0,
+      "single_uncompressed_bytes": null,
+      "multi_uncompressed_bytes": null,
+      "delta_uncompressed_bytes": null,
+      "single_compressed_mb": 0.0,
+      "multi_compressed_mb": 0.0,
+      "delta_compressed_mb": 0.0
+    },
+    {
+      "category": "apk_signing_block_bytes",
+      "category_pt": "Bloco de assinatura APK",
+      "single_compressed_bytes": 8192,
+      "multi_compressed_bytes": 8192,
+      "delta_compressed_bytes": 0,
+      "single_uncompressed_bytes": null,
+      "multi_uncompressed_bytes": null,
+      "delta_uncompressed_bytes": null,
+      "single_compressed_mb": 0.008192,
+      "multi_compressed_mb": 0.008192,
+      "delta_compressed_mb": 0.0
+    },
+    {
+      "category": "central_directory_bytes",
+      "category_pt": "Diretório central ZIP",
+      "single_compressed_bytes": 5318,
+      "multi_compressed_bytes": 5318,
+      "delta_compressed_bytes": 0,
+      "single_uncompressed_bytes": null,
+      "multi_uncompressed_bytes": null,
+      "delta_uncompressed_bytes": null,
+      "single_compressed_mb": 0.005318,
+      "multi_compressed_mb": 0.005318,
+      "delta_compressed_mb": 0.0
+    },
+    {
+      "category": "end_record_and_comment_bytes",
+      "category_pt": "Registro final ZIP",
+      "single_compressed_bytes": 22,
+      "multi_compressed_bytes": 22,
+      "delta_compressed_bytes": 0,
+      "single_uncompressed_bytes": null,
+      "multi_uncompressed_bytes": null,
+      "delta_uncompressed_bytes": null,
+      "single_compressed_mb": 2.2e-05,
+      "multi_compressed_mb": 2.2e-05,
+      "delta_compressed_mb": 0.0
+    }
+  ],
+  "build_binary_identity": {
+    "single_package": {
+      "build_apks": 24,
+      "distinct_apk_sizes": [
+        49363818
+      ],
+      "distinct_apk_hashes": 24,
+      "entries_differing_from_runtime_inventory": [],
+      "regions_differing_from_runtime": [
+        "apk_signing_block"
+      ],
+      "signing_item_ids_differing_from_runtime": [
+        "0x504b4453"
+      ],
+      "signature_verification_performed": false
+    },
+    "multi_package": {
+      "build_apks": 24,
+      "distinct_apk_sizes": [
+        49448754
+      ],
+      "distinct_apk_hashes": 24,
+      "entries_differing_from_runtime_inventory": [],
+      "regions_differing_from_runtime": [
+        "apk_signing_block"
+      ],
+      "signing_item_ids_differing_from_runtime": [
+        "0x504b4453"
+      ],
+      "signature_verification_performed": false
+    }
+  },
+  "analyze_size_diagnostics": {
+    "single_package": {
+      "aot_file_bytes": 5112720,
+      "attributed_bytes": 5070528,
+      "unattributed_residual_bytes": 42192,
+      "own_attributed_bytes": 51248,
+      "compressed_payload_bytes": 17077977,
+      "tree_note": "Top-level ZIP values and AOT package attribution use different levels; do not sum both.",
+      "aggregate_json": {
+        "path": "C:\\Users\\usuario\\Desktop\\tcc-usp\\artifacts\\data\\refactor\\0023\\apk-diagnostics-recovery01\\analyze-size\\single_package\\apk-code-size-analysis.json",
+        "bytes": 6234450,
+        "sha256": "363e7c661a3182a4580953c13125de4e262b5bf0a1dc68ffca5e77dc043c3881"
+      },
+      "apk": {
+        "path": "C:/Users/usuario/Desktop/tcc-usp/artifacts/data/refactor/0023/apk-diagnostics-recovery01/analyze-size/single_package/diagnostic-arm64.apk",
+        "bytes": 17120856,
+        "mb_decimal": 17.120856,
+        "sha256": "b6890ad700559318b8f57af22dae2dd5b9eb1a1bbbc7d1f10c1a7171871c054f",
+        "role": "single_abi_diagnostic",
+        "layout": "single_abi",
+        "observed_abis": [
+          "arm64-v8a"
+        ]
+      },
+      "build_command": [
+        "fvm",
+        "flutter",
+        "build",
+        "apk",
+        "--release",
+        "--no-pub",
+        "--analyze-size",
+        "--target-platform=android-arm64",
+        "--code-size-directory=C:\\Users\\usuario\\Desktop\\tcc-usp\\artifacts\\data\\refactor\\0023\\apk-diagnostics-01\\analyze-size\\single_package\\raw-code-size",
+        "--dart-define=TCC_BENCHMARK_DATA=true",
+        "--dart-define=TCC_BENCHMARK_INSTRUMENTATION=true",
+        "--dart-define=TCC_NAVIGATION_BENCHMARK=true",
+        "--dart-define=TCC_SNAPSHOT_SHA256=82bb62b7667c991998074a23d4ea0f28975c3bc85b00199d6312d8b17f3852e6"
+      ],
+      "included_in_build_inference": false,
+      "runtime_arm64_aot_sha256": "ac45d585607fb3d04afe5838675398468d3ad2b700c2b28d4172efc7c5c3b80d",
+      "diagnostic_arm64_aot_sha256": "ac45d585607fb3d04afe5838675398468d3ad2b700c2b28d4172efc7c5c3b80d",
+      "same_arm64_aot_content_as_runtime": true
+    },
+    "multi_package": {
+      "aot_file_bytes": 5112720,
+      "attributed_bytes": 5078544,
+      "unattributed_residual_bytes": 34176,
+      "own_attributed_bytes": 56558,
+      "compressed_payload_bytes": 17080988,
+      "tree_note": "Top-level ZIP values and AOT package attribution use different levels; do not sum both.",
+      "aggregate_json": {
+        "path": "C:\\Users\\usuario\\Desktop\\tcc-usp\\artifacts\\data\\refactor\\0023\\apk-diagnostics-recovery01\\analyze-size\\multi_package\\apk-code-size-analysis.json",
+        "bytes": 6249229,
+        "sha256": "5df155c82115f589db6653b275e87bcd561c7a2f07c2864586b0a5dd398c9ff7"
+      },
+      "apk": {
+        "path": "C:/Users/usuario/Desktop/tcc-usp/artifacts/data/refactor/0023/apk-diagnostics-recovery01/analyze-size/multi_package/diagnostic-arm64.apk",
+        "bytes": 17123872,
+        "mb_decimal": 17.123872,
+        "sha256": "f55c06857c2a759e82b07669909a0dc26080538c99f2edbb7dbeff36a1ce848d",
+        "role": "single_abi_diagnostic",
+        "layout": "single_abi",
+        "observed_abis": [
+          "arm64-v8a"
+        ]
+      },
+      "build_command": [
+        "fvm",
+        "flutter",
+        "build",
+        "apk",
+        "--release",
+        "--no-pub",
+        "--analyze-size",
+        "--target-platform=android-arm64",
+        "--code-size-directory=C:\\Users\\usuario\\Desktop\\tcc-usp\\artifacts\\data\\refactor\\0023\\apk-diagnostics-recovery01\\analyze-size\\multi_package\\raw-code-size",
+        "--dart-define=TCC_BENCHMARK_DATA=true",
+        "--dart-define=TCC_BENCHMARK_INSTRUMENTATION=true",
+        "--dart-define=TCC_NAVIGATION_BENCHMARK=true",
+        "--dart-define=TCC_SNAPSHOT_SHA256=82bb62b7667c991998074a23d4ea0f28975c3bc85b00199d6312d8b17f3852e6"
+      ],
+      "included_in_build_inference": false,
+      "runtime_arm64_aot_sha256": "f48f8076d60d06fbb4917b04d5ee029a227c57c9ce495093c0c94d5a629617f7",
+      "diagnostic_arm64_aot_sha256": "f48f8076d60d06fbb4917b04d5ee029a227c57c9ce495093c0c94d5a629617f7",
+      "same_arm64_aot_content_as_runtime": true
+    }
+  },
+  "build_boundary": "Elapsed wall time of fvm flutter build apk --release --no-pub for three ABIs; clean and offline pub are before the timed window.",
+  "cache_boundary": "Flutter outputs cleaned; global dependency, Gradle and OS caches preserved. No claim of cold machine or all caches removed.",
+  "limitations": [
+    "No causal attribution to tree shaking from similar totals.",
+    "ZIP metadata categories are path classifications, not ownership or memory residency.",
+    "Signing Block items are inventoried, not cryptographically verified.",
+    "AOT group attribution is diagnostic and incomplete; residual bytes are reported without guessing padding or ownership.",
+    "Universal principal and arm64 diagnostics have separate artifact identities and must not be pooled."
+  ]
+}

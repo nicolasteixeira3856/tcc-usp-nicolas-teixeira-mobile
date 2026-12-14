@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "started_at_utc": "2026-09-08T00:47:47.559601+00:00",
+  "finished_at_utc": "2026-09-08T00:47:50.904028+00:00",
+  "command": [
+    "C:\\Users\\usuario\\.cache\\tcc-benchmark-analysis-0011\\Scripts\\python.exe",
+    "-B",
+    "C:\\Users\\usuario\\Desktop\\tcc-usp\\artifacts\\scripts\\analyze_campaign_0017.py",
+    "--output",
+    "C:\\Users\\usuario\\Desktop\\tcc-usp\\artifacts\\data\\refactor\\0017\\analysis-01"
+  ],
+  "versions": {
+    "python": "3.14.5",
+    "numpy": "2.5.2",
+    "scipy": "1.18.1"
+  },
+  "actual_consumed_sources_verified": 1846,
+  "prior_audits_not_rerun": true,
+  "new_acquisition": false,
+  "outputs_sha256": {
+    "apk_observations.csv": "c61dddc941d3de0cc1b5a8885a46c188d97acd199c809debcc4c189d3d8bdf93",
+    "apk_observations.json": "8eeef1f4ceea95872be83e898897252bb8e018a9a57b500f9c6283a9bcd9b52b",
+    "data_dictionary.json": "b265815c42a0649d4736441242e9459e770675c3e05d8209d34e4144bbecfeb9",
+    "independent_checks.json": "2c271ad5942fc7a993a58a042ae0dc69549a20cead14f981e7d79aea057b8bf3",
+    "observations.csv": "a55e4b45c44ee6d49efd92169e5dbdd3625dc4d7449f76cebeec818cac5099cd",
+    "observations.json": "e507dd1bab9ccef389cc30e37750223cc4138548864ca1e26e8dc1fc9b0719f8",
+    "pairs.csv": "50fd14be85cda95fd4987be7e8b18d702e8dc7cb2de07fb9ae4f6f4f0afb79e9",
+    "pairs.json": "e4910ab3b132ee7b22fc928e6f765da9da41f4d1fc255ca6ebfbc471f06a1f08",
+    "report.md": "ce065750835f5fae64c55d7bb53151e9d5cdbc5538c7105eaeb8dfaee382c926",
+    "sessions.csv": "0e7315ce8327768c4a89ed5268947017ffa1cca720fcfe06feaca997e0a624b0",
+    "sessions.json": "c38f179e14a0e56ebdfd5f3ce4a2a7eef3079828f4c7a3d5299f5645c20a10c6",
+    "sources_sha256.json": "0615179e378b7ebe5306745f70d5667e6af9a759440a505df8f77f643d7cb199",
+    "summary.json": "b14dbd5102c715e7a39e3ce625d69c3a5a240389288524456c963a0c384c9592",
+    "summary_table.csv": "214a7eaa2b0ebf1777d6d7fc443f23107cd188ce1fe6daf81ea4ab71505b3c5c",
+    "summary_table.json": "aa9b9ba5085ba7f9f249fa5367db54a899022f61dc11d64c33ba8fa7f5cae60e"
+  }
+}

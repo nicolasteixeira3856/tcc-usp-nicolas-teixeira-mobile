@@ -1,0 +1,1204 @@
+{
+  "status": "passed",
+  "plan": "0017",
+  "input_manifest": {
+    "path": "artifacts/data/refactor/0023/audit-conditions-01/combined_manifest.json",
+    "sha256": "c6f1e27e3ef8bfec9d7e659738cbb661c191453cc1c6e67c320e1d40a64e20f7"
+  },
+  "metrics": {
+    "build": {
+      "metric": "build",
+      "label": "Tempo de build",
+      "unit": "s",
+      "attempts": 48,
+      "warmup_observations": 16,
+      "retained_observations": 32,
+      "retained_pairs": 16,
+      "complete_sessions": 8,
+      "primary_difference": {
+        "n": 8,
+        "mean": 0.25388908125000054,
+        "sd": 0.5012041126966104,
+        "ci95": [
+          -0.1651280429712213,
+          0.6729062054712224
+        ]
+      },
+      "primary_unit": "equal-weight operational session means",
+      "single_session_mean": 35.8062339125,
+      "multi_session_mean": 36.06012299375,
+      "descriptive_ratio_of_session_means": 1.0070906390733645,
+      "descriptive_relative_difference_percent": 0.7090639073364491,
+      "variant_descriptives": {
+        "single_package": {
+          "n": 16,
+          "mean": 35.8062339125,
+          "median": 35.7451822,
+          "sd": 0.5249106037714711,
+          "min": 35.1092077,
+          "max": 36.9172376,
+          "q1": 35.427493225,
+          "q3": 35.985328725,
+          "iqr": 0.557835500000003,
+          "quartile_method": "linear inclusive (Excel PERCENTILE.INC)"
+        },
+        "multi_package": {
+          "n": 16,
+          "mean": 36.06012299375,
+          "median": 36.00914325,
+          "sd": 0.42257082124523343,
+          "min": 35.4755621,
+          "max": 36.9303579,
+          "q1": 35.808312425000004,
+          "q3": 36.22326995,
+          "iqr": 0.4149575249999984,
+          "quartile_method": "linear inclusive (Excel PERCENTILE.INC)"
+        }
+      },
+      "warmup_descriptives": {
+        "single_package": {
+          "n": 8,
+          "mean": 35.3776530625,
+          "median": 35.67846915,
+          "sd": 1.4221398200662538,
+          "min": 31.9781282,
+          "max": 36.6140555,
+          "q1": 35.53692445,
+          "q3": 35.918185475,
+          "iqr": 0.3812610250000006,
+          "quartile_method": "linear inclusive (Excel PERCENTILE.INC)"
+        },
+        "multi_package": {
+          "n": 8,
+          "mean": 36.7171134875,
+          "median": 36.50172275,
+          "sd": 2.6476741908575376,
+          "min": 32.3871951,
+          "max": 41.9740528,
+          "q1": 35.916243025,
+          "q3": 37.1200496,
+          "iqr": 1.2038065750000015,
+          "quartile_method": "linear inclusive (Excel PERCENTILE.INC)"
+        }
+      },
+      "pair_difference_descriptives": {
+        "n": 16,
+        "mean": 0.25388908125000054,
+        "median": 0.17455365,
+        "sd": 0.6291980602601118,
+        "min": -0.9709991000000002,
+        "max": 1.7010050999999962,
+        "q1": -0.12457439999999842,
+        "q3": 0.7537713250000007,
+        "iqr": 0.8783457249999991,
+        "quartile_method": "linear inclusive (Excel PERCENTILE.INC)"
+      },
+      "pointwise_not_simultaneous": true,
+      "practical_margin": null,
+      "diagnostics": {
+        "leave_one_session_out": [
+          {
+            "omitted_session": "build-v2-s01",
+            "mean": 0.29693633571428635
+          },
+          {
+            "omitted_session": "build-v2-s02",
+            "mean": 0.24244395000000094
+          },
+          {
+            "omitted_session": "build-v2-s03",
+            "mean": 0.16313626428571532
+          },
+          {
+            "omitted_session": "build-v2-s04",
+            "mean": 0.20239765714285746
+          },
+          {
+            "omitted_session": "build-v2-s05",
+            "mean": 0.30961352142857174
+          },
+          {
+            "omitted_session": "build-v2-s06",
+            "mean": 0.37295879285714356
+          },
+          {
+            "omitted_session": "build-v2-s07",
+            "mean": 0.264675985714286
+          },
+          {
+            "omitted_session": "build-v2-s08",
+            "mean": 0.1789501428571429
+          }
+        ],
+        "leave_one_session_out_mean_range": [
+          0.16313626428571532,
+          0.37295879285714356
+        ],
+        "adjacent_session_blocks": [
+          {
+            "sessions": [
+              "build-v2-s01",
+              "build-v2-s02"
+            ],
+            "mean_difference": 0.1432816499999987
+          },
+          {
+            "sessions": [
+              "build-v2-s03",
+              "build-v2-s04"
+            ],
+            "mean_difference": 0.7517439249999995
+          },
+          {
+            "sessions": [
+              "build-v2-s05",
+              "build-v2-s06"
+            ],
+            "mean_difference": -0.3578904499999993
+          },
+          {
+            "sessions": [
+              "build-v2-s07",
+              "build-v2-s08"
+            ],
+            "mean_difference": 0.4784212000000032
+          }
+        ],
+        "adjacent_session_blocks_sensitivity": {
+          "n": 4,
+          "mean": 0.25388908125000054,
+          "sd": 0.47776644102179416,
+          "ci95": [
+            -0.5063439412591771,
+            1.014122103759178
+          ]
+        },
+        "omitted_last_if_odd": null,
+        "difference_by_first_variant": {
+          "single_package": {
+            "n": 8,
+            "mean": 0.018814987500000768,
+            "median": -0.005436900000002964,
+            "sd": 0.5243216647647757,
+            "min": -0.9709991000000002,
+            "max": 0.7640312000000051,
+            "q1": -0.14646522499999826,
+            "q3": 0.3227698750000023,
+            "iqr": 0.46923510000000057,
+            "quartile_method": "linear inclusive (Excel PERCENTILE.INC)"
+          },
+          "multi_package": {
+            "n": 8,
+            "mean": 0.4889631750000003,
+            "median": 0.6065454000000017,
+            "sd": 0.6686663972518336,
+            "min": -0.3666782000000026,
+            "max": 1.7010050999999962,
+            "q1": -0.04450117499999706,
+            "q3": 0.7653702500000001,
+            "iqr": 0.8098714249999972,
+            "quartile_method": "linear inclusive (Excel PERCENTILE.INC)"
+          }
+        },
+        "chronological_session_means": [
+          {
+            "session": "build-v2-s01",
+            "difference": -0.04744170000000025,
+            "started_at_utc": "2026-09-06T23:25:43.138367+00:00",
+            "source_period": "original"
+          },
+          {
+            "session": "build-v2-s02",
+            "difference": 0.33400499999999766,
+            "started_at_utc": "2026-09-06T23:33:13.628832+00:00",
+            "source_period": "original"
+          },
+          {
+            "session": "build-v2-s03",
+            "difference": 0.889158799999997,
+            "started_at_utc": "2026-09-06T23:40:58.392227+00:00",
+            "source_period": "original"
+          },
+          {
+            "session": "build-v2-s04",
+            "difference": 0.614329050000002,
+            "started_at_utc": "2026-09-06T23:48:28.606663+00:00",
+            "source_period": "original"
+          },
+          {
+            "session": "build-v2-s05",
+            "difference": -0.13618199999999803,
+            "started_at_utc": "2026-09-06T23:55:40.253979+00:00",
+            "source_period": "original"
+          },
+          {
+            "session": "build-v2-s06",
+            "difference": -0.5795989000000006,
+            "started_at_utc": "2026-09-07T00:03:07.913548+00:00",
+            "source_period": "original"
+          },
+          {
+            "session": "build-v2-s07",
+            "difference": 0.1783807500000023,
+            "started_at_utc": "2026-09-07T00:10:47.877212+00:00",
+            "source_period": "original"
+          },
+          {
+            "session": "build-v2-s08",
+            "difference": 0.7784616500000041,
+            "started_at_utc": "2026-09-07T00:18:29.333577+00:00",
+            "source_period": "original"
+          }
+        ],
+        "incomplete_session_pairs": [],
+        "new_period_inference": false
+      }
+    },
+    "cold-start": {
+      "metric": "cold-start",
+      "label": "Cold start do processo",
+      "unit": "ms",
+      "attempts": 144,
+      "warmup_observations": 48,
+      "retained_observations": 96,
+      "retained_pairs": 48,
+      "complete_sessions": 12,
+      "primary_difference": {
+        "n": 12,
+        "mean": 0.625,
+        "sd": 6.359942109513548,
+        "ci95": [
+          -3.4159144295625916,
+          4.665914429562592
+        ]
+      },
+      "primary_unit": "equal-weight operational session means",
+      "single_session_mean": 125.14583333333333,
+      "multi_session_mean": 125.77083333333333,
+      "descriptive_ratio_of_session_means": 1.0049941734642918,
+      "descriptive_relative_difference_percent": 0.49941734642917623,
+      "variant_descriptives": {
+        "single_package": {
+          "n": 48,
+          "mean": 125.14583333333333,
+          "median": 124.0,
+          "sd": 8.994063250770768,
+          "min": 103.0,
+          "max": 140.0,
+          "q1": 119.0,
+          "q3": 133.0,
+          "iqr": 14.0,
+          "quartile_method": "linear inclusive (Excel PERCENTILE.INC)"
+        },
+        "multi_package": {
+          "n": 48,
+          "mean": 125.77083333333333,
+          "median": 121.0,
+          "sd": 11.836186101039461,
+          "min": 105.0,
+          "max": 152.0,
+          "q1": 118.0,
+          "q3": 133.0,
+          "iqr": 15.0,
+          "quartile_method": "linear inclusive (Excel PERCENTILE.INC)"
+        }
+      },
+      "warmup_descriptives": {
+        "single_package": {
+          "n": 24,
+          "mean": 134.29166666666666,
+          "median": 133.5,
+          "sd": 22.537850610582357,
+          "min": 106.0,
+          "max": 207.0,
+          "q1": 118.0,
+          "q3": 141.25,
+          "iqr": 23.25,
+          "quartile_method": "linear inclusive (Excel PERCENTILE.INC)"
+        },
+        "multi_package": {
+          "n": 24,
+          "mean": 125.5,
+          "median": 123.5,
+          "sd": 13.657296186670141,
+          "min": 105.0,
+          "max": 167.0,
+          "q1": 118.0,
+          "q3": 133.25,
+          "iqr": 15.25,
+          "quartile_method": "linear inclusive (Excel PERCENTILE.INC)"
+        }
+      },
+      "pair_difference_descriptives": {
+        "n": 48,
+        "mean": 0.625,
+        "median": 1.0,
+        "sd": 14.34769608608725,
+        "min": -27.0,
+        "max": 32.0,
+        "q1": -14.0,
+        "q3": 11.5,
+        "iqr": 25.5,
+        "quartile_method": "linear inclusive (Excel PERCENTILE.INC)"
+      },
+      "pointwise_not_simultaneous": true,
+      "practical_margin": null,
+      "diagnostics": {
+        "leave_one_session_out": [
+          {
+            "omitted_session": "cold-start-v2-s01",
+            "mean": 1.0227272727272727
+          },
+          {
+            "omitted_session": "cold-start-v2-s02",
+            "mean": 0.7954545454545454
+          },
+          {
+            "omitted_session": "cold-start-v2-s03",
+            "mean": 1.4318181818181819
+          },
+          {
+            "omitted_session": "cold-start-v2-s04",
+            "mean": 1.0681818181818181
+          },
+          {
+            "omitted_session": "cold-start-v2-s05",
+            "mean": 1.2954545454545454
+          },
+          {
+            "omitted_session": "cold-start-v2-s06",
+            "mean": 0.29545454545454547
+          },
+          {
+            "omitted_session": "cold-start-v2-s07",
+            "mean": -0.5
+          },
+          {
+            "omitted_session": "cold-start-v2-s08",
+            "mean": 0.1590909090909091
+          },
+          {
+            "omitted_session": "cold-start-v2-s09",
+            "mean": 0.8863636363636364
+          },
+          {
+            "omitted_session": "cold-start-v2-s10",
+            "mean": 0.4090909090909091
+          },
+          {
+            "omitted_session": "cold-start-v2-s11",
+            "mean": 0.7045454545454546
+          },
+          {
+            "omitted_session": "cold-start-v2-s12",
+            "mean": -0.06818181818181818
+          }
+        ],
+        "leave_one_session_out_mean_range": [
+          -0.5,
+          1.4318181818181819
+        ],
+        "adjacent_session_blocks": [
+          {
+            "sessions": [
+              "cold-start-v2-s01",
+              "cold-start-v2-s02"
+            ],
+            "mean_difference": -2.5
+          },
+          {
+            "sessions": [
+              "cold-start-v2-s03",
+              "cold-start-v2-s04"
+            ],
+            "mean_difference": -6.25
+          },
+          {
+            "sessions": [
+              "cold-start-v2-s05",
+              "cold-start-v2-s06"
+            ],
+            "mean_difference": -1.25
+          },
+          {
+            "sessions": [
+              "cold-start-v2-s07",
+              "cold-start-v2-s08"
+            ],
+            "mean_difference": 9.375
+          },
+          {
+            "sessions": [
+              "cold-start-v2-s09",
+              "cold-start-v2-s10"
+            ],
+            "mean_difference": 0.375
+          },
+          {
+            "sessions": [
+              "cold-start-v2-s11",
+              "cold-start-v2-s12"
+            ],
+            "mean_difference": 4.0
+          }
+        ],
+        "adjacent_session_blocks_sensitivity": {
+          "n": 6,
+          "mean": 0.625,
+          "sd": 5.450917353987308,
+          "ci95": [
+            -5.095386941401798,
+            6.345386941401798
+          ]
+        },
+        "omitted_last_if_odd": null,
+        "difference_by_first_variant": {
+          "single_package": {
+            "n": 24,
+            "mean": 1.7916666666666667,
+            "median": 2.0,
+            "sd": 14.88208484303736,
+            "min": -21.0,
+            "max": 32.0,
+            "q1": -14.25,
+            "q3": 11.5,
+            "iqr": 25.75,
+            "quartile_method": "linear inclusive (Excel PERCENTILE.INC)"
+          },
+          "multi_package": {
+            "n": 24,
+            "mean": -0.5416666666666666,
+            "median": -1.5,
+            "sd": 14.01235221127251,
+            "min": -27.0,
+            "max": 27.0,
+            "q1": -11.0,
+            "q3": 9.5,
+            "iqr": 20.5,
+            "quartile_method": "linear inclusive (Excel PERCENTILE.INC)"
+          }
+        },
+        "chronological_session_means": [
+          {
+            "session": "cold-start-v2-s01",
+            "difference": -3.75,
+            "started_at_utc": "2026-09-07T00:24:19.817140+00:00",
+            "source_period": "original"
+          },
+          {
+            "session": "cold-start-v2-s02",
+            "difference": -1.25,
+            "started_at_utc": "2026-09-07T00:27:01.054252+00:00",
+            "source_period": "original"
+          },
+          {
+            "session": "cold-start-v2-s03",
+            "difference": -8.25,
+            "started_at_utc": "2026-09-07T00:29:27.652684+00:00",
+            "source_period": "original"
+          },
+          {
+            "session": "cold-start-v2-s04",
+            "difference": -4.25,
+            "started_at_utc": "2026-09-07T00:31:51.672681+00:00",
+            "source_period": "original"
+          },
+          {
+            "session": "cold-start-v2-s05",
+            "difference": -6.75,
+            "started_at_utc": "2026-09-07T00:34:28.708017+00:00",
+            "source_period": "original"
+          },
+          {
+            "session": "cold-start-v2-s06",
+            "difference": 4.25,
+            "started_at_utc": "2026-09-07T00:37:06.690488+00:00",
+            "source_period": "original"
+          },
+          {
+            "session": "cold-start-v2-s07",
+            "difference": 13.0,
+            "started_at_utc": "2026-09-07T00:39:29.360913+00:00",
+            "source_period": "original"
+          },
+          {
+            "session": "cold-start-v2-s08",
+            "difference": 5.75,
+            "started_at_utc": "2026-09-07T00:42:10.576730+00:00",
+            "source_period": "original"
+          },
+          {
+            "session": "cold-start-v2-s09",
+            "difference": -2.25,
+            "started_at_utc": "2026-09-07T00:44:52.310845+00:00",
+            "source_period": "original"
+          },
+          {
+            "session": "cold-start-v2-s10",
+            "difference": 3.0,
+            "started_at_utc": "2026-09-07T00:47:19.069803+00:00",
+            "source_period": "original"
+          },
+          {
+            "session": "cold-start-v2-s11",
+            "difference": -0.25,
+            "started_at_utc": "2026-09-07T00:49:40.230979+00:00",
+            "source_period": "original"
+          },
+          {
+            "session": "cold-start-v2-s12",
+            "difference": 8.25,
+            "started_at_utc": "2026-09-07T00:52:07.873863+00:00",
+            "source_period": "original"
+          }
+        ],
+        "incomplete_session_pairs": [],
+        "new_period_inference": false
+      }
+    },
+    "memory": {
+      "metric": "memory",
+      "label": "TOTAL PSS no catálogo pronto",
+      "unit": "MB",
+      "attempts": 96,
+      "warmup_observations": 32,
+      "retained_observations": 64,
+      "retained_pairs": 32,
+      "complete_sessions": 8,
+      "primary_difference": {
+        "n": 8,
+        "mean": 5.5759039999999995,
+        "sd": 15.475358992296812,
+        "ci95": [
+          -7.361819887290618,
+          18.513627887290617
+        ]
+      },
+      "primary_unit": "equal-weight operational session means",
+      "single_session_mean": 246.814016,
+      "multi_session_mean": 252.38992000000002,
+      "descriptive_ratio_of_session_means": 1.0225915208964471,
+      "descriptive_relative_difference_percent": 2.2591520896447115,
+      "variant_descriptives": {
+        "single_package": {
+          "n": 32,
+          "mean": 246.814016,
+          "median": 252.344832,
+          "sd": 31.363666632640424,
+          "min": 74.971136,
+          "max": 253.548544,
+          "q1": 252.11289599999998,
+          "q3": 252.70528,
+          "iqr": 0.5923840000000098,
+          "quartile_method": "linear inclusive (Excel PERCENTILE.INC)"
+        },
+        "multi_package": {
+          "n": 32,
+          "mean": 252.38992,
+          "median": 252.41088000000002,
+          "sd": 0.5629839266452491,
+          "min": 251.210752,
+          "max": 253.555712,
+          "q1": 252.030976,
+          "q3": 252.79872,
+          "iqr": 0.7677439999999933,
+          "quartile_method": "linear inclusive (Excel PERCENTILE.INC)"
+        }
+      },
+      "warmup_descriptives": {
+        "single_package": {
+          "n": 16,
+          "mean": 253.035584,
+          "median": 253.25158399999998,
+          "sd": 0.8091290476535866,
+          "min": 251.940864,
+          "max": 254.174208,
+          "q1": 252.33612800000003,
+          "q3": 253.637376,
+          "iqr": 1.3012479999999584,
+          "quartile_method": "linear inclusive (Excel PERCENTILE.INC)"
+        },
+        "multi_package": {
+          "n": 16,
+          "mean": 253.33356799999999,
+          "median": 253.481472,
+          "sd": 1.040117246642256,
+          "min": 251.810816,
+          "max": 255.369216,
+          "q1": 252.494848,
+          "q3": 253.743104,
+          "iqr": 1.2482559999999978,
+          "quartile_method": "linear inclusive (Excel PERCENTILE.INC)"
+        }
+      },
+      "pair_difference_descriptives": {
+        "n": 32,
+        "mean": 5.5759039999999995,
+        "median": -0.031232000000002813,
+        "sd": 31.150751265079684,
+        "min": -1.1284479999999917,
+        "max": 176.239616,
+        "q1": -0.4305920000000114,
+        "q3": 0.4787200000000098,
+        "iqr": 0.9093120000000212,
+        "quartile_method": "linear inclusive (Excel PERCENTILE.INC)"
+      },
+      "pointwise_not_simultaneous": true,
+      "practical_margin": null,
+      "diagnostics": {
+        "leave_one_session_out": [
+          {
+            "omitted_session": "memory-v2-s01",
+            "mean": 0.10715428571428427
+          },
+          {
+            "omitted_session": "memory-v2-s02",
+            "mean": 6.418651428571428
+          },
+          {
+            "omitted_session": "memory-v2-s03",
+            "mean": 6.413129142857142
+          },
+          {
+            "omitted_session": "memory-v2-s04",
+            "mean": 6.2576274285714275
+          },
+          {
+            "omitted_session": "memory-v2-s05",
+            "mean": 6.420809142857143
+          },
+          {
+            "omitted_session": "memory-v2-s06",
+            "mean": 6.250605714285714
+          },
+          {
+            "omitted_session": "memory-v2-s07",
+            "mean": 6.360393142857142
+          },
+          {
+            "omitted_session": "memory-v2-s08",
+            "mean": 6.378861714285715
+          }
+        ],
+        "leave_one_session_out_mean_range": [
+          0.10715428571428427,
+          6.420809142857143
+        ],
+        "adjacent_session_blocks": [
+          {
+            "sessions": [
+              "memory-v2-s01",
+              "memory-v2-s02"
+            ],
+            "mean_difference": 21.766912000000005
+          },
+          {
+            "sessions": [
+              "memory-v2-s03",
+              "memory-v2-s04"
+            ],
+            "mean_difference": 0.2595840000000038
+          },
+          {
+            "sessions": [
+              "memory-v2-s05",
+              "memory-v2-s06"
+            ],
+            "mean_difference": 0.2572799999999944
+          },
+          {
+            "sessions": [
+              "memory-v2-s07",
+              "memory-v2-s08"
+            ],
+            "mean_difference": 0.019839999999994973
+          }
+        ],
+        "adjacent_session_blocks_sensitivity": {
+          "n": 4,
+          "mean": 5.5759039999999995,
+          "sd": 10.794591343568566,
+          "ci95": [
+            -11.60069966919364,
+            22.75250766919364
+          ]
+        },
+        "omitted_last_if_odd": null,
+        "difference_by_first_variant": {
+          "single_package": {
+            "n": 16,
+            "mean": -0.10918399999999906,
+            "median": -0.1003520000000151,
+            "sd": 0.6007250856729711,
+            "min": -1.1284479999999917,
+            "max": 0.933887999999996,
+            "q1": -0.5655040000000042,
+            "q3": 0.3962879999999984,
+            "iqr": 0.9617920000000026,
+            "quartile_method": "linear inclusive (Excel PERCENTILE.INC)"
+          },
+          "multi_package": {
+            "n": 16,
+            "mean": 11.260991999999998,
+            "median": -0.006143999999991934,
+            "sd": 44.00135464441113,
+            "min": -0.5253120000000138,
+            "max": 176.239616,
+            "q1": -0.33075200000000393,
+            "q3": 0.7016959999999983,
+            "iqr": 1.0324480000000023,
+            "quartile_method": "linear inclusive (Excel PERCENTILE.INC)"
+          }
+        },
+        "chronological_session_means": [
+          {
+            "session": "memory-v2-s01",
+            "difference": 43.857152000000006,
+            "started_at_utc": "2026-09-07T00:55:35.281551+00:00",
+            "source_period": "original"
+          },
+          {
+            "session": "memory-v2-s02",
+            "difference": -0.3233279999999965,
+            "started_at_utc": "2026-09-07T01:00:12.566071+00:00",
+            "source_period": "original"
+          },
+          {
+            "session": "memory-v2-s03",
+            "difference": -0.2846719999999934,
+            "started_at_utc": "2026-09-07T01:04:50.072322+00:00",
+            "source_period": "original"
+          },
+          {
+            "session": "memory-v2-s04",
+            "difference": 0.803840000000001,
+            "started_at_utc": "2026-09-07T01:09:29.627910+00:00",
+            "source_period": "original"
+          },
+          {
+            "session": "memory-v2-s05",
+            "difference": -0.3384320000000045,
+            "started_at_utc": "2026-09-07T01:14:01.966011+00:00",
+            "source_period": "original"
+          },
+          {
+            "session": "memory-v2-s06",
+            "difference": 0.8529919999999933,
+            "started_at_utc": "2026-09-07T01:18:34.452438+00:00",
+            "source_period": "original"
+          },
+          {
+            "session": "memory-v2-s07",
+            "difference": 0.08447999999999922,
+            "started_at_utc": "2026-09-07T01:23:18.214458+00:00",
+            "source_period": "original"
+          },
+          {
+            "session": "memory-v2-s08",
+            "difference": -0.04480000000000928,
+            "started_at_utc": "2026-09-07T01:28:13.585998+00:00",
+            "source_period": "original"
+          }
+        ],
+        "incomplete_session_pairs": [],
+        "new_period_inference": false
+      }
+    },
+    "navigation": {
+      "metric": "navigation",
+      "label": "Navegação até callback pós-frame",
+      "unit": "ms",
+      "attempts": 144,
+      "warmup_observations": 48,
+      "retained_observations": 96,
+      "retained_pairs": 48,
+      "complete_sessions": 12,
+      "primary_difference": {
+        "n": 12,
+        "mean": 0.37027083333333344,
+        "sd": 3.749668661814021,
+        "ci95": [
+          -2.012154971916939,
+          2.7526966385836062
+        ]
+      },
+      "primary_unit": "equal-weight operational session means",
+      "single_session_mean": 12.205291666666666,
+      "multi_session_mean": 12.5755625,
+      "descriptive_ratio_of_session_means": 1.0303369098785706,
+      "descriptive_relative_difference_percent": 3.033690987857063,
+      "variant_descriptives": {
+        "single_package": {
+          "n": 48,
+          "mean": 12.205291666666666,
+          "median": 11.491,
+          "sd": 4.738450621891009,
+          "min": 5.566,
+          "max": 24.374,
+          "q1": 7.92525,
+          "q3": 14.83625,
+          "iqr": 6.911,
+          "quartile_method": "linear inclusive (Excel PERCENTILE.INC)"
+        },
+        "multi_package": {
+          "n": 48,
+          "mean": 12.5755625,
+          "median": 13.354,
+          "sd": 4.643964721704523,
+          "min": 6.491,
+          "max": 21.197,
+          "q1": 7.687250000000001,
+          "q3": 16.209500000000002,
+          "iqr": 8.522250000000001,
+          "quartile_method": "linear inclusive (Excel PERCENTILE.INC)"
+        }
+      },
+      "warmup_descriptives": {
+        "single_package": {
+          "n": 24,
+          "mean": 11.592458333333333,
+          "median": 11.097999999999999,
+          "sd": 3.4876684996435365,
+          "min": 6.831,
+          "max": 19.599,
+          "q1": 9.56475,
+          "q3": 13.35875,
+          "iqr": 3.7940000000000005,
+          "quartile_method": "linear inclusive (Excel PERCENTILE.INC)"
+        },
+        "multi_package": {
+          "n": 24,
+          "mean": 12.636208333333332,
+          "median": 11.850999999999999,
+          "sd": 4.541100345292371,
+          "min": 6.914,
+          "max": 22.708,
+          "q1": 8.23025,
+          "q3": 15.991249999999999,
+          "iqr": 7.760999999999999,
+          "quartile_method": "linear inclusive (Excel PERCENTILE.INC)"
+        }
+      },
+      "pair_difference_descriptives": {
+        "n": 48,
+        "mean": 0.3702708333333335,
+        "median": 0.018500000000001293,
+        "sd": 6.331153714025633,
+        "min": -14.747,
+        "max": 14.337,
+        "q1": -4.172000000000001,
+        "q3": 4.90225,
+        "iqr": 9.074250000000001,
+        "quartile_method": "linear inclusive (Excel PERCENTILE.INC)"
+      },
+      "pointwise_not_simultaneous": true,
+      "practical_margin": null,
+      "diagnostics": {
+        "leave_one_session_out": [
+          {
+            "omitted_session": "navigation-v2-s01",
+            "mean": 0.41768181818181827
+          },
+          {
+            "omitted_session": "navigation-v2-s02",
+            "mean": 0.4645000000000001
+          },
+          {
+            "omitted_session": "navigation-v2-s03",
+            "mean": 0.4995454545454547
+          },
+          {
+            "omitted_session": "navigation-v2-s04",
+            "mean": -0.024454545454545364
+          },
+          {
+            "omitted_session": "navigation-v2-s05",
+            "mean": 1.1907727272727273
+          },
+          {
+            "omitted_session": "navigation-v2-s06",
+            "mean": 0.13656818181818184
+          },
+          {
+            "omitted_session": "navigation-v2-s07",
+            "mean": 0.0328636363636365
+          },
+          {
+            "omitted_session": "navigation-v2-s08",
+            "mean": 0.03729545454545453
+          },
+          {
+            "omitted_session": "navigation-v2-s09",
+            "mean": 0.6450000000000001
+          },
+          {
+            "omitted_session": "navigation-v2-s10",
+            "mean": 0.15493181818181825
+          },
+          {
+            "omitted_session": "navigation-v2-s11",
+            "mean": 0.5120227272727274
+          },
+          {
+            "omitted_session": "navigation-v2-s12",
+            "mean": 0.3765227272727274
+          }
+        ],
+        "leave_one_session_out_mean_range": [
+          -0.024454545454545364,
+          1.1907727272727273
+        ],
+        "adjacent_session_blocks": [
+          {
+            "sessions": [
+              "navigation-v2-s01",
+              "navigation-v2-s02"
+            ],
+            "mean_difference": -0.40874999999999995
+          },
+          {
+            "sessions": [
+              "navigation-v2-s03",
+              "navigation-v2-s04"
+            ],
+            "mean_difference": 1.83025
+          },
+          {
+            "sessions": [
+              "navigation-v2-s05",
+              "navigation-v2-s06"
+            ],
+            "mean_difference": -2.857125
+          },
+          {
+            "sessions": [
+              "navigation-v2-s07",
+              "navigation-v2-s08"
+            ],
+            "mean_difference": 4.057375
+          },
+          {
+            "sessions": [
+              "navigation-v2-s09",
+              "navigation-v2-s10"
+            ],
+            "mean_difference": 0.04362500000000025
+          },
+          {
+            "sessions": [
+              "navigation-v2-s11",
+              "navigation-v2-s12"
+            ],
+            "mean_difference": -0.4437500000000002
+          }
+        ],
+        "adjacent_session_blocks_sensitivity": {
+          "n": 6,
+          "mean": 0.37027083333333344,
+          "sd": 2.345999191997765,
+          "ci95": [
+            -2.0917043299163036,
+            2.8322459965829707
+          ]
+        },
+        "omitted_last_if_odd": null,
+        "difference_by_first_variant": {
+          "single_package": {
+            "n": 24,
+            "mean": -0.6026666666666665,
+            "median": -1.4709999999999996,
+            "sd": 5.868772604562045,
+            "min": -11.123,
+            "max": 11.455000000000002,
+            "q1": -4.6045,
+            "q3": 3.496749999999999,
+            "iqr": 8.101249999999999,
+            "quartile_method": "linear inclusive (Excel PERCENTILE.INC)"
+          },
+          "multi_package": {
+            "n": 24,
+            "mean": 1.3432083333333336,
+            "median": 0.684499999999999,
+            "sd": 6.744757635631231,
+            "min": -14.747,
+            "max": 14.337,
+            "q1": -2.1872500000000006,
+            "q3": 5.671249999999999,
+            "iqr": 7.858499999999999,
+            "quartile_method": "linear inclusive (Excel PERCENTILE.INC)"
+          }
+        },
+        "chronological_session_means": [
+          {
+            "session": "navigation-v2-s01",
+            "difference": -0.15124999999999988,
+            "started_at_utc": "2026-09-07T01:33:00.524463+00:00",
+            "source_period": "original"
+          },
+          {
+            "session": "navigation-v2-s02",
+            "difference": -0.66625,
+            "started_at_utc": "2026-09-07T01:37:47.119574+00:00",
+            "source_period": "original"
+          },
+          {
+            "session": "navigation-v2-s03",
+            "difference": -1.0517500000000002,
+            "started_at_utc": "2026-09-07T01:42:26.384085+00:00",
+            "source_period": "original"
+          },
+          {
+            "session": "navigation-v2-s04",
+            "difference": 4.71225,
+            "started_at_utc": "2026-09-07T23:07:01.051665+00:00",
+            "source_period": "continuation"
+          },
+          {
+            "session": "navigation-v2-s05",
+            "difference": -8.65525,
+            "started_at_utc": "2026-09-07T23:11:40.639304+00:00",
+            "source_period": "continuation"
+          },
+          {
+            "session": "navigation-v2-s06",
+            "difference": 2.9410000000000007,
+            "started_at_utc": "2026-09-07T23:16:26.548484+00:00",
+            "source_period": "continuation"
+          },
+          {
+            "session": "navigation-v2-s07",
+            "difference": 4.0817499999999995,
+            "started_at_utc": "2026-09-07T23:21:22.743800+00:00",
+            "source_period": "continuation"
+          },
+          {
+            "session": "navigation-v2-s08",
+            "difference": 4.033000000000001,
+            "started_at_utc": "2026-09-07T23:26:07.111063+00:00",
+            "source_period": "continuation"
+          },
+          {
+            "session": "navigation-v2-s09",
+            "difference": -2.65175,
+            "started_at_utc": "2026-09-07T23:31:11.050465+00:00",
+            "source_period": "continuation"
+          },
+          {
+            "session": "navigation-v2-s10",
+            "difference": 2.7390000000000003,
+            "started_at_utc": "2026-09-07T23:36:01.229541+00:00",
+            "source_period": "continuation"
+          },
+          {
+            "session": "navigation-v2-s11",
+            "difference": -1.1890000000000003,
+            "started_at_utc": "2026-09-07T23:40:44.649848+00:00",
+            "source_period": "continuation"
+          },
+          {
+            "session": "navigation-v2-s12",
+            "difference": 0.3014999999999999,
+            "started_at_utc": "2026-09-07T23:45:40.617373+00:00",
+            "source_period": "continuation"
+          }
+        ],
+        "incomplete_session_pairs": [],
+        "new_period_inference": false
+      }
+    }
+  },
+  "apk": {
+    "single_package": {
+      "all_builds": 24,
+      "retained_builds": 16,
+      "unique_sizes_bytes": [
+        49363818
+      ],
+      "unique_hashes": 24,
+      "mb": [
+        49.363818
+      ]
+    },
+    "multi_package": {
+      "all_builds": 24,
+      "retained_builds": 16,
+      "unique_sizes_bytes": [
+        49448754
+      ],
+      "unique_hashes": 24,
+      "mb": [
+        49.448754
+      ]
+    },
+    "difference_bytes": 84936,
+    "difference_mb": 0.084936,
+    "relative_difference_percent": 0.17206124534370495,
+    "inferential_interval": null,
+    "descriptive_only": true,
+    "note": "Universal release artifacts; repeated sizes do not imply identical bytes. Composition is a separate diagnostic."
+  },
+  "attempts": 432,
+  "warmup_observations": 144,
+  "retained_observations": 288,
+  "retained_pairs": 144,
+  "complete_sessions": 40,
+  "invalid_observations": [],
+  "incomplete_sessions": [],
+  "excluded_preparations": [
+    {
+      "campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/continuation-20260907/campaign.json",
+        "sha256": "325bca3d6c534b60bcedcc4ef4ecfca2cfec3974f2a4695906e106e6dc4f3660"
+      },
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/continuation-20260907/final/navigation-v2-s04/batch.json",
+        "sha256": "bca68e3149635aae6d2e5a3fd3357ebf99fb3a178144318d98821aeb778ce1c5"
+      },
+      "observations": 0,
+      "included_in_final": false,
+      "reason": "android_environment_out_of_bounds:{\"battery_percent\": 66, \"battery_temperature_c\": 19.2, \"usb_powered\": true, \"thermal_status\": 0}",
+      "condition": {
+        "battery_percent": 66,
+        "battery_temperature_c": 19.2,
+        "usb_powered": true,
+        "thermal_status": 0
+      },
+      "session_id": "navigation-v2-s04",
+      "started_at_utc": "2026-09-07T22:38:30.606443+00:00",
+      "finished_at_utc": "2026-09-07T22:39:54.133048+00:00",
+      "files_preserved": 88,
+      "command_records_verified": 26
+    }
+  ],
+  "navigation_thermal_conditions": {
+    "original": {
+      "sessions": 3,
+      "attempts": 36,
+      "temperature_before_after_c_range": [
+        21.4,
+        22.0
+      ],
+      "protocol_version": "2.0.1"
+    },
+    "continuation": {
+      "sessions": 9,
+      "attempts": 108,
+      "temperature_before_after_c_range": [
+        18.7,
+        20.9
+      ],
+      "protocol_version": "2.0.2"
+    }
+  },
+  "recollection_required": false,
+  "new_acquisition_performed": false,
+  "limits": [
+    "IC pontuais de 95%, sem cobertura simultânea para quatro métricas.",
+    "Médias de sessão aproximadamente normais e independentes são pressupostos, não resultados comprovados.",
+    "Um host, um aparelho e duas implementações; sem inferência para todos os aplicativos ou aparelhos.",
+    "Alternância determinística não é randomização; sessões e caches podem manter dependência.",
+    "Navegação em dois períodos: três sessões em 2.0.1 e nove em 2.0.2, sem isolamento causal da temperatura.",
+    "Nenhuma margem prática, equivalência, TOST ou não inferioridade; IC contendo zero não prova ausência de custo.",
+    "PSS no instante predefinido não demonstra platô; navegação não mede apresentação física nem conteúdo pronto."
+  ]
+}

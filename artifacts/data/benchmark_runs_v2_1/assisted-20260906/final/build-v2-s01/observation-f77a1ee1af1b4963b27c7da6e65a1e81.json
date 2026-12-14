@@ -1,0 +1,57 @@
+{
+  "schema_version": 2,
+  "protocol_version": "2.0.1",
+  "phase": "final",
+  "batch_id": "build-v2-s01",
+  "metric": "build",
+  "variant": "multi_package",
+  "pair_id": "final-002",
+  "order_in_pair": 2,
+  "warmup": false,
+  "valid": true,
+  "invalid_reasons": [],
+  "included_in_final": true,
+  "run_id": "f77a1ee1af1b4963b27c7da6e65a1e81",
+  "metrics": {
+    "bytes": 49448754,
+    "artifact_mb": 49.448754,
+    "build_seconds": 36.3119612
+  },
+  "started_at_utc": "2026-09-06T23:28:50.521097+00:00",
+  "command_index_start": 24,
+  "host_condition": {
+    "at_utc": "2026-09-06T23:28:53.536272+00:00",
+    "cpu_percent": 16.9921875,
+    "samples": [
+      {
+        "at_utc": "2026-09-06T23:28:53.521872+00:00",
+        "cpu_percent": 16.9921875
+      }
+    ],
+    "window_seconds": 3,
+    "power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c"
+  },
+  "apk_sha256": "43375f2d13e5d9e9d966fb2ee5ff00f96ab9fbdea9eb4212ea6980a0f9f8e869",
+  "artifact": {
+    "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/build-v2-s01/f77a1ee1af1b4963b27c7da6e65a1e81/multi_package.apk",
+    "sha256": "43375f2d13e5d9e9d966fb2ee5ff00f96ab9fbdea9eb4212ea6980a0f9f8e869",
+    "bytes": 49448754,
+    "mode": "release",
+    "defines": [
+      "TCC_BENCHMARK_DATA=true",
+      "TCC_BENCHMARK_INSTRUMENTATION=true",
+      "TCC_NAVIGATION_BENCHMARK=true",
+      "TCC_SNAPSHOT_SHA256=82bb62b7667c991998074a23d4ea0f28975c3bc85b00199d6312d8b17f3852e6"
+    ],
+    "abis": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86_64"
+    ],
+    "build_seconds": 36.3119612,
+    "artifact_mb": 49.448754
+  },
+  "finished_at_utc": "2026-09-06T23:29:53.955372+00:00",
+  "command_index_end": 27,
+  "primary_session_eligible": true
+}

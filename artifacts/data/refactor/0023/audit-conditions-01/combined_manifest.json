@@ -1,0 +1,1782 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "plan": "0023",
+  "recorded_at_utc": "2026-09-07T23:51:31.115795+00:00",
+  "protocol_versions": [
+    "2.0.1",
+    "2.0.2"
+  ],
+  "mode": "assisted",
+  "new_measurements": 0,
+  "original_campaign": {
+    "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/campaign.json",
+    "sha256": "744be10cbe029964c4354a8452976bc5dcb588f8a5e9abe5f5987a51f23a6066",
+    "status": "interrupted_review_required",
+    "error": "CampaignError:campaign_cancel_requested"
+  },
+  "continuation_campaign": {
+    "path": "artifacts/data/benchmark_runs_v2_1/continuation-20260907-recovery01/campaign.json",
+    "sha256": "4bcda17733a3fa7161eb1936aa8be4ec0ec85875857406cccf1608cfee86700a",
+    "status": "attempts_completed"
+  },
+  "continuation_manifest": {
+    "path": "artifacts/data/refactor/0023/recovery_manifest.json",
+    "sha256": "95c86c5a603522fbfc5b14bc46468171fcda5f7f88a897d5f48853490ceb092f"
+  },
+  "prepared_from": {
+    "path": "C:\\Users\\usuario\\Desktop\\tcc-usp\\artifacts\\data\\refactor\\0012\\assisted-preparation\\prepared_apps.json",
+    "sha256": "e76590833b8221d2385df6ff8bc024fb18dc00d60330b79ae8f3b0ed1bcde731"
+  },
+  "sessions": [
+    {
+      "metric": "build",
+      "session_id": "build-v2-s01",
+      "status": "passed",
+      "batch_path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/build-v2-s01/batch.json",
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/build-v2-s01/batch.json",
+        "sha256": "c39f8d937f6fb61d3c67b116e2fa78f5adb52852a21a822230a390145228eb44"
+      },
+      "source_campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/campaign.json",
+        "sha256": "744be10cbe029964c4354a8452976bc5dcb588f8a5e9abe5f5987a51f23a6066",
+        "status": "interrupted_review_required",
+        "error": "CampaignError:campaign_cancel_requested"
+      },
+      "source_period": "original",
+      "configuration": {
+        "path": "docs/benchmarks/protocol_v2_1/build.json",
+        "sha256": "9cd8622156898418d739ae421b18b24a2077857b1122d3bce23309c8bb26369a"
+      },
+      "eligible": true,
+      "observations": 6,
+      "retained_pairs": 2,
+      "protocol_version": "2.0.1",
+      "environment_limits": {
+        "host_cpu_window_seconds": 3,
+        "host_cpu_max_percent": 20,
+        "host_power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+        "battery_min_percent": 20,
+        "battery_temp_min_c": 20,
+        "battery_temp_max_c": 35,
+        "thermal_status": 0,
+        "host_cpu_wait_max_seconds": 30
+      },
+      "started_at_utc": "2026-09-06T23:23:22.952751+00:00",
+      "finished_at_utc": "2026-09-06T23:29:55.513488+00:00"
+    },
+    {
+      "metric": "build",
+      "session_id": "build-v2-s02",
+      "status": "passed",
+      "batch_path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/build-v2-s02/batch.json",
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/build-v2-s02/batch.json",
+        "sha256": "feaa9ea1d49da21e99011d295b01a3f4a456e61403dcc0c494c37764eb68ead4"
+      },
+      "source_campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/campaign.json",
+        "sha256": "744be10cbe029964c4354a8452976bc5dcb588f8a5e9abe5f5987a51f23a6066",
+        "status": "interrupted_review_required",
+        "error": "CampaignError:campaign_cancel_requested"
+      },
+      "source_period": "original",
+      "configuration": {
+        "path": "docs/benchmarks/protocol_v2_1/build.json",
+        "sha256": "9cd8622156898418d739ae421b18b24a2077857b1122d3bce23309c8bb26369a"
+      },
+      "eligible": true,
+      "observations": 6,
+      "retained_pairs": 2,
+      "protocol_version": "2.0.1",
+      "environment_limits": {
+        "host_cpu_window_seconds": 3,
+        "host_cpu_max_percent": 20,
+        "host_power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+        "battery_min_percent": 20,
+        "battery_temp_min_c": 20,
+        "battery_temp_max_c": 35,
+        "thermal_status": 0,
+        "host_cpu_wait_max_seconds": 30
+      },
+      "started_at_utc": "2026-09-06T23:31:01.759994+00:00",
+      "finished_at_utc": "2026-09-06T23:37:33.930744+00:00"
+    },
+    {
+      "metric": "build",
+      "session_id": "build-v2-s03",
+      "status": "passed",
+      "batch_path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/build-v2-s03/batch.json",
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/build-v2-s03/batch.json",
+        "sha256": "c202102b01afcdda61ecffe50b587c76f23e7095754a9a7357954d1e8a84faad"
+      },
+      "source_campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/campaign.json",
+        "sha256": "744be10cbe029964c4354a8452976bc5dcb588f8a5e9abe5f5987a51f23a6066",
+        "status": "interrupted_review_required",
+        "error": "CampaignError:campaign_cancel_requested"
+      },
+      "source_period": "original",
+      "configuration": {
+        "path": "docs/benchmarks/protocol_v2_1/build.json",
+        "sha256": "9cd8622156898418d739ae421b18b24a2077857b1122d3bce23309c8bb26369a"
+      },
+      "eligible": true,
+      "observations": 6,
+      "retained_pairs": 2,
+      "protocol_version": "2.0.1",
+      "environment_limits": {
+        "host_cpu_window_seconds": 3,
+        "host_cpu_max_percent": 20,
+        "host_power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+        "battery_min_percent": 20,
+        "battery_temp_min_c": 20,
+        "battery_temp_max_c": 35,
+        "thermal_status": 0,
+        "host_cpu_wait_max_seconds": 30
+      },
+      "started_at_utc": "2026-09-06T23:38:40.421921+00:00",
+      "finished_at_utc": "2026-09-06T23:45:12.194388+00:00"
+    },
+    {
+      "metric": "build",
+      "session_id": "build-v2-s04",
+      "status": "passed",
+      "batch_path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/build-v2-s04/batch.json",
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/build-v2-s04/batch.json",
+        "sha256": "c0d66e162aff62396f63f605802d5190e8bb33dc729f4b8d45d0ad7063873de5"
+      },
+      "source_campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/campaign.json",
+        "sha256": "744be10cbe029964c4354a8452976bc5dcb588f8a5e9abe5f5987a51f23a6066",
+        "status": "interrupted_review_required",
+        "error": "CampaignError:campaign_cancel_requested"
+      },
+      "source_period": "original",
+      "configuration": {
+        "path": "docs/benchmarks/protocol_v2_1/build.json",
+        "sha256": "9cd8622156898418d739ae421b18b24a2077857b1122d3bce23309c8bb26369a"
+      },
+      "eligible": true,
+      "observations": 6,
+      "retained_pairs": 2,
+      "protocol_version": "2.0.1",
+      "environment_limits": {
+        "host_cpu_window_seconds": 3,
+        "host_cpu_max_percent": 20,
+        "host_power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+        "battery_min_percent": 20,
+        "battery_temp_min_c": 20,
+        "battery_temp_max_c": 35,
+        "thermal_status": 0,
+        "host_cpu_wait_max_seconds": 30
+      },
+      "started_at_utc": "2026-09-06T23:46:18.579373+00:00",
+      "finished_at_utc": "2026-09-06T23:52:34.934584+00:00"
+    },
+    {
+      "metric": "build",
+      "session_id": "build-v2-s05",
+      "status": "passed",
+      "batch_path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/build-v2-s05/batch.json",
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/build-v2-s05/batch.json",
+        "sha256": "92c87da4e9b12f993fcb0943b19d1e4d3504d2023ccf1afce5dba6f9ab1227de"
+      },
+      "source_campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/campaign.json",
+        "sha256": "744be10cbe029964c4354a8452976bc5dcb588f8a5e9abe5f5987a51f23a6066",
+        "status": "interrupted_review_required",
+        "error": "CampaignError:campaign_cancel_requested"
+      },
+      "source_period": "original",
+      "configuration": {
+        "path": "docs/benchmarks/protocol_v2_1/build.json",
+        "sha256": "9cd8622156898418d739ae421b18b24a2077857b1122d3bce23309c8bb26369a"
+      },
+      "eligible": true,
+      "observations": 6,
+      "retained_pairs": 2,
+      "protocol_version": "2.0.1",
+      "environment_limits": {
+        "host_cpu_window_seconds": 3,
+        "host_cpu_max_percent": 20,
+        "host_power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+        "battery_min_percent": 20,
+        "battery_temp_min_c": 20,
+        "battery_temp_max_c": 35,
+        "thermal_status": 0,
+        "host_cpu_wait_max_seconds": 30
+      },
+      "started_at_utc": "2026-09-06T23:53:41.239967+00:00",
+      "finished_at_utc": "2026-09-06T23:59:51.424788+00:00"
+    },
+    {
+      "metric": "build",
+      "session_id": "build-v2-s06",
+      "status": "passed",
+      "batch_path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/build-v2-s06/batch.json",
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/build-v2-s06/batch.json",
+        "sha256": "e67257e5d994a7e78fe24cbd8d4c92ab40e1fb003da00ce9d6f9486c10d15e1c"
+      },
+      "source_campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/campaign.json",
+        "sha256": "744be10cbe029964c4354a8452976bc5dcb588f8a5e9abe5f5987a51f23a6066",
+        "status": "interrupted_review_required",
+        "error": "CampaignError:campaign_cancel_requested"
+      },
+      "source_period": "original",
+      "configuration": {
+        "path": "docs/benchmarks/protocol_v2_1/build.json",
+        "sha256": "9cd8622156898418d739ae421b18b24a2077857b1122d3bce23309c8bb26369a"
+      },
+      "eligible": true,
+      "observations": 6,
+      "retained_pairs": 2,
+      "protocol_version": "2.0.1",
+      "environment_limits": {
+        "host_cpu_window_seconds": 3,
+        "host_cpu_max_percent": 20,
+        "host_power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+        "battery_min_percent": 20,
+        "battery_temp_min_c": 20,
+        "battery_temp_max_c": 35,
+        "thermal_status": 0,
+        "host_cpu_wait_max_seconds": 30
+      },
+      "started_at_utc": "2026-09-07T00:00:57.872703+00:00",
+      "finished_at_utc": "2026-09-07T00:07:26.062531+00:00"
+    },
+    {
+      "metric": "build",
+      "session_id": "build-v2-s07",
+      "status": "passed",
+      "batch_path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/build-v2-s07/batch.json",
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/build-v2-s07/batch.json",
+        "sha256": "2aa15b4725e50deba6f645bd4a659976a1b9c2387807b6eda04b0eab5292f113"
+      },
+      "source_campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/campaign.json",
+        "sha256": "744be10cbe029964c4354a8452976bc5dcb588f8a5e9abe5f5987a51f23a6066",
+        "status": "interrupted_review_required",
+        "error": "CampaignError:campaign_cancel_requested"
+      },
+      "source_period": "original",
+      "configuration": {
+        "path": "docs/benchmarks/protocol_v2_1/build.json",
+        "sha256": "9cd8622156898418d739ae421b18b24a2077857b1122d3bce23309c8bb26369a"
+      },
+      "eligible": true,
+      "observations": 6,
+      "retained_pairs": 2,
+      "protocol_version": "2.0.1",
+      "environment_limits": {
+        "host_cpu_window_seconds": 3,
+        "host_cpu_max_percent": 20,
+        "host_power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+        "battery_min_percent": 20,
+        "battery_temp_min_c": 20,
+        "battery_temp_max_c": 35,
+        "thermal_status": 0,
+        "host_cpu_wait_max_seconds": 30
+      },
+      "started_at_utc": "2026-09-07T00:08:33.133130+00:00",
+      "finished_at_utc": "2026-09-07T00:15:08.099763+00:00"
+    },
+    {
+      "metric": "build",
+      "session_id": "build-v2-s08",
+      "status": "passed",
+      "batch_path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/build-v2-s08/batch.json",
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/build-v2-s08/batch.json",
+        "sha256": "3b7d272374466465dc56d274ca890c39d50b45e55fcc5283e683858c1254772c"
+      },
+      "source_campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/campaign.json",
+        "sha256": "744be10cbe029964c4354a8452976bc5dcb588f8a5e9abe5f5987a51f23a6066",
+        "status": "interrupted_review_required",
+        "error": "CampaignError:campaign_cancel_requested"
+      },
+      "source_period": "original",
+      "configuration": {
+        "path": "docs/benchmarks/protocol_v2_1/build.json",
+        "sha256": "9cd8622156898418d739ae421b18b24a2077857b1122d3bce23309c8bb26369a"
+      },
+      "eligible": true,
+      "observations": 6,
+      "retained_pairs": 2,
+      "protocol_version": "2.0.1",
+      "environment_limits": {
+        "host_cpu_window_seconds": 3,
+        "host_cpu_max_percent": 20,
+        "host_power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+        "battery_min_percent": 20,
+        "battery_temp_min_c": 20,
+        "battery_temp_max_c": 35,
+        "thermal_status": 0,
+        "host_cpu_wait_max_seconds": 30
+      },
+      "started_at_utc": "2026-09-07T00:16:18.455575+00:00",
+      "finished_at_utc": "2026-09-07T00:22:40.361669+00:00"
+    },
+    {
+      "metric": "cold-start",
+      "session_id": "cold-start-v2-s01",
+      "status": "passed",
+      "batch_path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/cold-start-v2-s01/batch.json",
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/cold-start-v2-s01/batch.json",
+        "sha256": "a942f9f5814e7af101e4c81326290c8283657ad803d8ff07729bc59d98a170c5"
+      },
+      "source_campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/campaign.json",
+        "sha256": "744be10cbe029964c4354a8452976bc5dcb588f8a5e9abe5f5987a51f23a6066",
+        "status": "interrupted_review_required",
+        "error": "CampaignError:campaign_cancel_requested"
+      },
+      "source_period": "original",
+      "configuration": {
+        "path": "docs/benchmarks/protocol_v2_1/cold-start.json",
+        "sha256": "e5b2b88c04f2b1ba0be21d9ee5005a1c8e52af27e38338d773e799ed96daf607"
+      },
+      "eligible": true,
+      "observations": 12,
+      "retained_pairs": 4,
+      "protocol_version": "2.0.1",
+      "environment_limits": {
+        "host_cpu_window_seconds": 3,
+        "host_cpu_max_percent": 20,
+        "host_power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+        "battery_min_percent": 20,
+        "battery_temp_min_c": 20,
+        "battery_temp_max_c": 35,
+        "thermal_status": 0,
+        "host_cpu_wait_max_seconds": 30
+      },
+      "started_at_utc": "2026-09-07T00:23:47.347835+00:00",
+      "finished_at_utc": "2026-09-07T00:25:12.287287+00:00"
+    },
+    {
+      "metric": "cold-start",
+      "session_id": "cold-start-v2-s02",
+      "status": "passed",
+      "batch_path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/cold-start-v2-s02/batch.json",
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/cold-start-v2-s02/batch.json",
+        "sha256": "0a540562c1c22f45e90680d8ec88c7aa9c5adbb835e4ef45adcd31fd032a2ebc"
+      },
+      "source_campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/campaign.json",
+        "sha256": "744be10cbe029964c4354a8452976bc5dcb588f8a5e9abe5f5987a51f23a6066",
+        "status": "interrupted_review_required",
+        "error": "CampaignError:campaign_cancel_requested"
+      },
+      "source_period": "original",
+      "configuration": {
+        "path": "docs/benchmarks/protocol_v2_1/cold-start.json",
+        "sha256": "e5b2b88c04f2b1ba0be21d9ee5005a1c8e52af27e38338d773e799ed96daf607"
+      },
+      "eligible": true,
+      "observations": 12,
+      "retained_pairs": 4,
+      "protocol_version": "2.0.1",
+      "environment_limits": {
+        "host_cpu_window_seconds": 3,
+        "host_cpu_max_percent": 20,
+        "host_power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+        "battery_min_percent": 20,
+        "battery_temp_min_c": 20,
+        "battery_temp_max_c": 35,
+        "thermal_status": 0,
+        "host_cpu_wait_max_seconds": 30
+      },
+      "started_at_utc": "2026-09-07T00:26:19.557458+00:00",
+      "finished_at_utc": "2026-09-07T00:27:47.504078+00:00"
+    },
+    {
+      "metric": "cold-start",
+      "session_id": "cold-start-v2-s03",
+      "status": "passed",
+      "batch_path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/cold-start-v2-s03/batch.json",
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/cold-start-v2-s03/batch.json",
+        "sha256": "5db9a8ac095f81abff0c78cf3147bfa1e4680f4310d03e764ced7ced2c933894"
+      },
+      "source_campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/campaign.json",
+        "sha256": "744be10cbe029964c4354a8452976bc5dcb588f8a5e9abe5f5987a51f23a6066",
+        "status": "interrupted_review_required",
+        "error": "CampaignError:campaign_cancel_requested"
+      },
+      "source_period": "original",
+      "configuration": {
+        "path": "docs/benchmarks/protocol_v2_1/cold-start.json",
+        "sha256": "e5b2b88c04f2b1ba0be21d9ee5005a1c8e52af27e38338d773e799ed96daf607"
+      },
+      "eligible": true,
+      "observations": 12,
+      "retained_pairs": 4,
+      "protocol_version": "2.0.1",
+      "environment_limits": {
+        "host_cpu_window_seconds": 3,
+        "host_cpu_max_percent": 20,
+        "host_power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+        "battery_min_percent": 20,
+        "battery_temp_min_c": 20,
+        "battery_temp_max_c": 35,
+        "thermal_status": 0,
+        "host_cpu_wait_max_seconds": 30
+      },
+      "started_at_utc": "2026-09-07T00:28:55.072148+00:00",
+      "finished_at_utc": "2026-09-07T00:30:04.867392+00:00"
+    },
+    {
+      "metric": "cold-start",
+      "session_id": "cold-start-v2-s04",
+      "status": "passed",
+      "batch_path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/cold-start-v2-s04/batch.json",
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/cold-start-v2-s04/batch.json",
+        "sha256": "53d36cd284965b9cd7def53b2bfb63b391672cc391ee8dfc7cfc3a21a129658c"
+      },
+      "source_campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/campaign.json",
+        "sha256": "744be10cbe029964c4354a8452976bc5dcb588f8a5e9abe5f5987a51f23a6066",
+        "status": "interrupted_review_required",
+        "error": "CampaignError:campaign_cancel_requested"
+      },
+      "source_period": "original",
+      "configuration": {
+        "path": "docs/benchmarks/protocol_v2_1/cold-start.json",
+        "sha256": "e5b2b88c04f2b1ba0be21d9ee5005a1c8e52af27e38338d773e799ed96daf607"
+      },
+      "eligible": true,
+      "observations": 12,
+      "retained_pairs": 4,
+      "protocol_version": "2.0.1",
+      "environment_limits": {
+        "host_cpu_window_seconds": 3,
+        "host_cpu_max_percent": 20,
+        "host_power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+        "battery_min_percent": 20,
+        "battery_temp_min_c": 20,
+        "battery_temp_max_c": 35,
+        "thermal_status": 0,
+        "host_cpu_wait_max_seconds": 30
+      },
+      "started_at_utc": "2026-09-07T00:31:12.873342+00:00",
+      "finished_at_utc": "2026-09-07T00:32:44.326117+00:00"
+    },
+    {
+      "metric": "cold-start",
+      "session_id": "cold-start-v2-s05",
+      "status": "passed",
+      "batch_path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/cold-start-v2-s05/batch.json",
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/cold-start-v2-s05/batch.json",
+        "sha256": "f2434a4a4caf489e119a46be21ee8d80db9b0bd27e51c97a55f491a1e575f0cb"
+      },
+      "source_campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/campaign.json",
+        "sha256": "744be10cbe029964c4354a8452976bc5dcb588f8a5e9abe5f5987a51f23a6066",
+        "status": "interrupted_review_required",
+        "error": "CampaignError:campaign_cancel_requested"
+      },
+      "source_period": "original",
+      "configuration": {
+        "path": "docs/benchmarks/protocol_v2_1/cold-start.json",
+        "sha256": "e5b2b88c04f2b1ba0be21d9ee5005a1c8e52af27e38338d773e799ed96daf607"
+      },
+      "eligible": true,
+      "observations": 12,
+      "retained_pairs": 4,
+      "protocol_version": "2.0.1",
+      "environment_limits": {
+        "host_cpu_window_seconds": 3,
+        "host_cpu_max_percent": 20,
+        "host_power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+        "battery_min_percent": 20,
+        "battery_temp_min_c": 20,
+        "battery_temp_max_c": 35,
+        "thermal_status": 0,
+        "host_cpu_wait_max_seconds": 30
+      },
+      "started_at_utc": "2026-09-07T00:33:52.489153+00:00",
+      "finished_at_utc": "2026-09-07T00:35:15.518050+00:00"
+    },
+    {
+      "metric": "cold-start",
+      "session_id": "cold-start-v2-s06",
+      "status": "passed",
+      "batch_path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/cold-start-v2-s06/batch.json",
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/cold-start-v2-s06/batch.json",
+        "sha256": "d49328355069ea552a7a64a173bab42a5dc13aaab0cbe9948bf0cb676407a643"
+      },
+      "source_campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/campaign.json",
+        "sha256": "744be10cbe029964c4354a8452976bc5dcb588f8a5e9abe5f5987a51f23a6066",
+        "status": "interrupted_review_required",
+        "error": "CampaignError:campaign_cancel_requested"
+      },
+      "source_period": "original",
+      "configuration": {
+        "path": "docs/benchmarks/protocol_v2_1/cold-start.json",
+        "sha256": "e5b2b88c04f2b1ba0be21d9ee5005a1c8e52af27e38338d773e799ed96daf607"
+      },
+      "eligible": true,
+      "observations": 12,
+      "retained_pairs": 4,
+      "protocol_version": "2.0.1",
+      "environment_limits": {
+        "host_cpu_window_seconds": 3,
+        "host_cpu_max_percent": 20,
+        "host_power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+        "battery_min_percent": 20,
+        "battery_temp_min_c": 20,
+        "battery_temp_max_c": 35,
+        "thermal_status": 0,
+        "host_cpu_wait_max_seconds": 30
+      },
+      "started_at_utc": "2026-09-07T00:36:24.683630+00:00",
+      "finished_at_utc": "2026-09-07T00:37:47.552408+00:00"
+    },
+    {
+      "metric": "cold-start",
+      "session_id": "cold-start-v2-s07",
+      "status": "passed",
+      "batch_path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/cold-start-v2-s07/batch.json",
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/cold-start-v2-s07/batch.json",
+        "sha256": "89339ed00e433e655d7abdd097f2748d36d6623515ee572e0ef89e4a292ba4d8"
+      },
+      "source_campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/campaign.json",
+        "sha256": "744be10cbe029964c4354a8452976bc5dcb588f8a5e9abe5f5987a51f23a6066",
+        "status": "interrupted_review_required",
+        "error": "CampaignError:campaign_cancel_requested"
+      },
+      "source_period": "original",
+      "configuration": {
+        "path": "docs/benchmarks/protocol_v2_1/cold-start.json",
+        "sha256": "e5b2b88c04f2b1ba0be21d9ee5005a1c8e52af27e38338d773e799ed96daf607"
+      },
+      "eligible": true,
+      "observations": 12,
+      "retained_pairs": 4,
+      "protocol_version": "2.0.1",
+      "environment_limits": {
+        "host_cpu_window_seconds": 3,
+        "host_cpu_max_percent": 20,
+        "host_power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+        "battery_min_percent": 20,
+        "battery_temp_min_c": 20,
+        "battery_temp_max_c": 35,
+        "thermal_status": 0,
+        "host_cpu_wait_max_seconds": 30
+      },
+      "started_at_utc": "2026-09-07T00:38:56.408766+00:00",
+      "finished_at_utc": "2026-09-07T00:40:19.422799+00:00"
+    },
+    {
+      "metric": "cold-start",
+      "session_id": "cold-start-v2-s08",
+      "status": "passed",
+      "batch_path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/cold-start-v2-s08/batch.json",
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/cold-start-v2-s08/batch.json",
+        "sha256": "b026d2638c345d0dfe273ead343ebb23bee46dda8ce1e6890beec47c88661597"
+      },
+      "source_campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/campaign.json",
+        "sha256": "744be10cbe029964c4354a8452976bc5dcb588f8a5e9abe5f5987a51f23a6066",
+        "status": "interrupted_review_required",
+        "error": "CampaignError:campaign_cancel_requested"
+      },
+      "source_period": "original",
+      "configuration": {
+        "path": "docs/benchmarks/protocol_v2_1/cold-start.json",
+        "sha256": "e5b2b88c04f2b1ba0be21d9ee5005a1c8e52af27e38338d773e799ed96daf607"
+      },
+      "eligible": true,
+      "observations": 12,
+      "retained_pairs": 4,
+      "protocol_version": "2.0.1",
+      "environment_limits": {
+        "host_cpu_window_seconds": 3,
+        "host_cpu_max_percent": 20,
+        "host_power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+        "battery_min_percent": 20,
+        "battery_temp_min_c": 20,
+        "battery_temp_max_c": 35,
+        "thermal_status": 0,
+        "host_cpu_wait_max_seconds": 30
+      },
+      "started_at_utc": "2026-09-07T00:41:28.526558+00:00",
+      "finished_at_utc": "2026-09-07T00:43:06.707722+00:00"
+    },
+    {
+      "metric": "cold-start",
+      "session_id": "cold-start-v2-s09",
+      "status": "passed",
+      "batch_path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/cold-start-v2-s09/batch.json",
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/cold-start-v2-s09/batch.json",
+        "sha256": "86502e185b0634f76f2f136ed4323f1796d60716e3957eb01da8adeddc9c1519"
+      },
+      "source_campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/campaign.json",
+        "sha256": "744be10cbe029964c4354a8452976bc5dcb588f8a5e9abe5f5987a51f23a6066",
+        "status": "interrupted_review_required",
+        "error": "CampaignError:campaign_cancel_requested"
+      },
+      "source_period": "original",
+      "configuration": {
+        "path": "docs/benchmarks/protocol_v2_1/cold-start.json",
+        "sha256": "e5b2b88c04f2b1ba0be21d9ee5005a1c8e52af27e38338d773e799ed96daf607"
+      },
+      "eligible": true,
+      "observations": 12,
+      "retained_pairs": 4,
+      "protocol_version": "2.0.1",
+      "environment_limits": {
+        "host_cpu_window_seconds": 3,
+        "host_cpu_max_percent": 20,
+        "host_power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+        "battery_min_percent": 20,
+        "battery_temp_min_c": 20,
+        "battery_temp_max_c": 35,
+        "thermal_status": 0,
+        "host_cpu_wait_max_seconds": 30
+      },
+      "started_at_utc": "2026-09-07T00:44:15.935829+00:00",
+      "finished_at_utc": "2026-09-07T00:45:36.378650+00:00"
+    },
+    {
+      "metric": "cold-start",
+      "session_id": "cold-start-v2-s10",
+      "status": "passed",
+      "batch_path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/cold-start-v2-s10/batch.json",
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/cold-start-v2-s10/batch.json",
+        "sha256": "af4061c2444edc809cebc937bf4b0de2f6e210861b2639a70e29034f763c9211"
+      },
+      "source_campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/campaign.json",
+        "sha256": "744be10cbe029964c4354a8452976bc5dcb588f8a5e9abe5f5987a51f23a6066",
+        "status": "interrupted_review_required",
+        "error": "CampaignError:campaign_cancel_requested"
+      },
+      "source_period": "original",
+      "configuration": {
+        "path": "docs/benchmarks/protocol_v2_1/cold-start.json",
+        "sha256": "e5b2b88c04f2b1ba0be21d9ee5005a1c8e52af27e38338d773e799ed96daf607"
+      },
+      "eligible": true,
+      "observations": 12,
+      "retained_pairs": 4,
+      "protocol_version": "2.0.1",
+      "environment_limits": {
+        "host_cpu_window_seconds": 3,
+        "host_cpu_max_percent": 20,
+        "host_power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+        "battery_min_percent": 20,
+        "battery_temp_min_c": 20,
+        "battery_temp_max_c": 35,
+        "thermal_status": 0,
+        "host_cpu_wait_max_seconds": 30
+      },
+      "started_at_utc": "2026-09-07T00:46:45.836437+00:00",
+      "finished_at_utc": "2026-09-07T00:47:56.944240+00:00"
+    },
+    {
+      "metric": "cold-start",
+      "session_id": "cold-start-v2-s11",
+      "status": "passed",
+      "batch_path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/cold-start-v2-s11/batch.json",
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/cold-start-v2-s11/batch.json",
+        "sha256": "7ea3f62513b9ade8adc29a0e66452e79e8ac0adde397081520110d9f80cffc3e"
+      },
+      "source_campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/campaign.json",
+        "sha256": "744be10cbe029964c4354a8452976bc5dcb588f8a5e9abe5f5987a51f23a6066",
+        "status": "interrupted_review_required",
+        "error": "CampaignError:campaign_cancel_requested"
+      },
+      "source_period": "original",
+      "configuration": {
+        "path": "docs/benchmarks/protocol_v2_1/cold-start.json",
+        "sha256": "e5b2b88c04f2b1ba0be21d9ee5005a1c8e52af27e38338d773e799ed96daf607"
+      },
+      "eligible": true,
+      "observations": 12,
+      "retained_pairs": 4,
+      "protocol_version": "2.0.1",
+      "environment_limits": {
+        "host_cpu_window_seconds": 3,
+        "host_cpu_max_percent": 20,
+        "host_power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+        "battery_min_percent": 20,
+        "battery_temp_min_c": 20,
+        "battery_temp_max_c": 35,
+        "thermal_status": 0,
+        "host_cpu_wait_max_seconds": 30
+      },
+      "started_at_utc": "2026-09-07T00:49:07.007043+00:00",
+      "finished_at_utc": "2026-09-07T00:50:21.245038+00:00"
+    },
+    {
+      "metric": "cold-start",
+      "session_id": "cold-start-v2-s12",
+      "status": "passed",
+      "batch_path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/cold-start-v2-s12/batch.json",
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/cold-start-v2-s12/batch.json",
+        "sha256": "6f6fd1109dd51cb6c3a787b3227f8616d64419bfea0dc6a9eb011873750829cb"
+      },
+      "source_campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/campaign.json",
+        "sha256": "744be10cbe029964c4354a8452976bc5dcb588f8a5e9abe5f5987a51f23a6066",
+        "status": "interrupted_review_required",
+        "error": "CampaignError:campaign_cancel_requested"
+      },
+      "source_period": "original",
+      "configuration": {
+        "path": "docs/benchmarks/protocol_v2_1/cold-start.json",
+        "sha256": "e5b2b88c04f2b1ba0be21d9ee5005a1c8e52af27e38338d773e799ed96daf607"
+      },
+      "eligible": true,
+      "observations": 12,
+      "retained_pairs": 4,
+      "protocol_version": "2.0.1",
+      "environment_limits": {
+        "host_cpu_window_seconds": 3,
+        "host_cpu_max_percent": 20,
+        "host_power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+        "battery_min_percent": 20,
+        "battery_temp_min_c": 20,
+        "battery_temp_max_c": 35,
+        "thermal_status": 0,
+        "host_cpu_wait_max_seconds": 30
+      },
+      "started_at_utc": "2026-09-07T00:51:31.235874+00:00",
+      "finished_at_utc": "2026-09-07T00:53:04.275800+00:00"
+    },
+    {
+      "metric": "memory",
+      "session_id": "memory-v2-s01",
+      "status": "passed",
+      "batch_path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/memory-v2-s01/batch.json",
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/memory-v2-s01/batch.json",
+        "sha256": "d4a493719a35159f2f9cfc01a01a8db7132d4f069e397859f6a1823b4fb85323"
+      },
+      "source_campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/campaign.json",
+        "sha256": "744be10cbe029964c4354a8452976bc5dcb588f8a5e9abe5f5987a51f23a6066",
+        "status": "interrupted_review_required",
+        "error": "CampaignError:campaign_cancel_requested"
+      },
+      "source_period": "original",
+      "configuration": {
+        "path": "docs/benchmarks/protocol_v2_1/memory.json",
+        "sha256": "6f8fd6af4392e6f9f4557722d03dc54c1d1e5dc82e6e84f037f1d1f1d5ff976b"
+      },
+      "eligible": true,
+      "observations": 12,
+      "retained_pairs": 4,
+      "protocol_version": "2.0.1",
+      "environment_limits": {
+        "host_cpu_window_seconds": 3,
+        "host_cpu_max_percent": 20,
+        "host_power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+        "battery_min_percent": 20,
+        "battery_temp_min_c": 20,
+        "battery_temp_max_c": 35,
+        "thermal_status": 0,
+        "host_cpu_wait_max_seconds": 30
+      },
+      "started_at_utc": "2026-09-07T00:54:15.286919+00:00",
+      "finished_at_utc": "2026-09-07T00:57:44.885790+00:00"
+    },
+    {
+      "metric": "memory",
+      "session_id": "memory-v2-s02",
+      "status": "passed",
+      "batch_path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/memory-v2-s02/batch.json",
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/memory-v2-s02/batch.json",
+        "sha256": "4412ef46a5e4756e71874d38de0a2810165ba723802949c81847fabec43300bf"
+      },
+      "source_campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/campaign.json",
+        "sha256": "744be10cbe029964c4354a8452976bc5dcb588f8a5e9abe5f5987a51f23a6066",
+        "status": "interrupted_review_required",
+        "error": "CampaignError:campaign_cancel_requested"
+      },
+      "source_period": "original",
+      "configuration": {
+        "path": "docs/benchmarks/protocol_v2_1/memory.json",
+        "sha256": "6f8fd6af4392e6f9f4557722d03dc54c1d1e5dc82e6e84f037f1d1f1d5ff976b"
+      },
+      "eligible": true,
+      "observations": 12,
+      "retained_pairs": 4,
+      "protocol_version": "2.0.1",
+      "environment_limits": {
+        "host_cpu_window_seconds": 3,
+        "host_cpu_max_percent": 20,
+        "host_power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+        "battery_min_percent": 20,
+        "battery_temp_min_c": 20,
+        "battery_temp_max_c": 35,
+        "thermal_status": 0,
+        "host_cpu_wait_max_seconds": 30
+      },
+      "started_at_utc": "2026-09-07T00:58:56.045698+00:00",
+      "finished_at_utc": "2026-09-07T01:02:22.064401+00:00"
+    },
+    {
+      "metric": "memory",
+      "session_id": "memory-v2-s03",
+      "status": "passed",
+      "batch_path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/memory-v2-s03/batch.json",
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/memory-v2-s03/batch.json",
+        "sha256": "cdf4cb17919d7b1ade648c0c16f67afbd3085b9657d27e1002f5ceb5d2759893"
+      },
+      "source_campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/campaign.json",
+        "sha256": "744be10cbe029964c4354a8452976bc5dcb588f8a5e9abe5f5987a51f23a6066",
+        "status": "interrupted_review_required",
+        "error": "CampaignError:campaign_cancel_requested"
+      },
+      "source_period": "original",
+      "configuration": {
+        "path": "docs/benchmarks/protocol_v2_1/memory.json",
+        "sha256": "6f8fd6af4392e6f9f4557722d03dc54c1d1e5dc82e6e84f037f1d1f1d5ff976b"
+      },
+      "eligible": true,
+      "observations": 12,
+      "retained_pairs": 4,
+      "protocol_version": "2.0.1",
+      "environment_limits": {
+        "host_cpu_window_seconds": 3,
+        "host_cpu_max_percent": 20,
+        "host_power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+        "battery_min_percent": 20,
+        "battery_temp_min_c": 20,
+        "battery_temp_max_c": 35,
+        "thermal_status": 0,
+        "host_cpu_wait_max_seconds": 30
+      },
+      "started_at_utc": "2026-09-07T01:03:33.370043+00:00",
+      "finished_at_utc": "2026-09-07T01:06:53.271195+00:00"
+    },
+    {
+      "metric": "memory",
+      "session_id": "memory-v2-s04",
+      "status": "passed",
+      "batch_path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/memory-v2-s04/batch.json",
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/memory-v2-s04/batch.json",
+        "sha256": "1726b18771959c3717b0d8648737e7e8b33e26f3d99a3f02f47a385e35136c6b"
+      },
+      "source_campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/campaign.json",
+        "sha256": "744be10cbe029964c4354a8452976bc5dcb588f8a5e9abe5f5987a51f23a6066",
+        "status": "interrupted_review_required",
+        "error": "CampaignError:campaign_cancel_requested"
+      },
+      "source_period": "original",
+      "configuration": {
+        "path": "docs/benchmarks/protocol_v2_1/memory.json",
+        "sha256": "6f8fd6af4392e6f9f4557722d03dc54c1d1e5dc82e6e84f037f1d1f1d5ff976b"
+      },
+      "eligible": true,
+      "observations": 12,
+      "retained_pairs": 4,
+      "protocol_version": "2.0.1",
+      "environment_limits": {
+        "host_cpu_window_seconds": 3,
+        "host_cpu_max_percent": 20,
+        "host_power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+        "battery_min_percent": 20,
+        "battery_temp_min_c": 20,
+        "battery_temp_max_c": 35,
+        "thermal_status": 0,
+        "host_cpu_wait_max_seconds": 30
+      },
+      "started_at_utc": "2026-09-07T01:08:05.896689+00:00",
+      "finished_at_utc": "2026-09-07T01:11:33.616815+00:00"
+    },
+    {
+      "metric": "memory",
+      "session_id": "memory-v2-s05",
+      "status": "passed",
+      "batch_path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/memory-v2-s05/batch.json",
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/memory-v2-s05/batch.json",
+        "sha256": "55ecb6ef57bb4bcbf61e65d2e5a0dd2e25712c8321d0896f4a81cd904d6251b7"
+      },
+      "source_campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/campaign.json",
+        "sha256": "744be10cbe029964c4354a8452976bc5dcb588f8a5e9abe5f5987a51f23a6066",
+        "status": "interrupted_review_required",
+        "error": "CampaignError:campaign_cancel_requested"
+      },
+      "source_period": "original",
+      "configuration": {
+        "path": "docs/benchmarks/protocol_v2_1/memory.json",
+        "sha256": "6f8fd6af4392e6f9f4557722d03dc54c1d1e5dc82e6e84f037f1d1f1d5ff976b"
+      },
+      "eligible": true,
+      "observations": 12,
+      "retained_pairs": 4,
+      "protocol_version": "2.0.1",
+      "environment_limits": {
+        "host_cpu_window_seconds": 3,
+        "host_cpu_max_percent": 20,
+        "host_power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+        "battery_min_percent": 20,
+        "battery_temp_min_c": 20,
+        "battery_temp_max_c": 35,
+        "thermal_status": 0,
+        "host_cpu_wait_max_seconds": 30
+      },
+      "started_at_utc": "2026-09-07T01:12:45.169000+00:00",
+      "finished_at_utc": "2026-09-07T01:16:05.001507+00:00"
+    },
+    {
+      "metric": "memory",
+      "session_id": "memory-v2-s06",
+      "status": "passed",
+      "batch_path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/memory-v2-s06/batch.json",
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/memory-v2-s06/batch.json",
+        "sha256": "0c505ddabc8b9073129bb2c41ed928112f9158036f6c3d3da8d3b2e7c21b1c9f"
+      },
+      "source_campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/campaign.json",
+        "sha256": "744be10cbe029964c4354a8452976bc5dcb588f8a5e9abe5f5987a51f23a6066",
+        "status": "interrupted_review_required",
+        "error": "CampaignError:campaign_cancel_requested"
+      },
+      "source_period": "original",
+      "configuration": {
+        "path": "docs/benchmarks/protocol_v2_1/memory.json",
+        "sha256": "6f8fd6af4392e6f9f4557722d03dc54c1d1e5dc82e6e84f037f1d1f1d5ff976b"
+      },
+      "eligible": true,
+      "observations": 12,
+      "retained_pairs": 4,
+      "protocol_version": "2.0.1",
+      "environment_limits": {
+        "host_cpu_window_seconds": 3,
+        "host_cpu_max_percent": 20,
+        "host_power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+        "battery_min_percent": 20,
+        "battery_temp_min_c": 20,
+        "battery_temp_max_c": 35,
+        "thermal_status": 0,
+        "host_cpu_wait_max_seconds": 30
+      },
+      "started_at_utc": "2026-09-07T01:17:17.242827+00:00",
+      "finished_at_utc": "2026-09-07T01:20:41.735582+00:00"
+    },
+    {
+      "metric": "memory",
+      "session_id": "memory-v2-s07",
+      "status": "passed",
+      "batch_path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/memory-v2-s07/batch.json",
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/memory-v2-s07/batch.json",
+        "sha256": "2b9fbf06fa969813b2c62a32723fe41b9e48bef0b4b685629cb93f99aab265ab"
+      },
+      "source_campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/campaign.json",
+        "sha256": "744be10cbe029964c4354a8452976bc5dcb588f8a5e9abe5f5987a51f23a6066",
+        "status": "interrupted_review_required",
+        "error": "CampaignError:campaign_cancel_requested"
+      },
+      "source_period": "original",
+      "configuration": {
+        "path": "docs/benchmarks/protocol_v2_1/memory.json",
+        "sha256": "6f8fd6af4392e6f9f4557722d03dc54c1d1e5dc82e6e84f037f1d1f1d5ff976b"
+      },
+      "eligible": true,
+      "observations": 12,
+      "retained_pairs": 4,
+      "protocol_version": "2.0.1",
+      "environment_limits": {
+        "host_cpu_window_seconds": 3,
+        "host_cpu_max_percent": 20,
+        "host_power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+        "battery_min_percent": 20,
+        "battery_temp_min_c": 20,
+        "battery_temp_max_c": 35,
+        "thermal_status": 0,
+        "host_cpu_wait_max_seconds": 30
+      },
+      "started_at_utc": "2026-09-07T01:21:54.411061+00:00",
+      "finished_at_utc": "2026-09-07T01:25:36.829711+00:00"
+    },
+    {
+      "metric": "memory",
+      "session_id": "memory-v2-s08",
+      "status": "passed",
+      "batch_path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/memory-v2-s08/batch.json",
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/memory-v2-s08/batch.json",
+        "sha256": "1ecaad457cef18ed0035cf2187323d9e082f88eae40db5477af7941296f8e9eb"
+      },
+      "source_campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/campaign.json",
+        "sha256": "744be10cbe029964c4354a8452976bc5dcb588f8a5e9abe5f5987a51f23a6066",
+        "status": "interrupted_review_required",
+        "error": "CampaignError:campaign_cancel_requested"
+      },
+      "source_period": "original",
+      "configuration": {
+        "path": "docs/benchmarks/protocol_v2_1/memory.json",
+        "sha256": "6f8fd6af4392e6f9f4557722d03dc54c1d1e5dc82e6e84f037f1d1f1d5ff976b"
+      },
+      "eligible": true,
+      "observations": 12,
+      "retained_pairs": 4,
+      "protocol_version": "2.0.1",
+      "environment_limits": {
+        "host_cpu_window_seconds": 3,
+        "host_cpu_max_percent": 20,
+        "host_power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+        "battery_min_percent": 20,
+        "battery_temp_min_c": 20,
+        "battery_temp_max_c": 35,
+        "thermal_status": 0,
+        "host_cpu_wait_max_seconds": 30
+      },
+      "started_at_utc": "2026-09-07T01:26:49.744664+00:00",
+      "finished_at_utc": "2026-09-07T01:30:23.813448+00:00"
+    },
+    {
+      "metric": "navigation",
+      "session_id": "navigation-v2-s01",
+      "status": "passed",
+      "batch_path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/navigation-v2-s01/batch.json",
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/navigation-v2-s01/batch.json",
+        "sha256": "1170f86d6f1f6ad75ca98290dc286702e263d0747ea64f82e966b4319dc26f48"
+      },
+      "source_campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/campaign.json",
+        "sha256": "744be10cbe029964c4354a8452976bc5dcb588f8a5e9abe5f5987a51f23a6066",
+        "status": "interrupted_review_required",
+        "error": "CampaignError:campaign_cancel_requested"
+      },
+      "source_period": "original",
+      "configuration": {
+        "path": "docs/benchmarks/protocol_v2_1/navigation.json",
+        "sha256": "c11ba24c6c8154bb644382d3fb44e90764c1f85c252f3551d8b93300be16def2"
+      },
+      "eligible": true,
+      "observations": 12,
+      "retained_pairs": 4,
+      "protocol_version": "2.0.1",
+      "environment_limits": {
+        "host_cpu_window_seconds": 3,
+        "host_cpu_max_percent": 20,
+        "host_power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+        "battery_min_percent": 20,
+        "battery_temp_min_c": 20,
+        "battery_temp_max_c": 35,
+        "thermal_status": 0,
+        "host_cpu_wait_max_seconds": 30
+      },
+      "started_at_utc": "2026-09-07T01:31:37.170944+00:00",
+      "finished_at_utc": "2026-09-07T01:35:09.326108+00:00"
+    },
+    {
+      "metric": "navigation",
+      "session_id": "navigation-v2-s02",
+      "status": "passed",
+      "batch_path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/navigation-v2-s02/batch.json",
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/navigation-v2-s02/batch.json",
+        "sha256": "3b0fd41cd9caff75db5faa661f3d30dea66e85d0145a8f59bf6e58e5efebc17e"
+      },
+      "source_campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/campaign.json",
+        "sha256": "744be10cbe029964c4354a8452976bc5dcb588f8a5e9abe5f5987a51f23a6066",
+        "status": "interrupted_review_required",
+        "error": "CampaignError:campaign_cancel_requested"
+      },
+      "source_period": "original",
+      "configuration": {
+        "path": "docs/benchmarks/protocol_v2_1/navigation.json",
+        "sha256": "c11ba24c6c8154bb644382d3fb44e90764c1f85c252f3551d8b93300be16def2"
+      },
+      "eligible": true,
+      "observations": 12,
+      "retained_pairs": 4,
+      "protocol_version": "2.0.1",
+      "environment_limits": {
+        "host_cpu_window_seconds": 3,
+        "host_cpu_max_percent": 20,
+        "host_power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+        "battery_min_percent": 20,
+        "battery_temp_min_c": 20,
+        "battery_temp_max_c": 35,
+        "thermal_status": 0,
+        "host_cpu_wait_max_seconds": 30
+      },
+      "started_at_utc": "2026-09-07T01:36:22.989719+00:00",
+      "finished_at_utc": "2026-09-07T01:39:55.870923+00:00"
+    },
+    {
+      "metric": "navigation",
+      "session_id": "navigation-v2-s03",
+      "status": "passed",
+      "batch_path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/navigation-v2-s03/batch.json",
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/navigation-v2-s03/batch.json",
+        "sha256": "8b96457a3bbb4671dfb1302e072493f8b859d9a30ddb9751df7d2697a3b78fca"
+      },
+      "source_campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/campaign.json",
+        "sha256": "744be10cbe029964c4354a8452976bc5dcb588f8a5e9abe5f5987a51f23a6066",
+        "status": "interrupted_review_required",
+        "error": "CampaignError:campaign_cancel_requested"
+      },
+      "source_period": "original",
+      "configuration": {
+        "path": "docs/benchmarks/protocol_v2_1/navigation.json",
+        "sha256": "c11ba24c6c8154bb644382d3fb44e90764c1f85c252f3551d8b93300be16def2"
+      },
+      "eligible": true,
+      "observations": 12,
+      "retained_pairs": 4,
+      "protocol_version": "2.0.1",
+      "environment_limits": {
+        "host_cpu_window_seconds": 3,
+        "host_cpu_max_percent": 20,
+        "host_power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+        "battery_min_percent": 20,
+        "battery_temp_min_c": 20,
+        "battery_temp_max_c": 35,
+        "thermal_status": 0,
+        "host_cpu_wait_max_seconds": 30
+      },
+      "started_at_utc": "2026-09-07T01:41:09.509377+00:00",
+      "finished_at_utc": "2026-09-07T01:44:28.573141+00:00"
+    },
+    {
+      "metric": "navigation",
+      "session_id": "navigation-v2-s04",
+      "status": "passed",
+      "batch_path": "artifacts/data/benchmark_runs_v2_1/continuation-20260907-recovery01/final/navigation-v2-s04/batch.json",
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/continuation-20260907-recovery01/final/navigation-v2-s04/batch.json",
+        "sha256": "508df0e2832364b088f994e9e48dd513a5271a11a315b4a7409b46a67ffba208"
+      },
+      "source_campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/continuation-20260907-recovery01/campaign.json",
+        "sha256": "4bcda17733a3fa7161eb1936aa8be4ec0ec85875857406cccf1608cfee86700a",
+        "status": "attempts_completed"
+      },
+      "source_period": "continuation",
+      "configuration": {
+        "path": "docs/benchmarks/protocol_v2_2/navigation.json",
+        "sha256": "14f8bb9a39674c4ef587dc5234af1b7b58486ef44aeb60c42151aa7f5daf7ee2"
+      },
+      "eligible": true,
+      "observations": 12,
+      "retained_pairs": 4,
+      "protocol_version": "2.0.2",
+      "environment_limits": {
+        "host_cpu_window_seconds": 3,
+        "host_cpu_max_percent": 20,
+        "host_power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+        "battery_min_percent": 20,
+        "battery_temp_min_c": null,
+        "battery_temp_max_c": 35,
+        "thermal_status": 0,
+        "host_cpu_wait_max_seconds": 30
+      },
+      "started_at_utc": "2026-09-07T23:05:24.419867+00:00",
+      "finished_at_utc": "2026-09-07T23:09:02.938628+00:00"
+    },
+    {
+      "metric": "navigation",
+      "session_id": "navigation-v2-s05",
+      "status": "passed",
+      "batch_path": "artifacts/data/benchmark_runs_v2_1/continuation-20260907-recovery01/final/navigation-v2-s05/batch.json",
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/continuation-20260907-recovery01/final/navigation-v2-s05/batch.json",
+        "sha256": "19924341aeae93761b297296faabbd0ffb1780e3c6ff47e2e2985da4ce59c204"
+      },
+      "source_campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/continuation-20260907-recovery01/campaign.json",
+        "sha256": "4bcda17733a3fa7161eb1936aa8be4ec0ec85875857406cccf1608cfee86700a",
+        "status": "attempts_completed"
+      },
+      "source_period": "continuation",
+      "configuration": {
+        "path": "docs/benchmarks/protocol_v2_2/navigation.json",
+        "sha256": "14f8bb9a39674c4ef587dc5234af1b7b58486ef44aeb60c42151aa7f5daf7ee2"
+      },
+      "eligible": true,
+      "observations": 12,
+      "retained_pairs": 4,
+      "protocol_version": "2.0.2",
+      "environment_limits": {
+        "host_cpu_window_seconds": 3,
+        "host_cpu_max_percent": 20,
+        "host_power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+        "battery_min_percent": 20,
+        "battery_temp_min_c": null,
+        "battery_temp_max_c": 35,
+        "thermal_status": 0,
+        "host_cpu_wait_max_seconds": 30
+      },
+      "started_at_utc": "2026-09-07T23:10:22.357052+00:00",
+      "finished_at_utc": "2026-09-07T23:13:48.763536+00:00"
+    },
+    {
+      "metric": "navigation",
+      "session_id": "navigation-v2-s06",
+      "status": "passed",
+      "batch_path": "artifacts/data/benchmark_runs_v2_1/continuation-20260907-recovery01/final/navigation-v2-s06/batch.json",
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/continuation-20260907-recovery01/final/navigation-v2-s06/batch.json",
+        "sha256": "b1054a33fb0a01d42578c156c32b542f2d14fbcf82062a138fe908f95c8c73fb"
+      },
+      "source_campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/continuation-20260907-recovery01/campaign.json",
+        "sha256": "4bcda17733a3fa7161eb1936aa8be4ec0ec85875857406cccf1608cfee86700a",
+        "status": "attempts_completed"
+      },
+      "source_period": "continuation",
+      "configuration": {
+        "path": "docs/benchmarks/protocol_v2_2/navigation.json",
+        "sha256": "14f8bb9a39674c4ef587dc5234af1b7b58486ef44aeb60c42151aa7f5daf7ee2"
+      },
+      "eligible": true,
+      "observations": 12,
+      "retained_pairs": 4,
+      "protocol_version": "2.0.2",
+      "environment_limits": {
+        "host_cpu_window_seconds": 3,
+        "host_cpu_max_percent": 20,
+        "host_power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+        "battery_min_percent": 20,
+        "battery_temp_min_c": null,
+        "battery_temp_max_c": 35,
+        "thermal_status": 0,
+        "host_cpu_wait_max_seconds": 30
+      },
+      "started_at_utc": "2026-09-07T23:15:08.196441+00:00",
+      "finished_at_utc": "2026-09-07T23:18:44.296583+00:00"
+    },
+    {
+      "metric": "navigation",
+      "session_id": "navigation-v2-s07",
+      "status": "passed",
+      "batch_path": "artifacts/data/benchmark_runs_v2_1/continuation-20260907-recovery01/final/navigation-v2-s07/batch.json",
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/continuation-20260907-recovery01/final/navigation-v2-s07/batch.json",
+        "sha256": "2309311a157f1392aa50ac2032b765143eda59e5c41182dc42bbb62a5adc3fe8"
+      },
+      "source_campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/continuation-20260907-recovery01/campaign.json",
+        "sha256": "4bcda17733a3fa7161eb1936aa8be4ec0ec85875857406cccf1608cfee86700a",
+        "status": "attempts_completed"
+      },
+      "source_period": "continuation",
+      "configuration": {
+        "path": "docs/benchmarks/protocol_v2_2/navigation.json",
+        "sha256": "14f8bb9a39674c4ef587dc5234af1b7b58486ef44aeb60c42151aa7f5daf7ee2"
+      },
+      "eligible": true,
+      "observations": 12,
+      "retained_pairs": 4,
+      "protocol_version": "2.0.2",
+      "environment_limits": {
+        "host_cpu_window_seconds": 3,
+        "host_cpu_max_percent": 20,
+        "host_power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+        "battery_min_percent": 20,
+        "battery_temp_min_c": null,
+        "battery_temp_max_c": 35,
+        "thermal_status": 0,
+        "host_cpu_wait_max_seconds": 30
+      },
+      "started_at_utc": "2026-09-07T23:20:04.410315+00:00",
+      "finished_at_utc": "2026-09-07T23:23:25.702568+00:00"
+    },
+    {
+      "metric": "navigation",
+      "session_id": "navigation-v2-s08",
+      "status": "passed",
+      "batch_path": "artifacts/data/benchmark_runs_v2_1/continuation-20260907-recovery01/final/navigation-v2-s08/batch.json",
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/continuation-20260907-recovery01/final/navigation-v2-s08/batch.json",
+        "sha256": "650d11c829e32b7a25547cb88e8dff75e8a856f86ec5430348aba7ae0f0eabca"
+      },
+      "source_campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/continuation-20260907-recovery01/campaign.json",
+        "sha256": "4bcda17733a3fa7161eb1936aa8be4ec0ec85875857406cccf1608cfee86700a",
+        "status": "attempts_completed"
+      },
+      "source_period": "continuation",
+      "configuration": {
+        "path": "docs/benchmarks/protocol_v2_2/navigation.json",
+        "sha256": "14f8bb9a39674c4ef587dc5234af1b7b58486ef44aeb60c42151aa7f5daf7ee2"
+      },
+      "eligible": true,
+      "observations": 12,
+      "retained_pairs": 4,
+      "protocol_version": "2.0.2",
+      "environment_limits": {
+        "host_cpu_window_seconds": 3,
+        "host_cpu_max_percent": 20,
+        "host_power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+        "battery_min_percent": 20,
+        "battery_temp_min_c": null,
+        "battery_temp_max_c": 35,
+        "thermal_status": 0,
+        "host_cpu_wait_max_seconds": 30
+      },
+      "started_at_utc": "2026-09-07T23:24:45.762402+00:00",
+      "finished_at_utc": "2026-09-07T23:28:28.374767+00:00"
+    },
+    {
+      "metric": "navigation",
+      "session_id": "navigation-v2-s09",
+      "status": "passed",
+      "batch_path": "artifacts/data/benchmark_runs_v2_1/continuation-20260907-recovery01/final/navigation-v2-s09/batch.json",
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/continuation-20260907-recovery01/final/navigation-v2-s09/batch.json",
+        "sha256": "de472c3e09b1e3db88ecaa29310b0fb93454ab7eb8a131bf1f8a1e8d71bf5ad1"
+      },
+      "source_campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/continuation-20260907-recovery01/campaign.json",
+        "sha256": "4bcda17733a3fa7161eb1936aa8be4ec0ec85875857406cccf1608cfee86700a",
+        "status": "attempts_completed"
+      },
+      "source_period": "continuation",
+      "configuration": {
+        "path": "docs/benchmarks/protocol_v2_2/navigation.json",
+        "sha256": "14f8bb9a39674c4ef587dc5234af1b7b58486ef44aeb60c42151aa7f5daf7ee2"
+      },
+      "eligible": true,
+      "observations": 12,
+      "retained_pairs": 4,
+      "protocol_version": "2.0.2",
+      "environment_limits": {
+        "host_cpu_window_seconds": 3,
+        "host_cpu_max_percent": 20,
+        "host_power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+        "battery_min_percent": 20,
+        "battery_temp_min_c": null,
+        "battery_temp_max_c": 35,
+        "thermal_status": 0,
+        "host_cpu_wait_max_seconds": 30
+      },
+      "started_at_utc": "2026-09-07T23:29:49.190870+00:00",
+      "finished_at_utc": "2026-09-07T23:33:20.348624+00:00"
+    },
+    {
+      "metric": "navigation",
+      "session_id": "navigation-v2-s10",
+      "status": "passed",
+      "batch_path": "artifacts/data/benchmark_runs_v2_1/continuation-20260907-recovery01/final/navigation-v2-s10/batch.json",
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/continuation-20260907-recovery01/final/navigation-v2-s10/batch.json",
+        "sha256": "16e7d8470a59a2330b735e9993f9d6b5ef59af259aeea0d7f9e357dad67fd010"
+      },
+      "source_campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/continuation-20260907-recovery01/campaign.json",
+        "sha256": "4bcda17733a3fa7161eb1936aa8be4ec0ec85875857406cccf1608cfee86700a",
+        "status": "attempts_completed"
+      },
+      "source_period": "continuation",
+      "configuration": {
+        "path": "docs/benchmarks/protocol_v2_2/navigation.json",
+        "sha256": "14f8bb9a39674c4ef587dc5234af1b7b58486ef44aeb60c42151aa7f5daf7ee2"
+      },
+      "eligible": true,
+      "observations": 12,
+      "retained_pairs": 4,
+      "protocol_version": "2.0.2",
+      "environment_limits": {
+        "host_cpu_window_seconds": 3,
+        "host_cpu_max_percent": 20,
+        "host_power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+        "battery_min_percent": 20,
+        "battery_temp_min_c": null,
+        "battery_temp_max_c": 35,
+        "thermal_status": 0,
+        "host_cpu_wait_max_seconds": 30
+      },
+      "started_at_utc": "2026-09-07T23:34:42.254157+00:00",
+      "finished_at_utc": "2026-09-07T23:38:04.708835+00:00"
+    },
+    {
+      "metric": "navigation",
+      "session_id": "navigation-v2-s11",
+      "status": "passed",
+      "batch_path": "artifacts/data/benchmark_runs_v2_1/continuation-20260907-recovery01/final/navigation-v2-s11/batch.json",
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/continuation-20260907-recovery01/final/navigation-v2-s11/batch.json",
+        "sha256": "6a38a8bbc50c262079eb6fbb8e8b85cdc0e74da5cbe2d436bd5649ba869a6dcf"
+      },
+      "source_campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/continuation-20260907-recovery01/campaign.json",
+        "sha256": "4bcda17733a3fa7161eb1936aa8be4ec0ec85875857406cccf1608cfee86700a",
+        "status": "attempts_completed"
+      },
+      "source_period": "continuation",
+      "configuration": {
+        "path": "docs/benchmarks/protocol_v2_2/navigation.json",
+        "sha256": "14f8bb9a39674c4ef587dc5234af1b7b58486ef44aeb60c42151aa7f5daf7ee2"
+      },
+      "eligible": true,
+      "observations": 12,
+      "retained_pairs": 4,
+      "protocol_version": "2.0.2",
+      "environment_limits": {
+        "host_cpu_window_seconds": 3,
+        "host_cpu_max_percent": 20,
+        "host_power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+        "battery_min_percent": 20,
+        "battery_temp_min_c": null,
+        "battery_temp_max_c": 35,
+        "thermal_status": 0,
+        "host_cpu_wait_max_seconds": 30
+      },
+      "started_at_utc": "2026-09-07T23:39:25.804780+00:00",
+      "finished_at_utc": "2026-09-07T23:43:00.185777+00:00"
+    },
+    {
+      "metric": "navigation",
+      "session_id": "navigation-v2-s12",
+      "status": "passed",
+      "batch_path": "artifacts/data/benchmark_runs_v2_1/continuation-20260907-recovery01/final/navigation-v2-s12/batch.json",
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/continuation-20260907-recovery01/final/navigation-v2-s12/batch.json",
+        "sha256": "6d658a2f0a78bf2fcde569b89222c4550486515b890c61db95af849cb18f5664"
+      },
+      "source_campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/continuation-20260907-recovery01/campaign.json",
+        "sha256": "4bcda17733a3fa7161eb1936aa8be4ec0ec85875857406cccf1608cfee86700a",
+        "status": "attempts_completed"
+      },
+      "source_period": "continuation",
+      "configuration": {
+        "path": "docs/benchmarks/protocol_v2_2/navigation.json",
+        "sha256": "14f8bb9a39674c4ef587dc5234af1b7b58486ef44aeb60c42151aa7f5daf7ee2"
+      },
+      "eligible": true,
+      "observations": 12,
+      "retained_pairs": 4,
+      "protocol_version": "2.0.2",
+      "environment_limits": {
+        "host_cpu_window_seconds": 3,
+        "host_cpu_max_percent": 20,
+        "host_power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+        "battery_min_percent": 20,
+        "battery_temp_min_c": null,
+        "battery_temp_max_c": 35,
+        "thermal_status": 0,
+        "host_cpu_wait_max_seconds": 30
+      },
+      "started_at_utc": "2026-09-07T23:44:21.427652+00:00",
+      "finished_at_utc": "2026-09-07T23:47:59.822448+00:00"
+    }
+  ],
+  "periods": {
+    "bounds": {
+      "original": {
+        "first_session_started_at_utc": "2026-09-06T23:23:22.952751+00:00",
+        "last_session_finished_at_utc": "2026-09-07T01:44:28.573141+00:00"
+      },
+      "continuation": {
+        "first_session_started_at_utc": "2026-09-07T23:05:24.419867+00:00",
+        "last_session_finished_at_utc": "2026-09-07T23:47:59.822448+00:00"
+      }
+    },
+    "between_periods_seconds": 76855.846726,
+    "navigation_original_session_ids": [
+      "navigation-v2-s01",
+      "navigation-v2-s02",
+      "navigation-v2-s03"
+    ],
+    "navigation_continuation_session_ids": [
+      "navigation-v2-s04",
+      "navigation-v2-s05",
+      "navigation-v2-s06",
+      "navigation-v2-s07",
+      "navigation-v2-s08",
+      "navigation-v2-s09",
+      "navigation-v2-s10",
+      "navigation-v2-s11",
+      "navigation-v2-s12"
+    ],
+    "limitation": "Navegação 01–03 foi adquirida sob 2.0.1 (piso térmico de 20 °C); 04–12 sob 2.0.2 (sem piso, teto de 35 °C e estado térmico 0 preservados), em outro período. Uma preparação intermediária da sessão 04 falhou a 19,2 °C antes de qualquer observação e está excluída da amostra. A emenda foi autorizada após essa falha e antes das nove sessões restantes. A temperatura, o período e o uso normal entre períodos podem contribuir para a variação. O pareamento é interno a cada sessão; não se pressupõe igualdade de caches ou independência entre sessões. A análise principal conserva as 12 sessões com pesos iguais; não atribui à modularização uma diferença causal isolada da condição térmica.",
+    "period_sensitivity_added": false,
+    "excluded_preparations": [
+      {
+        "campaign": {
+          "path": "artifacts/data/benchmark_runs_v2_1/continuation-20260907/campaign.json",
+          "sha256": "325bca3d6c534b60bcedcc4ef4ecfca2cfec3974f2a4695906e106e6dc4f3660"
+        },
+        "batch": {
+          "path": "artifacts/data/benchmark_runs_v2_1/continuation-20260907/final/navigation-v2-s04/batch.json",
+          "sha256": "bca68e3149635aae6d2e5a3fd3357ebf99fb3a178144318d98821aeb778ce1c5"
+        },
+        "observations": 0,
+        "included_in_final": false,
+        "reason": "android_environment_out_of_bounds:{\"battery_percent\": 66, \"battery_temperature_c\": 19.2, \"usb_powered\": true, \"thermal_status\": 0}",
+        "condition": {
+          "battery_percent": 66,
+          "battery_temperature_c": 19.2,
+          "usb_powered": true,
+          "thermal_status": 0
+        },
+        "session_id": "navigation-v2-s04",
+        "started_at_utc": "2026-09-07T22:38:30.606443+00:00",
+        "finished_at_utc": "2026-09-07T22:39:54.133048+00:00",
+        "files_preserved": 88,
+        "command_records_verified": 26
+      }
+    ],
+    "configuration_by_session": {
+      "navigation-v2-s01": {
+        "protocol_version": "2.0.1",
+        "configuration_sha256": "c11ba24c6c8154bb644382d3fb44e90764c1f85c252f3551d8b93300be16def2"
+      },
+      "navigation-v2-s02": {
+        "protocol_version": "2.0.1",
+        "configuration_sha256": "c11ba24c6c8154bb644382d3fb44e90764c1f85c252f3551d8b93300be16def2"
+      },
+      "navigation-v2-s03": {
+        "protocol_version": "2.0.1",
+        "configuration_sha256": "c11ba24c6c8154bb644382d3fb44e90764c1f85c252f3551d8b93300be16def2"
+      },
+      "navigation-v2-s04": {
+        "protocol_version": "2.0.2",
+        "configuration_sha256": "14f8bb9a39674c4ef587dc5234af1b7b58486ef44aeb60c42151aa7f5daf7ee2"
+      },
+      "navigation-v2-s05": {
+        "protocol_version": "2.0.2",
+        "configuration_sha256": "14f8bb9a39674c4ef587dc5234af1b7b58486ef44aeb60c42151aa7f5daf7ee2"
+      },
+      "navigation-v2-s06": {
+        "protocol_version": "2.0.2",
+        "configuration_sha256": "14f8bb9a39674c4ef587dc5234af1b7b58486ef44aeb60c42151aa7f5daf7ee2"
+      },
+      "navigation-v2-s07": {
+        "protocol_version": "2.0.2",
+        "configuration_sha256": "14f8bb9a39674c4ef587dc5234af1b7b58486ef44aeb60c42151aa7f5daf7ee2"
+      },
+      "navigation-v2-s08": {
+        "protocol_version": "2.0.2",
+        "configuration_sha256": "14f8bb9a39674c4ef587dc5234af1b7b58486ef44aeb60c42151aa7f5daf7ee2"
+      },
+      "navigation-v2-s09": {
+        "protocol_version": "2.0.2",
+        "configuration_sha256": "14f8bb9a39674c4ef587dc5234af1b7b58486ef44aeb60c42151aa7f5daf7ee2"
+      },
+      "navigation-v2-s10": {
+        "protocol_version": "2.0.2",
+        "configuration_sha256": "14f8bb9a39674c4ef587dc5234af1b7b58486ef44aeb60c42151aa7f5daf7ee2"
+      },
+      "navigation-v2-s11": {
+        "protocol_version": "2.0.2",
+        "configuration_sha256": "14f8bb9a39674c4ef587dc5234af1b7b58486ef44aeb60c42151aa7f5daf7ee2"
+      },
+      "navigation-v2-s12": {
+        "protocol_version": "2.0.2",
+        "configuration_sha256": "14f8bb9a39674c4ef587dc5234af1b7b58486ef44aeb60c42151aa7f5daf7ee2"
+      }
+    },
+    "thermal_conditions": {
+      "sessions": [
+        {
+          "session_id": "navigation-v2-s01",
+          "source_period": "original",
+          "protocol_version": "2.0.1",
+          "recorded_environment_checks": 24,
+          "minimum_c": 21.4,
+          "maximum_c": 21.8,
+          "checks_below_20_c": 0,
+          "includes_warmup": true,
+          "policy_floor_c": 20
+        },
+        {
+          "session_id": "navigation-v2-s02",
+          "source_period": "original",
+          "protocol_version": "2.0.1",
+          "recorded_environment_checks": 24,
+          "minimum_c": 21.5,
+          "maximum_c": 21.8,
+          "checks_below_20_c": 0,
+          "includes_warmup": true,
+          "policy_floor_c": 20
+        },
+        {
+          "session_id": "navigation-v2-s03",
+          "source_period": "original",
+          "protocol_version": "2.0.1",
+          "recorded_environment_checks": 24,
+          "minimum_c": 21.8,
+          "maximum_c": 22.0,
+          "checks_below_20_c": 0,
+          "includes_warmup": true,
+          "policy_floor_c": 20
+        },
+        {
+          "session_id": "navigation-v2-s04",
+          "source_period": "continuation",
+          "protocol_version": "2.0.2",
+          "recorded_environment_checks": 24,
+          "minimum_c": 18.7,
+          "maximum_c": 20.0,
+          "checks_below_20_c": 23,
+          "includes_warmup": true,
+          "policy_floor_c": null
+        },
+        {
+          "session_id": "navigation-v2-s05",
+          "source_period": "continuation",
+          "protocol_version": "2.0.2",
+          "recorded_environment_checks": 24,
+          "minimum_c": 20.2,
+          "maximum_c": 20.9,
+          "checks_below_20_c": 0,
+          "includes_warmup": true,
+          "policy_floor_c": null
+        },
+        {
+          "session_id": "navigation-v2-s06",
+          "source_period": "continuation",
+          "protocol_version": "2.0.2",
+          "recorded_environment_checks": 24,
+          "minimum_c": 20.3,
+          "maximum_c": 20.5,
+          "checks_below_20_c": 0,
+          "includes_warmup": true,
+          "policy_floor_c": null
+        },
+        {
+          "session_id": "navigation-v2-s07",
+          "source_period": "continuation",
+          "protocol_version": "2.0.2",
+          "recorded_environment_checks": 24,
+          "minimum_c": 20.0,
+          "maximum_c": 20.2,
+          "checks_below_20_c": 0,
+          "includes_warmup": true,
+          "policy_floor_c": null
+        },
+        {
+          "session_id": "navigation-v2-s08",
+          "source_period": "continuation",
+          "protocol_version": "2.0.2",
+          "recorded_environment_checks": 24,
+          "minimum_c": 19.9,
+          "maximum_c": 20.2,
+          "checks_below_20_c": 1,
+          "includes_warmup": true,
+          "policy_floor_c": null
+        },
+        {
+          "session_id": "navigation-v2-s09",
+          "source_period": "continuation",
+          "protocol_version": "2.0.2",
+          "recorded_environment_checks": 24,
+          "minimum_c": 19.8,
+          "maximum_c": 20.2,
+          "checks_below_20_c": 3,
+          "includes_warmup": true,
+          "policy_floor_c": null
+        },
+        {
+          "session_id": "navigation-v2-s10",
+          "source_period": "continuation",
+          "protocol_version": "2.0.2",
+          "recorded_environment_checks": 24,
+          "minimum_c": 19.9,
+          "maximum_c": 20.2,
+          "checks_below_20_c": 1,
+          "includes_warmup": true,
+          "policy_floor_c": null
+        },
+        {
+          "session_id": "navigation-v2-s11",
+          "source_period": "continuation",
+          "protocol_version": "2.0.2",
+          "recorded_environment_checks": 24,
+          "minimum_c": 19.8,
+          "maximum_c": 20.2,
+          "checks_below_20_c": 2,
+          "includes_warmup": true,
+          "policy_floor_c": null
+        },
+        {
+          "session_id": "navigation-v2-s12",
+          "source_period": "continuation",
+          "protocol_version": "2.0.2",
+          "recorded_environment_checks": 24,
+          "minimum_c": 19.9,
+          "maximum_c": 20.2,
+          "checks_below_20_c": 1,
+          "includes_warmup": true,
+          "policy_floor_c": null
+        }
+      ],
+      "unit": "degrees_Celsius",
+      "source": "Read-only battery measurements immediately before/after each navigation observation.",
+      "scope": "Environment description including warmups; not a new outcome or inferential analysis."
+    }
+  },
+  "excluded_preparations": [
+    {
+      "campaign": {
+        "path": "artifacts/data/benchmark_runs_v2_1/continuation-20260907/campaign.json",
+        "sha256": "325bca3d6c534b60bcedcc4ef4ecfca2cfec3974f2a4695906e106e6dc4f3660"
+      },
+      "batch": {
+        "path": "artifacts/data/benchmark_runs_v2_1/continuation-20260907/final/navigation-v2-s04/batch.json",
+        "sha256": "bca68e3149635aae6d2e5a3fd3357ebf99fb3a178144318d98821aeb778ce1c5"
+      },
+      "observations": 0,
+      "included_in_final": false,
+      "reason": "android_environment_out_of_bounds:{\"battery_percent\": 66, \"battery_temperature_c\": 19.2, \"usb_powered\": true, \"thermal_status\": 0}",
+      "condition": {
+        "battery_percent": 66,
+        "battery_temperature_c": 19.2,
+        "usb_powered": true,
+        "thermal_status": 0
+      },
+      "session_id": "navigation-v2-s04",
+      "started_at_utc": "2026-09-07T22:38:30.606443+00:00",
+      "finished_at_utc": "2026-09-07T22:39:54.133048+00:00",
+      "files_preserved": 88,
+      "command_records_verified": 26
+    }
+  ],
+  "comparability_note": "Navegação 01–03 foi adquirida sob 2.0.1 (piso térmico de 20 °C); 04–12 sob 2.0.2 (sem piso, teto de 35 °C e estado térmico 0 preservados), em outro período. Uma preparação intermediária da sessão 04 falhou a 19,2 °C antes de qualquer observação e está excluída da amostra. A emenda foi autorizada após essa falha e antes das nove sessões restantes. A temperatura, o período e o uso normal entre períodos podem contribuir para a variação. O pareamento é interno a cada sessão; não se pressupõe igualdade de caches ou independência entre sessões. A análise principal conserva as 12 sessões com pesos iguais; não atribui à modularização uma diferença causal isolada da condição térmica.",
+  "attempts_including_warmup": 432,
+  "retained_observations": 288,
+  "retained_pairs": 144,
+  "source_inventory": "sources_sha256.json",
+  "note": "União auditada de duas raízes; o manifesto original permanece interrompido."
+}

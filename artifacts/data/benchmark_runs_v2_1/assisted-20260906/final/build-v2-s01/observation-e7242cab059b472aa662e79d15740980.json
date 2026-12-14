@@ -1,0 +1,69 @@
+{
+  "schema_version": 2,
+  "protocol_version": "2.0.1",
+  "phase": "final",
+  "batch_id": "build-v2-s01",
+  "metric": "build",
+  "variant": "single_package",
+  "pair_id": "warmup-001",
+  "order_in_pair": 1,
+  "warmup": true,
+  "valid": true,
+  "invalid_reasons": [],
+  "included_in_final": false,
+  "run_id": "e7242cab059b472aa662e79d15740980",
+  "metrics": {
+    "bytes": 49363818,
+    "artifact_mb": 49.363818,
+    "build_seconds": 36.6140555
+  },
+  "started_at_utc": "2026-09-06T23:23:29.265923+00:00",
+  "command_index_start": 4,
+  "host_condition": {
+    "at_utc": "2026-09-06T23:23:41.282154+00:00",
+    "cpu_percent": 19.570172582220778,
+    "samples": [
+      {
+        "at_utc": "2026-09-06T23:23:32.266966+00:00",
+        "cpu_percent": 26.180397264734612
+      },
+      {
+        "at_utc": "2026-09-06T23:23:35.267267+00:00",
+        "cpu_percent": 20.98926130816792
+      },
+      {
+        "at_utc": "2026-09-06T23:23:38.267833+00:00",
+        "cpu_percent": 21.647135416666664
+      },
+      {
+        "at_utc": "2026-09-06T23:23:41.268121+00:00",
+        "cpu_percent": 19.570172582220778
+      }
+    ],
+    "window_seconds": 3,
+    "power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c"
+  },
+  "apk_sha256": "da4c9d46bb7332873e0402010f73b2a65333fe5435e8310bbd53f835d73eb952",
+  "artifact": {
+    "path": "artifacts/data/benchmark_runs_v2_1/assisted-20260906/final/build-v2-s01/e7242cab059b472aa662e79d15740980/single_package.apk",
+    "sha256": "da4c9d46bb7332873e0402010f73b2a65333fe5435e8310bbd53f835d73eb952",
+    "bytes": 49363818,
+    "mode": "release",
+    "defines": [
+      "TCC_BENCHMARK_DATA=true",
+      "TCC_BENCHMARK_INSTRUMENTATION=true",
+      "TCC_NAVIGATION_BENCHMARK=true",
+      "TCC_SNAPSHOT_SHA256=82bb62b7667c991998074a23d4ea0f28975c3bc85b00199d6312d8b17f3852e6"
+    ],
+    "abis": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86_64"
+    ],
+    "build_seconds": 36.6140555,
+    "artifact_mb": 49.363818
+  },
+  "finished_at_utc": "2026-09-06T23:24:39.214862+00:00",
+  "command_index_end": 7,
+  "primary_session_eligible": false
+}

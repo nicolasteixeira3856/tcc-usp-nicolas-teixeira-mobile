@@ -1,0 +1,24 @@
+{
+  "command": [
+    "C:\\Users\\usuario\\AppData\\Local\\Android\\sdk\\platform-tools\\adb.exe",
+    "-s",
+    "XXXXXXXXXXX",
+    "shell",
+    "dumpsys",
+    "meminfo",
+    "19440"
+  ],
+  "cwd": "C:\\Users\\usuario\\Desktop\\tcc-usp",
+  "started_at_utc": "2026-09-07T01:08:58.688187+00:00",
+  "timeout_seconds": 30,
+  "stdout": "00087-meminfo.stdout.log",
+  "stderr": "00087-meminfo.stderr.log",
+  "timed_out": false,
+  "campaign_monitor_poll_seconds": 0.25,
+  "host_pid": 22904,
+  "exit_code": 0,
+  "elapsed_ns": 139568000,
+  "finished_at_utc": "2026-09-07T01:08:58.827768+00:00",
+  "stdout_sha256": "2c25d6c788df23fb6c0563142976b944611008d50782612c1260f2ae98ab2615",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

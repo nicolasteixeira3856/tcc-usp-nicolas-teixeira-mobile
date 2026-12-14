@@ -1,0 +1,416 @@
+{
+  "schema_version": 2,
+  "protocol_version": "2.0.2",
+  "phase": "final",
+  "batch_id": "navigation-v2-s07",
+  "metric": "navigation",
+  "variant": "single_package",
+  "pair_id": "warmup-001",
+  "order_in_pair": 1,
+  "warmup": true,
+  "valid": true,
+  "invalid_reasons": [],
+  "included_in_final": false,
+  "run_id": "c5fa4c2e596940e8b4c4ee25635d411d",
+  "metrics": {
+    "navigation_latency_us": 7689,
+    "navigation_latency_ms": 7.689,
+    "start_monotonic_us": 10442017,
+    "first_frame_monotonic_us": 10449706,
+    "detail_http_start_monotonic_us": 10449756,
+    "clock_id": "8849-1788823225649078"
+  },
+  "started_at_utc": "2026-09-07T23:20:23.401344+00:00",
+  "command_index_start": 42,
+  "apk_sha256": "631cbfa40cff6b80bc62bebd778b7d69fd5831d21f417c34505f2dc5186acf3d",
+  "host_condition": {
+    "at_utc": "2026-09-07T23:20:26.417150+00:00",
+    "cpu_percent": 16.796875,
+    "samples": [
+      {
+        "at_utc": "2026-09-07T23:20:26.402281+00:00",
+        "cpu_percent": 16.796875
+      }
+    ],
+    "window_seconds": 3,
+    "power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c"
+  },
+  "mirroring_before": {
+    "at_utc": "2026-09-07T23:20:26.603098+00:00",
+    "agent": "com.android.tools.screensharing.Main",
+    "present": false,
+    "stdout": "00045-observation-before-mirroring.stdout.log"
+  },
+  "environment_before": {
+    "battery_percent": 69,
+    "battery_temperature_c": 20.0,
+    "usb_powered": true,
+    "thermal_status": 0
+  },
+  "device_condition_logs": {
+    "battery": {
+      "stdout": "00048-observation-battery.stdout.log",
+      "exit_code": 0
+    },
+    "thermal": {
+      "stdout": "00049-observation-thermal.stdout.log",
+      "exit_code": 0
+    }
+  },
+  "absence_before_start": {
+    "single_package": null,
+    "multi_package": null
+  },
+  "pid": 8849,
+  "startup_diagnostic": {
+    "total_time_ms": 116,
+    "this_time_ms": null,
+    "wait_time_ms": 117,
+    "launch_state_reported": "COLD"
+  },
+  "readiness": {
+    "contract": "catalog-ready-v1",
+    "generation": 1,
+    "status": "success",
+    "catalog_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "visible_ids": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "visible_urls": [
+      "http://127.0.0.1:8765/images/d9bfd6ca2ab55b0c865d7cc305fd887d9410518841d4e90807ab975a15c04d83",
+      "http://127.0.0.1:8765/images/c1e87d7e2b79f2f99c550e36a9828a22a330c4cb1f7d3eeb4f4cb89745d67481",
+      "http://127.0.0.1:8765/images/c908ba9d689476f073a400bb38bdf33e7f1368ae5b55cd909a39c998ffd52a75",
+      "http://127.0.0.1:8765/images/f818cbf090792ad889ace49461f7038e81ce60aa8c44141e9ba4e716b55791ff",
+      "http://127.0.0.1:8765/images/e0b60b27a762e47580df4e35579cee9dc29c118810780b434feb614f4d398c68"
+    ],
+    "visible_image_rects": [
+      [
+        28.0,
+        147.33333333333334,
+        72.0,
+        72.0
+      ],
+      [
+        28.0,
+        307.33333333333337,
+        72.0,
+        72.0
+      ],
+      [
+        28.0,
+        455.33333333333337,
+        72.0,
+        72.0
+      ],
+      [
+        28.0,
+        591.3333333333334,
+        72.0,
+        72.0
+      ],
+      [
+        28.0,
+        727.3333333333334,
+        72.0,
+        72.0
+      ]
+    ],
+    "viewport": [
+      0.0,
+      93.33333333333334,
+      384.0,
+      738.6666666666666
+    ],
+    "screen": [
+      384.0,
+      832.0
+    ],
+    "device_pixel_ratio": 2.8125,
+    "text_scale_at_14": 1.0,
+    "scroll_offset": 0.0,
+    "images_decoded": true,
+    "post_frame_check": 3,
+    "schema_version": 2,
+    "event": "catalog_ready",
+    "run_id": "c5fa4c2e596940e8b4c4ee25635d411d",
+    "pid": 8849,
+    "clock_id": "8849-1788823225649078",
+    "sequence": 6,
+    "monotonic_us": 41605,
+    "snapshot_sha256": "82bb62b7667c991998074a23d4ea0f28975c3bc85b00199d6312d8b17f3852e6"
+  },
+  "stabilization_started_at_utc": "2026-09-07T23:20:27.298186+00:00",
+  "stabilization_finished_at_utc": "2026-09-07T23:20:37.299101+00:00",
+  "tap_physical_xy": [
+    180,
+    516
+  ],
+  "events": [
+    {
+      "controlled_data": true,
+      "schema_version": 2,
+      "event": "session_start",
+      "run_id": "c5fa4c2e596940e8b4c4ee25635d411d",
+      "pid": 8849,
+      "clock_id": "8849-1788823225649078",
+      "sequence": 1,
+      "monotonic_us": 0,
+      "snapshot_sha256": "82bb62b7667c991998074a23d4ea0f28975c3bc85b00199d6312d8b17f3852e6"
+    },
+    {
+      "path": "/products",
+      "schema_version": 2,
+      "event": "http_start",
+      "run_id": "c5fa4c2e596940e8b4c4ee25635d411d",
+      "pid": 8849,
+      "clock_id": "8849-1788823225649078",
+      "sequence": 2,
+      "monotonic_us": 1102,
+      "snapshot_sha256": "82bb62b7667c991998074a23d4ea0f28975c3bc85b00199d6312d8b17f3852e6"
+    },
+    {
+      "status": "loading",
+      "schema_version": 2,
+      "event": "catalog_state",
+      "run_id": "c5fa4c2e596940e8b4c4ee25635d411d",
+      "pid": 8849,
+      "clock_id": "8849-1788823225649078",
+      "sequence": 3,
+      "monotonic_us": 1346,
+      "snapshot_sha256": "82bb62b7667c991998074a23d4ea0f28975c3bc85b00199d6312d8b17f3852e6"
+    },
+    {
+      "path": "/products",
+      "status": 200,
+      "body_bytes": 45358,
+      "advertised_sha256": "61a858e4b68aaaa87572146b3a79e5befd24394504e0eae087ee6f41c32b126f",
+      "schema_version": 2,
+      "event": "http_end",
+      "run_id": "c5fa4c2e596940e8b4c4ee25635d411d",
+      "pid": 8849,
+      "clock_id": "8849-1788823225649078",
+      "sequence": 4,
+      "monotonic_us": 7095,
+      "snapshot_sha256": "82bb62b7667c991998074a23d4ea0f28975c3bc85b00199d6312d8b17f3852e6"
+    },
+    {
+      "status": "success",
+      "schema_version": 2,
+      "event": "catalog_state",
+      "run_id": "c5fa4c2e596940e8b4c4ee25635d411d",
+      "pid": 8849,
+      "clock_id": "8849-1788823225649078",
+      "sequence": 5,
+      "monotonic_us": 9831,
+      "snapshot_sha256": "82bb62b7667c991998074a23d4ea0f28975c3bc85b00199d6312d8b17f3852e6"
+    },
+    {
+      "contract": "catalog-ready-v1",
+      "generation": 1,
+      "status": "success",
+      "catalog_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "visible_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "visible_urls": [
+        "http://127.0.0.1:8765/images/d9bfd6ca2ab55b0c865d7cc305fd887d9410518841d4e90807ab975a15c04d83",
+        "http://127.0.0.1:8765/images/c1e87d7e2b79f2f99c550e36a9828a22a330c4cb1f7d3eeb4f4cb89745d67481",
+        "http://127.0.0.1:8765/images/c908ba9d689476f073a400bb38bdf33e7f1368ae5b55cd909a39c998ffd52a75",
+        "http://127.0.0.1:8765/images/f818cbf090792ad889ace49461f7038e81ce60aa8c44141e9ba4e716b55791ff",
+        "http://127.0.0.1:8765/images/e0b60b27a762e47580df4e35579cee9dc29c118810780b434feb614f4d398c68"
+      ],
+      "visible_image_rects": [
+        [
+          28.0,
+          147.33333333333334,
+          72.0,
+          72.0
+        ],
+        [
+          28.0,
+          307.33333333333337,
+          72.0,
+          72.0
+        ],
+        [
+          28.0,
+          455.33333333333337,
+          72.0,
+          72.0
+        ],
+        [
+          28.0,
+          591.3333333333334,
+          72.0,
+          72.0
+        ],
+        [
+          28.0,
+          727.3333333333334,
+          72.0,
+          72.0
+        ]
+      ],
+      "viewport": [
+        0.0,
+        93.33333333333334,
+        384.0,
+        738.6666666666666
+      ],
+      "screen": [
+        384.0,
+        832.0
+      ],
+      "device_pixel_ratio": 2.8125,
+      "text_scale_at_14": 1.0,
+      "scroll_offset": 0.0,
+      "images_decoded": true,
+      "post_frame_check": 3,
+      "schema_version": 2,
+      "event": "catalog_ready",
+      "run_id": "c5fa4c2e596940e8b4c4ee25635d411d",
+      "pid": 8849,
+      "clock_id": "8849-1788823225649078",
+      "sequence": 6,
+      "monotonic_us": 41605,
+      "snapshot_sha256": "82bb62b7667c991998074a23d4ea0f28975c3bc85b00199d6312d8b17f3852e6"
+    },
+    {
+      "product_id": 1,
+      "start_monotonic_us": 10442017,
+      "first_frame_monotonic_us": 10449706,
+      "navigation_latency_us": 7689,
+      "boundary": "details_loading_post_frame_callback",
+      "schema_version": 2,
+      "event": "navigation_complete",
+      "run_id": "c5fa4c2e596940e8b4c4ee25635d411d",
+      "pid": 8849,
+      "clock_id": "8849-1788823225649078",
+      "sequence": 7,
+      "monotonic_us": 10449711,
+      "snapshot_sha256": "82bb62b7667c991998074a23d4ea0f28975c3bc85b00199d6312d8b17f3852e6"
+    },
+    {
+      "path": "/products/1",
+      "schema_version": 2,
+      "event": "http_start",
+      "run_id": "c5fa4c2e596940e8b4c4ee25635d411d",
+      "pid": 8849,
+      "clock_id": "8849-1788823225649078",
+      "sequence": 8,
+      "monotonic_us": 10449756,
+      "snapshot_sha256": "82bb62b7667c991998074a23d4ea0f28975c3bc85b00199d6312d8b17f3852e6"
+    },
+    {
+      "generation": 1,
+      "reason": "route_not_current",
+      "schema_version": 2,
+      "event": "catalog_invalidated",
+      "run_id": "c5fa4c2e596940e8b4c4ee25635d411d",
+      "pid": 8849,
+      "clock_id": "8849-1788823225649078",
+      "sequence": 9,
+      "monotonic_us": 10449835,
+      "snapshot_sha256": "82bb62b7667c991998074a23d4ea0f28975c3bc85b00199d6312d8b17f3852e6"
+    },
+    {
+      "path": "/products/1",
+      "status": 200,
+      "body_bytes": 1521,
+      "advertised_sha256": "4f79b9706741e3a395557d79440244dfa182a174d64cfd5676dadfd2d32e7418",
+      "schema_version": 2,
+      "event": "http_end",
+      "run_id": "c5fa4c2e596940e8b4c4ee25635d411d",
+      "pid": 8849,
+      "clock_id": "8849-1788823225649078",
+      "sequence": 10,
+      "monotonic_us": 10452520,
+      "snapshot_sha256": "82bb62b7667c991998074a23d4ea0f28975c3bc85b00199d6312d8b17f3852e6"
+    }
+  ],
+  "environment_after": {
+    "battery_percent": 69,
+    "battery_temperature_c": 20.1,
+    "usb_powered": true,
+    "thermal_status": 0
+  },
+  "mirroring_after": {
+    "at_utc": "2026-09-07T23:20:37.967562+00:00",
+    "agent": "com.android.tools.screensharing.Main",
+    "present": false,
+    "stdout": "00064-observation-after-mirroring.stdout.log"
+  },
+  "finished_at_utc": "2026-09-07T23:20:38.170415+00:00",
+  "command_index_end": 68,
+  "primary_session_eligible": false
+}
