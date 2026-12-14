@@ -119,6 +119,8 @@ O desenvolvimento dos aplicativos, a automação da coleta e a análise dos dado
 - reprodução numérica independente, que recalcula os resultados a partir dos logs brutos sem reutilizar o código da análise original;
 - testes automatizados dos scripts e dos aplicativos.
 
+Depois da defesa, a preparação deste repositório público (seleção dos arquivos, anonimização, manifestos e este README) e a revisão do texto solicitada pela banca tiveram apoio do modelo **Claude Fable 5.2** (esforço Médio), também sob direção e conferência do autor. Esse modelo não participou da coleta nem da análise dos dados.
+
 ## Licença
 
 O código-fonte e os scripts estão sob a [licença MIT](LICENSE). Os dados, as tabelas, os documentos e os diagramas estão sob [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](LICENSE-DATA.md). O snapshot em `artifacts/data/benchmark_inputs/` contém respostas e imagens obtidas do serviço público [DummyJSON](https://dummyjson.com/) e permanece sujeito aos termos da origem.
