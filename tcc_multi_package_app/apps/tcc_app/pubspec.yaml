@@ -1,0 +1,33 @@
+name: tcc_app
+description: Aplicativo principal da variante de múltiplos pacotes do TCC.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.1
+
+resolution: workspace
+
+dependencies:
+  flutter:
+    sdk: flutter
+  get_it: ^9.2.1
+  go_router: ^17.2.3
+  tcc_catalog_feature:
+    path: ../../packages/features/catalog_feature
+  tcc_details_feature:
+    path: ../../packages/features/details_feature
+  tcc_core:
+    path: ../../packages/tcc_core
+  tcc_design_system:
+    path: ../../packages/tcc_design_system
+  tcc_navigation_contracts:
+    path: ../../packages/tcc_navigation_contracts
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true

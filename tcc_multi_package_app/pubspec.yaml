@@ -1,0 +1,36 @@
+name: tcc_multi_package_workspace
+description: Workspace de múltiplos pacotes do TCC.
+publish_to: none
+
+environment:
+  sdk: ^3.12.1
+
+workspace:
+  - apps/tcc_app
+  - packages/tcc_core
+  - packages/tcc_design_system
+  - packages/tcc_navigation_contracts
+  - packages/features/catalog_feature
+  - packages/features/details_feature
+
+dev_dependencies:
+  melos: ^7.7.0
+
+melos:
+  scripts:
+    generate:
+      run: fvm dart run melos exec --fail-fast --order-dependents --depends-on=build_runner -- "fvm dart run build_runner build"
+    format:
+      run: fvm dart run melos exec --fail-fast -- "fvm dart format ."
+    analyze:
+      run: fvm dart run melos exec --fail-fast --flutter -- "fvm flutter analyze"
+    analyze:dart:
+      run: fvm dart run melos exec --fail-fast --no-flutter -- "fvm dart analyze"
+    test:flutter:
+      run: fvm dart run melos exec --fail-fast --flutter --dir-exists=test -- "fvm flutter test"
+    test:dart:
+      run: fvm dart run melos exec --fail-fast --no-flutter --dir-exists=test -- "fvm dart test"
+    test:all:
+      run: fvm dart run melos run test:dart && fvm dart run melos run test:flutter
+    quality:
+      run: fvm dart run melos run generate && fvm dart run melos run format && fvm dart run melos run analyze:dart && fvm dart run melos run analyze && fvm dart run melos run test:all
