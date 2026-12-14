@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Se usar este material, cite-o conforme abaixo."
+type: dataset
+title: "Modularização em Flutter: arquitetura e desempenho de aplicações móveis — código, protocolo e dados"
+authors:
+  - family-names: "Garcia"
+    given-names: "Nícolas Teixeira Guerra"
+date-released: "2026-12-14"
+repository-code: "https://github.com/nicolasteixeira3856/tcc-usp-nicolas-teixeira-mobile"
+license:
+  - MIT
+  - CC-BY-4.0
