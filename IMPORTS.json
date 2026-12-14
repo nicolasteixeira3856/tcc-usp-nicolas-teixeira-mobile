@@ -1,0 +1,236 @@
+{
+  "portable_entrypoint": "artifacts/scripts/reproduce_numerical_0022.py",
+  "portable_local_project_imports": [],
+  "portable_external_dependencies": {
+    "python": "3.14.5",
+    "numpy": "2.5.2",
+    "scipy": "1.18.1"
+  },
+  "original_analyzers": [
+    "analyze_campaign_0017",
+    "analyze_apk_0017"
+  ],
+  "original_local_import_closure": [
+    "analyze_apk_0017",
+    "analyze_campaign_0017",
+    "analyze_protocol_v2",
+    "audit_apk_composition_v2",
+    "audit_assisted_0012",
+    "audit_conditions_0023",
+    "audit_continuation_0023",
+    "benchmark_protocol",
+    "benchmark_runtime",
+    "collect_benchmark_v2",
+    "continuation_conditions_0023",
+    "serve_benchmark_inputs"
+  ],
+  "import_graph": {
+    "analyze_apk_0017": {
+      "local_imports": [
+        "audit_apk_composition_v2"
+      ],
+      "standard_or_installed_imports": [
+        "__future__",
+        "argparse",
+        "collections",
+        "csv",
+        "datetime",
+        "hashlib",
+        "json",
+        "pathlib",
+        "platform",
+        "sys"
+      ]
+    },
+    "audit_apk_composition_v2": {
+      "local_imports": [],
+      "standard_or_installed_imports": [
+        "__future__",
+        "argparse",
+        "collections",
+        "hashlib",
+        "json",
+        "pathlib",
+        "re",
+        "struct",
+        "typing",
+        "zipfile"
+      ]
+    },
+    "analyze_campaign_0017": {
+      "local_imports": [
+        "analyze_protocol_v2",
+        "audit_conditions_0023",
+        "benchmark_runtime"
+      ],
+      "standard_or_installed_imports": [
+        "argparse",
+        "collections",
+        "csv",
+        "datetime",
+        "hashlib",
+        "json",
+        "math",
+        "numpy",
+        "pathlib",
+        "platform",
+        "scipy",
+        "statistics",
+        "sys"
+      ]
+    },
+    "benchmark_runtime": {
+      "local_imports": [],
+      "standard_or_installed_imports": [
+        "base64",
+        "binascii",
+        "datetime",
+        "hashlib",
+        "json",
+        "math",
+        "os",
+        "pathlib",
+        "re",
+        "subprocess",
+        "time"
+      ]
+    },
+    "audit_conditions_0023": {
+      "local_imports": [
+        "analyze_protocol_v2",
+        "audit_assisted_0012",
+        "audit_continuation_0023",
+        "continuation_conditions_0023"
+      ],
+      "standard_or_installed_imports": [
+        "argparse",
+        "collections",
+        "datetime",
+        "json",
+        "pathlib",
+        "statistics",
+        "sys",
+        "traceback"
+      ]
+    },
+    "continuation_conditions_0023": {
+      "local_imports": [
+        "benchmark_protocol",
+        "benchmark_runtime"
+      ],
+      "standard_or_installed_imports": [
+        "copy",
+        "json",
+        "math",
+        "pathlib",
+        "re"
+      ]
+    },
+    "benchmark_protocol": {
+      "local_imports": [
+        "benchmark_runtime"
+      ],
+      "standard_or_installed_imports": [
+        "contextlib",
+        "ctypes",
+        "json",
+        "math",
+        "os",
+        "pathlib",
+        "re",
+        "time",
+        "zipfile"
+      ]
+    },
+    "audit_continuation_0023": {
+      "local_imports": [
+        "audit_assisted_0012"
+      ],
+      "standard_or_installed_imports": [
+        "argparse",
+        "collections",
+        "csv",
+        "datetime",
+        "json",
+        "pathlib",
+        "sys",
+        "traceback"
+      ]
+    },
+    "audit_assisted_0012": {
+      "local_imports": [
+        "analyze_protocol_v2",
+        "benchmark_protocol",
+        "benchmark_runtime",
+        "collect_benchmark_v2",
+        "serve_benchmark_inputs"
+      ],
+      "standard_or_installed_imports": [
+        "argparse",
+        "collections",
+        "datetime",
+        "json",
+        "math",
+        "numpy",
+        "pathlib",
+        "re",
+        "scipy",
+        "statistics",
+        "sys",
+        "traceback"
+      ]
+    },
+    "serve_benchmark_inputs": {
+      "local_imports": [],
+      "standard_or_installed_imports": [
+        "argparse",
+        "datetime",
+        "hashlib",
+        "http",
+        "json",
+        "pathlib",
+        "threading",
+        "urllib"
+      ]
+    },
+    "collect_benchmark_v2": {
+      "local_imports": [
+        "benchmark_protocol",
+        "benchmark_runtime",
+        "serve_benchmark_inputs"
+      ],
+      "standard_or_installed_imports": [
+        "argparse",
+        "contextlib",
+        "json",
+        "math",
+        "os",
+        "pathlib",
+        "platform",
+        "re",
+        "shutil",
+        "subprocess",
+        "threading",
+        "time",
+        "uuid"
+      ]
+    },
+    "analyze_protocol_v2": {
+      "local_imports": [
+        "benchmark_runtime",
+        "collect_benchmark_v2"
+      ],
+      "standard_or_installed_imports": [
+        "argparse",
+        "collections",
+        "json",
+        "math",
+        "numpy",
+        "pathlib",
+        "scipy",
+        "statistics"
+      ]
+    }
+  },
+  "warning": "Original analyzers require evidence and APKs not bundled here; do not use as the kit entrypoint."
+}
