@@ -71,6 +71,23 @@ Sem configuração adicional, os aplicativos consomem a API pública do DummyJSO
 
 Os scripts de coleta estão publicados como registro do método, com as configurações executadas em `docs/benchmarks/protocol_v2_1/` e `protocol_v2_2/`. Repetir a aquisição exige um aparelho Android físico com depuração USB, ADB e o ambiente descrito na metodologia. Alguns scripts de preparação e congelamento consultam arquivos de trabalho que não fazem parte deste repositório e não rodam aqui sem adaptação. Uma nova coleta produz novos dados, com outro aparelho e outras condições; ela não recria os arquivos desta campanha.
 
+## Aplicar o método a outro aplicativo
+
+Este repositório permite conferir os números do estudo e serve de modelo de método. Ele não é uma ferramenta genérica de benchmark: os coletores foram escritos para estas duas variantes e para o aparelho da campanha, e não rodam em outro aplicativo sem adaptação.
+
+O que vale para qualquer par de aplicativos, sem alteração:
+
+- o desenho experimental descrito em [protocol_v2.md](docs/benchmarks/protocol_v2.md) e [protocol_v2_analysis.md](docs/benchmarks/protocol_v2_analysis.md): pares alternados, aquecimentos excluídos, sessões, tentativas fixas sem reposição e critérios de invalidação;
+- as medidas de build, cold start e memória, que usam comandos padrão do Flutter e do Android (`flutter build apk`, `am start -W` e `dumpsys meminfo`);
+- o cálculo de pares, médias por sessão e intervalos de confiança, que depende apenas de tabelas no formato de `observations.csv`.
+
+O que precisa ser adaptado:
+
+1. **Identidade dos aplicativos.** Os diretórios e os identificadores Android das duas variantes estão fixos em `collect_benchmark_v2.py` e `session_0012.py`.
+2. **Instrumentação dentro do aplicativo.** As medidas de memória e de navegação dependem de marcadores emitidos pelos próprios aplicativos: prontidão do catálogo com imagens decodificadas e o primeiro callback pós-frame da tela de detalhe. Outro aplicativo precisa implementar marcadores equivalentes. Os arquivos `tcc_benchmark_session.dart` e `tcc_navigation_benchmark.dart`, em `tcc_single_package_app/lib/utils/` e em `tcc_multi_package_app/packages/tcc_core/lib/src/benchmark/`, servem de exemplo.
+3. **Congelamento.** Antes de medir, os coletores conferem os hashes do código, dos APKs, do snapshot de dados e as propriedades do aparelho contra os manifestos congelados, e recusam a execução se algo diferir. Um novo estudo precisa gerar o próprio congelamento, com seu piloto, suas configurações e seu aparelho. Os scripts `freeze_protocol_0011.py` e `freeze_assisted_0012.py` mostram como isso foi feito aqui.
+4. **Dados controlados.** O servidor local entrega o snapshot do DummyJSON usado neste estudo. Outro aplicativo precisa capturar e servir os próprios dados; `capture_benchmark_inputs.py` e `serve_benchmark_inputs.py` mostram o procedimento.
+
 ## Integridade e manifestos SHA-256
 
 - [SHA256SUMS](SHA256SUMS) lista o hash de todos os arquivos do repositório. Confira com `sha256sum -c SHA256SUMS`.
