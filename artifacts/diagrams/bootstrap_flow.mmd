@@ -1,0 +1,14 @@
+flowchart TB
+  %% Fluxo temporal de bootstrap; setas significam próxima etapa, não import.
+  %% Os ramos comparam executáveis alternativos; não são duas DIs no mesmo main.
+  start["main() de cada variante<br/>Preparar binding; no benchmark,<br/>ler run_id e iniciar a sessão"]
+  single["Pacote único<br/>Registrar a DI local"]
+  multi["Múltiplos pacotes<br/>Registrar core,<br/>catálogo e detalhe, nesta ordem"]
+  start --> single
+  start --> multi
+  single --> ready["await concluído<br/>Registros no GetIt prontos"]
+  multi --> ready
+  ready --> app["runApp<br/>MaterialApp.router<br/>Tema + GoRouter"]
+  app --> routes["Rota de catálogo<br/>BlocProvider fornece o Cubit"]
+  routes --> objects["Primeiro acesso ao Cubit<br/>Factories e objetos lazy<br/>são resolvidos"]
+  objects --> query["loadProducts()<br/>Inicia a consulta JSON"]

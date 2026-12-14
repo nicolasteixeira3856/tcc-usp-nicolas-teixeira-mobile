@@ -1,0 +1,21 @@
+flowchart TB
+  %% Organização: contorno externo = pacote próprio; grupos internos = responsabilidades.
+  %% Ligações invisíveis apenas organizam a disposição, sem semântica de dependência.
+  subgraph app["tcc_single_package_app / lib"]
+    direction TB
+    composition["Composição<br/>main.dart · router.dart · di/"]
+    subgraph product["Produto"]
+      direction LR
+      ui["ui/<br/>Telas, Cubits<br/>e States"]
+      domain["domain/<br/>Entidades, contratos<br/>e casos de uso"]
+      data["data/<br/>Modelos, serviço<br/>e repositório"]
+      ui ~~~ domain ~~~ data
+    end
+    subgraph support["Apoio local"]
+      direction LR
+      widgets["widgets/<br/>Tema e componentes Tcc"]
+      utils["utils/<br/>HTTP, falhas e marcador"]
+      widgets ~~~ utils
+    end
+    composition ~~~ product ~~~ support
+  end

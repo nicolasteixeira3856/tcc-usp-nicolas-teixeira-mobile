@@ -1,0 +1,20 @@
+flowchart TB
+  %% Runtime: setas contínuas indicam chamadas ou dados emitidos (conforme rótulo).
+  %% Tracejado indica requisição HTTP; o retorno segue o caminho aguardado.
+  cubit["Cubit<br/>emite carregamento"]
+  usecase["Caso de uso"]
+  repository["Repositório<br/>concreto"]
+  service["Serviço<br/>parsing do JSON"]
+  http["TccHttpClient<br/>implementação HTTP"]
+  api["Origem selecionada no build<br/>DummyJSON: padrão<br/>127.0.0.1:8765: benchmark"]
+  screen["Tela / BlocBuilder<br/>estado e entidade Product"]
+  image["Image.network<br/>thumbnail da entidade"]
+  imageurl["URL da imagem no JSON<br/>CDN pública ou snapshot local"]
+  cubit -->|"chama"| usecase
+  usecase -->|"invoca contrato<br/>resolvido pela DI"| repository
+  repository -->|"chama"| service
+  service -->|"GET de JSON"| http
+  http -.->|"/products ou /products/{id}"| api
+  cubit -->|"após o resultado:<br/>sucesso, vazio ou falha"| screen
+  screen -->|"no sucesso"| image
+  image -.-> imageurl

@@ -1,0 +1,59 @@
+# Instrumentação e coleta — protocolo 2.0.0 congelado
+
+Os instrumentos foram implementados em 0010 e revisados no piloto de 0011. O protocolo **2.0.0 está congelado** no [manifesto](../../artifacts/data/refactor/0011/frozen_manifest.json), com relatório do piloto, [análise prévia](protocol_v2_analysis.md), [execução](protocol_v2_execution.md), [checklist](execution_checklist_v2.md) e configurações por métrica em `protocol_v2/`. O [rascunho de 0010](protocol_v2_draft.json) continua preservado para validação técnica histórica, sem autoridade para coleta final. O dossiê de 0010 mantém a primeira validação; o dossiê de 0011 registra o congelamento. Não há observações finais neste piloto.
+
+## Organização da campanha após 0011
+
+A decisão do autor de 6 set. 2026 concentra os cinco indicadores e toda aquisição de apoio em 0012. Consulte o [fluxo de energia, Running Devices, parada e recoleta](consolidated_collection_workflow.md). Sua automação e emenda operacional devem ser implementadas/validadas antes das observações finais. Os documentos e instrumentos congelados de 0011 permanecem preservados; as instruções anteriores de separar métricas por plano descrevem aquela organização. 0013–0015 auditam arquivos, e os planos posteriores não exigem celular ou iniciam medições isoladas.
+
+## Execução e preparação
+
+Os quatro entrypoints em `artifacts/scripts/run_*_benchmark.py` compartilham [collect_benchmark_v2.py](../../artifacts/scripts/collect_benchmark_v2.py) e [benchmark_runtime.py](../../artifacts/scripts/benchmark_runtime.py). O invólucro `run_benchmark_protocol.py` aceita `--metric build|cold-start|memory|navigation`. Build produz dois indicadores: duração e tamanho do APK. As interfaces antigas foram preservadas por hash no dossiê de 0010 e nos pacotes históricos; seus argumentos não são a interface v2.
+
+Executar da raiz, sem builds, testes ou outra coleta concorrente. O exemplo abaixo é de **validação técnica com o rascunho**, não do calendário final. Para os lotes finais, usar o [roteiro de execução](protocol_v2_execution.md) e a configuração congelada da métrica. Em diagnósticos, substituir o serial pelo aparelho autorizado e usar ID novo:
+
+```powershell
+python -B artifacts/scripts/run_benchmark_protocol.py --metric memory --config docs/benchmarks/protocol_v2_draft.json --phase validation --batch-id preflight-001 --serial SERIAL_DO_APARELHO --preflight-only
+```
+
+O preflight grava inventário e versões; não instala APKs nem certifica prontidão. Para validar a execução completa, omitir `--preflight-only`. Sem `--prepared-from`, os coletores de execução compilam as duas variantes antes da coleta. A opção aceita um manifesto de APKs preparados, conferindo fontes, modo, flags e bytes; o registro não deve ser produzido por mera inferência sobre um APK antigo. Cada instalação é conferida com `pm path` e SHA-256 do **base.apk instalado**. Só os dois identificadores do experimento recebem `install -r` e `force-stop`.
+
+Os builds instrumentais usam as mesmas quatro definições: `TCC_BENCHMARK_DATA=true`, `TCC_BENCHMARK_INSTRUMENTATION=true`, `TCC_NAVIGATION_BENCHMARK=true` e `TCC_SNAPSHOT_SHA256=<hash real do manifesto>`. O modo congelado é release em todos os indicadores, com APK universal e ABIs explícitas `android-arm,android-arm64,android-x64`. A aquisição da composição dos lotes finais pertence a 0012; sua análise detalhada pertence a 0017. A instrumentação faz parte dos binários medidos e seu custo comum deve constar nas limitações.
+
+O coletor usa serial explícito, sem selecionar outro aparelho automaticamente. Exige tela desperta e keyguard desbloqueado antes de cada observação. Preserva a configuração de manter a tela ativa enquanto conectado, aplica-a temporariamente e restaura o valor original ao encerrar; não desbloqueia credenciais. Tela bloqueada, estado desconhecido ou restauração malsucedida geram falha explícita. Emulador exige `--allow-emulator` e permanece diagnóstico separado; final recusa emulador. O servidor próprio escuta somente 127.0.0.1:8765, carrega o snapshot verificado em RAM e cria `adb reverse` apenas se necessário. Conflito na porta aborta; um encaminhamento anterior compatível é preservado e só o criado pela sessão é removido. Não há retorno automático à Internet.
+
+## Marcos e validade
+
+| Indicador | Operação e critério |
+|---|---|
+| Build | Cronômetro monotônico do host envolve criação até retorno do processo FVM de `flutter build apk --release --no-pub`. `flutter clean` e `pub get --offline` ocorrem antes, com saídas próprias. Inclui overhead FVM/processo; preserva caches globais Gradle/Pub e do SO. Exige exit 0 e APK presente/não vazio. Não é tempo apenas do compilador nem cold build de todo o host. |
+| APK | Copia o artefato gerado para a pasta exclusiva da observação, registra bytes, SHA-256 e MB decimal. Arquivo anterior é preservado localmente antes do build. APKs grandes são ignorados pelo Git; manifestos e logs são versionados. |
+| Cold start | Encerra os dois apps e confirma ausência de PID; executa `am start -W` com `run_id` no Intent, exige `Status: ok` e `TotalTime` positivo. Rejeita warning/erro e `LaunchState` diferente de COLD quando presente. `ThisTime`/`WaitTime` são diagnósticos opcionais. Correlaciona o PID e o início da sessão instrumental; não exige catálogo pronto. |
+| Memória | Após processo novo, exige catálogo pronto, aguarda a estabilização fixa e revalida eventos/PID. Extrai `TOTAL PSS` de `dumpsys meminfo PID` com identidade exata do processo. Preserva RSS quando reportado. PSS ausente/ambíguo, unidade desconhecida, erro de imagem visível, perda de prontidão, timeout ou PID alterado invalidam. |
+| Navegação | Parte do mesmo catálogo pronto e estabilizado. Toca o centro da interseção visível da imagem do produto 1, usando geometria e DPR observados. O intervalo começa dentro do app imediatamente antes de `pushNamed` e termina no callback pós-frame do detalhe em carregamento. Exige produto, relógio, duração e evento de início HTTP do detalhe coerentes, com HTTP posterior ao fechamento. |
+
+Cold start significa **frio do processo com caches preservados**, sem reboot ou limpeza de dados do aplicativo. O `TotalTime` é a duração reportada pelo Android; não se substitui por `WaitTime` nem se interpreta como catálogo pronto ou TTFD. A distinção entre exibição inicial e conteúdo completo é descrita na [documentação Android de inicialização](https://developer.android.com/topic/performance/vitals/launch-time).
+
+O callback Flutter delimita uma etapa do framework, sem comprovar apresentação física, fim da rasterização ou animação. A consulta do detalhe começa depois do evento de fechamento, portanto nem sua resposta nem a decodificação da imagem de detalhe entram no intervalo. O toque ADB também fica fora. A semântica e o fato de o callback não agendar um frame por si só constam na [API addPostFrameCallback](https://api.flutter.dev/flutter/scheduler/SchedulerBinding/addPostFrameCallback.html).
+
+## Catálogo pronto e transporte dos eventos
+
+`TccCatalogProbe` observa o `frameBuilder` da própria `Image.network`, inclusive resolução síncrona pelo cache. Não faz download ou precache adicional. Determina imagens cujos RenderBoxes intersectam o viewport visível; espera decodificação bem-sucedida dessas imagens e confirma o mesmo conjunto no callback de um frame subsequente. A lista deve permanecer no topo e a rota atual. Mudanças de dados, geometria, rolagem e descarte invalidam a geração/prontidão anterior. Erro de imagem visível invalida; imagem fora da tela não integra a condição de sucesso. O Cubit continua responsável pelo estado dos dados.
+
+`catalog_ready` contém IDs de todos os produtos, IDs/URLs/retângulos visíveis, viewport, tela, DPR, escala de texto, geração e sequência da conferência pós-frame. O coletor confere esses dados com o snapshot e exige a resposta JSON bem-sucedida anterior. O SHA do cabeçalho HTTP é **anunciado pelo servidor**, não recalculado pelo cliente. O servidor verifica os bytes do snapshot ao iniciar; o cliente confere comprimento, estado e dados consumidos. Logs de escrita do servidor não provam por si só decodificação da imagem.
+
+O coletor exige que as geometrias e conjuntos visíveis coincidam entre as observações válidas do lote; discrepância invalida o lote. 0011 fixou viewport, escala e regras ambientais nas configurações por métrica. A estabilização é uma espera mínima a partir da recepção do marcador pelo host, seguida de consultas ADB; seu atraso efetivo inclui esse overhead e fica rastreado pelos timestamps, sem alegar leitura de PSS no instante exato do último frame.
+
+`TccBenchmarkSession` mantém um Stopwatch por processo e envelope com schema 2, `run_id`, PID, `clock_id`, sequência, microssegundos e SHA do snapshot. O `run_id` chega por MethodChannel a partir do Intent Android antes da DI. Eventos curtos usam `TCC_BENCHMARK_EVENT|`. Eventos grandes são codificados em UTF-8/base64 e emitidos em fragmentos `TCC_BENCHMARK_CHUNK|` de até 800 bytes, identificados por execução/PID/seq/parte/total. Isso corrige o corte de mensagens observado no Android durante a primeira validação, preservada no dossiê.
+
+A remontagem exige todas as partes, sem conflito. Uma leitura parcial pode aguardar a próxima consulta, mas jamais produz prontidão; perda persistente termina em timeout. Eventos de outra execução são ignorados; corrupção, conflitos, lacunas completas de sequência, PID/SHA ou relógio divergentes invalidam. A duplicação idêntica decorrente de leitura repetida não cria uma amostra nova. Não se limpa globalmente o logcat.
+
+## Unidades e rastreabilidade
+
+O [dumpsys Android](https://developer.android.com/tools/dumpsys) e a [API MemoryInfo](https://developer.android.com/reference/android/os/Debug.MemoryInfo) descrevem PSS/RSS e seus campos. O caminho nativo do Android converte bytes de memória gráfica por 1024 para as estatísticas em kB, como mostra o [código AOSP](https://android.googlesource.com/platform/frameworks/base/+/26949eca350d6b698abd2e3e7b8e4605baac8184/core/jni/android_os_Debug.cpp). Aqui, o rótulo bruto `Kilobytes` é registrado separadamente da interpretação binária KiB: **bytes = KiB × 1024; MB = bytes / 1.000.000**. Os campos antigos em MiB permanecem inalterados; o schema 2 identifica a semântica nova. Não comparar nomes iguais entre versões sem consultar o [dicionário](raw_data_schema_v2.md).
+
+Cada lote tem diretório exclusivo em `artifacts/data/benchmark_runs_v2/<fase>/<id>` por padrão, manifesto, observações individuais e comandos com stdout/stderr integrais, código de saída, timeout, cwd e UTC. São preservados hashes de fontes/coletores, snapshot e APKs; o commit isolado não representa mudanças ainda não commitadas. Alteração do código durante o lote invalida as observações. A configuração integral e seu SHA acompanham o manifesto.
+
+Subprocessos dos coletores recebem uma allowlist explícita de variáveis operacionais de Windows/FVM/Android/Java. Credenciais, proxies e opções de injeção de Java não são propagados. O manifesto registra nomes permitidos e quantidade descartada, sem valores. Timeout encerra somente a árvore de processo criada por aquele comando. Não se encerram processos alheios para melhorar tempos.
+
+Inválidos e aquecimentos permanecem nos arquivos, com causas explícitas; não há substituição automática de tentativa, remoção por lentidão, filtro favorável ou cálculo de inferência. `validation` e `pilot` nunca entram como final. O modo final exige configuração congelada, código correspondente e evidência piloto válida no Android físico, com hashes compatíveis. 0011 acrescentou verificação integral do manifesto congelado, calendário de IDs, controles ambientais, trava de concorrência e elegibilidade por sessão completa. O desenho analítico está fixado antes dos resultados finais, com IC pontuais por sessão e sem margem prática. Nenhum piloto é promovido a resultado final.

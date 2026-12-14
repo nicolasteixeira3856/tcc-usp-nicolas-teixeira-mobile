@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "paper_width_cm": 16,
+  "config": "artifacts/diagrams/mermaid_config.json",
+  "puppeteer_config": "artifacts/diagrams/puppeteer_config.json",
+  "diagrams": [
+    {
+      "id": "single_package_architecture",
+      "source": "artifacts/diagrams/single_package_architecture.mmd",
+      "svg": "artifacts/diagrams/single_package_architecture.svg",
+      "png": "artifacts/diagrams/single_package_architecture.png",
+      "evidence_sources": [
+        "tcc_single_package_app/lib/main.dart",
+        "tcc_single_package_app/lib/router.dart",
+        "tcc_single_package_app/lib/di/injection.config.dart",
+        "tcc_single_package_app/pubspec.yaml"
+      ]
+    },
+    {
+      "id": "multi_package_architecture",
+      "source": "artifacts/diagrams/multi_package_architecture.mmd",
+      "svg": "artifacts/diagrams/multi_package_architecture.svg",
+      "png": "artifacts/diagrams/multi_package_architecture.png",
+      "evidence_sources": [
+        "tcc_multi_package_app/pubspec.yaml",
+        "tcc_multi_package_app/apps/tcc_app/pubspec.yaml",
+        "tcc_multi_package_app/packages/features/catalog_feature/pubspec.yaml",
+        "tcc_multi_package_app/packages/features/details_feature/pubspec.yaml",
+        "tcc_multi_package_app/packages/tcc_core/pubspec.yaml",
+        "tcc_multi_package_app/packages/tcc_design_system/pubspec.yaml",
+        "tcc_multi_package_app/packages/tcc_navigation_contracts/pubspec.yaml"
+      ]
+    },
+    {
+      "id": "single_package_dependencies",
+      "source": "artifacts/diagrams/single_package_dependencies.mmd",
+      "svg": "artifacts/diagrams/single_package_dependencies.svg",
+      "png": "artifacts/diagrams/single_package_dependencies.png",
+      "evidence_sources": [
+        "tcc_single_package_app/lib/ui/catalog/catalog_screen.dart",
+        "tcc_single_package_app/lib/ui/details/product_details_cubit.dart",
+        "tcc_single_package_app/lib/widgets/tcc_product_card.dart",
+        "tcc_single_package_app/lib/data/repositories/product_repository_impl.dart",
+        "tcc_single_package_app/lib/data/services/product_remote_service.dart",
+        "tcc_single_package_app/lib/domain/repositories/product_repository.dart"
+      ]
+    },
+    {
+      "id": "multi_package_dependencies",
+      "source": "artifacts/diagrams/multi_package_dependencies.mmd",
+      "svg": "artifacts/diagrams/multi_package_dependencies.svg",
+      "png": "artifacts/diagrams/multi_package_dependencies.png",
+      "evidence_sources": [
+        "tcc_multi_package_app/apps/tcc_app/pubspec.yaml",
+        "tcc_multi_package_app/apps/tcc_app/lib/router.dart",
+        "tcc_multi_package_app/apps/tcc_app/lib/di/tcc_app_di.dart",
+        "tcc_multi_package_app/packages/features/catalog_feature/pubspec.yaml",
+        "tcc_multi_package_app/packages/features/details_feature/pubspec.yaml",
+        "tcc_multi_package_app/packages/features/catalog_feature/lib/src/ui/catalog_screen.dart",
+        "tcc_multi_package_app/packages/features/details_feature/lib/src/routes/details_routes.dart"
+      ]
+    },
+    {
+      "id": "bootstrap_flow",
+      "recommended_width_cm": 14,
+      "source": "artifacts/diagrams/bootstrap_flow.mmd",
+      "svg": "artifacts/diagrams/bootstrap_flow.svg",
+      "png": "artifacts/diagrams/bootstrap_flow.png",
+      "evidence_sources": [
+        "tcc_single_package_app/lib/main.dart",
+        "tcc_single_package_app/lib/di/injection.config.dart",
+        "tcc_single_package_app/lib/router.dart",
+        "tcc_multi_package_app/apps/tcc_app/lib/main.dart",
+        "tcc_multi_package_app/apps/tcc_app/lib/di/tcc_app_di.dart",
+        "tcc_multi_package_app/packages/tcc_core/lib/src/di/tcc_core_di.config.dart",
+        "tcc_multi_package_app/packages/features/catalog_feature/lib/src/di/catalog_feature_di.config.dart",
+        "tcc_multi_package_app/packages/features/details_feature/lib/src/di/details_feature_di.config.dart"
+      ]
+    },
+    {
+      "id": "product_request_flow",
+      "recommended_width_cm": 14,
+      "source": "artifacts/diagrams/product_request_flow.mmd",
+      "svg": "artifacts/diagrams/product_request_flow.svg",
+      "png": "artifacts/diagrams/product_request_flow.png",
+      "evidence_sources": [
+        "tcc_single_package_app/lib/ui/catalog/product_list_cubit.dart",
+        "tcc_single_package_app/lib/data/services/product_remote_service.dart",
+        "tcc_single_package_app/lib/data/repositories/product_repository_impl.dart",
+        "tcc_single_package_app/lib/utils/tcc_http_client_impl.dart",
+        "tcc_single_package_app/lib/widgets/tcc_product_card.dart",
+        "tcc_multi_package_app/packages/features/details_feature/lib/src/ui/product_details_screen.dart",
+        "tcc_multi_package_app/packages/features/details_feature/lib/src/data/repositories/product_details_repository_impl.dart",
+        "tcc_multi_package_app/packages/tcc_core/lib/src/http/tcc_http_client_impl.dart",
+        "artifacts/scripts/serve_benchmark_inputs.py",
+        "artifacts/data/benchmark_inputs/dummyjson-v1/manifest.json"
+      ]
+    },
+    {
+      "id": "benchmark_instrumentation",
+      "recommended_width_cm": 16,
+      "source": "artifacts/diagrams/benchmark_instrumentation.mmd",
+      "svg": "artifacts/diagrams/benchmark_instrumentation.svg",
+      "png": "artifacts/diagrams/benchmark_instrumentation.png",
+      "evidence_sources": [
+        "tcc_single_package_app/lib/widgets/tcc_catalog_probe.dart",
+        "tcc_single_package_app/lib/utils/tcc_benchmark_session.dart",
+        "tcc_single_package_app/lib/utils/tcc_navigation_benchmark.dart",
+        "tcc_multi_package_app/packages/tcc_core/lib/src/benchmark/tcc_benchmark_session.dart",
+        "tcc_multi_package_app/packages/tcc_design_system/lib/src/tcc_catalog_probe.dart",
+        "artifacts/scripts/benchmark_runtime.py",
+        "artifacts/scripts/collect_benchmark_v2.py"
+      ]
+    }
+  ],
+  "preserved": [
+    {
+      "id": "product_navigation",
+      "source": "artifacts/diagrams/product_navigation.mmd",
+      "svg": "artifacts/diagrams/product_navigation.svg",
+      "png": "artifacts/diagrams/product_navigation.png",
+      "provenance": "0007: comportamento e renderização preservados; fora da rerenderização deste registro"
+    }
+  ]
+}

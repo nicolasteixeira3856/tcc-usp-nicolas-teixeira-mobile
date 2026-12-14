@@ -1,0 +1,22 @@
+{
+  "schema_version": 2,
+  "protocol_version": "2.0.0-draft.1",
+  "status": "draft",
+  "purpose": "Verificação técnica de 0010; valores operacionais de QA, sem dimensionamento da amostra final.",
+  "snapshot": "artifacts/data/benchmark_inputs/dummyjson-v1",
+  "mode": "release",
+  "warmup_pairs": 1,
+  "observation_pairs": 1,
+  "order": "alternating_single_first",
+  "ready_timeout_seconds": 30,
+  "startup_timeout_seconds": 30,
+  "stop_timeout_seconds": 5,
+  "stabilization_seconds": 2,
+  "navigation_timeout_seconds": 8,
+  "poll_interval_seconds": 0.25,
+  "build_timeout_seconds": 900,
+  "cache_policy": "Processo ausente antes de cada lançamento; caches do SO preservados; ImageCache nasce com o processo; servidor em RAM, HTTP no-store. Build limpa saídas Flutter, resolve pub offline antes da janela e mantém caches globais/Gradle/SO.",
+  "invalid_policy": "Preservar falhas, sem reposição automática; executar número definido de tentativas e terminar com falha se alguma observação for inválida. Lentidão dentro do timeout não invalida.",
+  "final_gate": "0011 deverá justificar parâmetros, amostragem e caches e congelar hashes; draft não autoriza fase final.",
+  "expected_snapshot_sha256": "82bb62b7667c991998074a23d4ea0f28975c3bc85b00199d6312d8b17f3852e6"
+}

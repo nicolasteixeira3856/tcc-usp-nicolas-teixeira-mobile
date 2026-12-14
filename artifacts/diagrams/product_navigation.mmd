@@ -1,0 +1,16 @@
+flowchart TB
+    catalog["Catálogo existente"] -->|"toque: pushNamed"| valid{"ID interpretável<br/>por int.tryParse?"}
+    direct["Entrada direta<br/>/products/:id"] --> valid
+    valid -->|"sim"| details["Detalhe: carregamento,<br/>sucesso ou falha da consulta"]
+    valid -->|"não"| invalid["Produto invalido<br/>Sem consultar detalhe"]
+    invalid -->|"ação: Voltar ao catalogo"| fresh["goNamed: abre<br/>o catálogo"]
+    details -->|"voltar: AppBar ou sistema"| stack{"Existe página<br/>anterior?"}
+    invalid -->|"voltar: AppBar ou sistema"| stack
+    stack -->|"sim"| previous["pop: retorna à<br/>página preservada"]
+    stack -->|"não"| fresh
+    classDef normal fill:#eef6f7,stroke:#006875,color:#172d32,stroke-width:1.5px;
+    classDef decision fill:#fff8e8,stroke:#95752b,color:#302b1c,stroke-width:1.5px;
+    classDef recovery fill:#edf6ec,stroke:#4f7650,color:#243825,stroke-width:1.5px;
+    class catalog,direct,details,invalid normal;
+    class valid,stack decision;
+    class fresh,previous recovery;

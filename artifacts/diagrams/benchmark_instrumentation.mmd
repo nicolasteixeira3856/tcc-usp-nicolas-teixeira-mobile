@@ -1,0 +1,14 @@
+flowchart TB
+  start["Processo encerrado e ausente<br/>Intent com run_id → sessão<br/>PID, relógio e snapshot"]
+  cold["Cold start<br/>TotalTime do Android<br/>Não aguarda catálogo pronto"]
+  ready["Catálogo em sucesso e no topo<br/>Imagens visíveis decodificadas<br/>Confirmação pós-frame → catalog_ready"]
+  stable["Coletor confirma identidade e dados<br/>Estabilização fixa<br/>Revalida estado e processo"]
+  memory["Memória<br/>dumpsys meminfo PID<br/>PSS obrigatório; RSS diagnóstico"]
+  nav["Navegação<br/>Início antes de pushNamed<br/>Fim no pós-frame do detalhe carregando"]
+  http["Depois do fechamento<br/>Início do HTTP do detalhe<br/>Fora da janela de navegação"]
+  start --> cold
+  start --> ready --> stable
+  stable --> memory
+  stable --> nav --> http
+  %% Caminhos são observações separadas, não três métricas simultâneas.
+  %% Timeout, perda de estado ou identidade preservam a tentativa como inválida.

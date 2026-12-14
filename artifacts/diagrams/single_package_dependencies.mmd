@@ -1,0 +1,14 @@
+flowchart TB
+  %% A → B: arquivos do grupo A importam código do grupo B.
+  %% Recorte das camadas funcionais; composição/rotas/DI e dependências externas omitidas.
+  ui["UI<br/>Telas, Cubits e States"]
+  data["Data<br/>Modelos, serviço e repositório"]
+  widgets["widgets/<br/>Componentes Tcc"]
+  utils["utils/<br/>HTTP e marcador"]
+  domain["Domain<br/>Entidades, contratos e casos de uso"]
+  ui --> domain
+  ui --> widgets
+  ui --> utils
+  data --> domain
+  data --> utils
+  widgets --> domain

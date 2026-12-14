@@ -1,0 +1,21 @@
+flowchart TB
+  %% Organização: contorno externo = workspace; cada nó nomeia um pacote real.
+  %% Ligações invisíveis servem somente à disposição.
+  subgraph workspace["tcc_multi_package_app"]
+    direction TB
+    host["tcc_app<br/>apps/tcc_app<br/>Composição de DI, tema e rotas"]
+    subgraph features["packages/features"]
+      direction LR
+      catalog["tcc_catalog_feature<br/>catalog_feature/<br/>Domain · Data · UI<br/>Rotas e DI"]
+      details["tcc_details_feature<br/>details_feature/<br/>Domain · Data · UI<br/>Rotas e DI"]
+      catalog ~~~ details
+    end
+    subgraph shared["packages / compartilhados"]
+      direction LR
+      core["tcc_core<br/>HTTP, falhas e instrumentação<br/>Dart puro"]
+      design["tcc_design_system<br/>Tema e widgets<br/>Flutter"]
+      navigation["tcc_navigation_contracts<br/>Contratos de rotas<br/>Dart puro"]
+      core ~~~ design ~~~ navigation
+    end
+    host ~~~ features ~~~ shared
+  end

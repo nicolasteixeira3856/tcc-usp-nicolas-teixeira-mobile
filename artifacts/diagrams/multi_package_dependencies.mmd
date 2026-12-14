@@ -1,0 +1,21 @@
+flowchart LR
+  %% A → B: import de código próprio observado em lib/ e dependência declarada.
+  %% Tracejado: dependência declarada, sem import direto observado em lib/ do host.
+  %% Exclui testes, ferramentas de desenvolvimento e dependências externas.
+  host["tcc_app"]
+  catalog["tcc_catalog_feature"]
+  details["tcc_details_feature"]
+  core["tcc_core"]
+  design["tcc_design_system"]
+  navigation["tcc_navigation_contracts"]
+  host --> catalog
+  host --> details
+  host --> core
+  host --> design
+  host -.->|"somente pubspec"| navigation
+  catalog --> core
+  catalog --> design
+  catalog --> navigation
+  details --> core
+  details --> design
+  details --> navigation
